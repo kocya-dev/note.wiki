@@ -6,3 +6,5 @@
 * [cognitoのレスポンスなど](https://qiita.com/sugo/items/07a249405477e56163dd)
 * [cognito実装例](https://qiita.com/kai_kou/items/aa7dc0042b44649f576a)
 * [Cognito認証の仕組みの移行事例](https://engineering.visional.inc/blog/454/hrmos_core_cognito_migration/)
+
+* [マルチテナント環境構成 QuickStart のデプロイメントガイドを読み進めた人のメモ](https://gist.github.com/noid11/61f89741da2c6a55db98de5b7d223d20)
