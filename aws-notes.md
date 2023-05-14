@@ -1,3 +1,7 @@
+## 総合
+
+* [マルチテナント考え方](https://techblog.nhn-techorus.com/archives/19767)
+
 [lambda実行環境をECRに登録、lambda実行](https://dev.classmethod.jp/articles/aws-cdk-v2-create-ecr-repo-push-image-execute-on-lambda/)
 
 ## Cognito
