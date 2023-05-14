@@ -1,6 +1,6 @@
 ## 総合
 
-[[aws cdk]]]
+[[aws cdk]]
 
 * [マルチテナント考え方](https://techblog.nhn-techorus.com/archives/19767)
 
