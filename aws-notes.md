@@ -6,6 +6,10 @@
 
 [lambda実行環境をECRに登録、lambda実行](https://dev.classmethod.jp/articles/aws-cdk-v2-create-ecr-repo-push-image-execute-on-lambda/)
 
+## Amazon Time Sync Service
+[Amazon Time Sync Service で時間を維持する](https://aws.amazon.com/jp/blogs/news/keeping-time-with-amazon-time-sync-service/)
+[Windows インスタンスの時刻の設定](https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/windows-set-time.html)
+
 ## Cognito
 
 * [cognitoで認証基盤を作成](https://makky12.hatenablog.com/entry/2019/09/21/190641)
