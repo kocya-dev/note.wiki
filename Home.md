@@ -1,6 +1,7 @@
 Welcome to the note wiki!
 
 [[github tips]]  
+[[aws notes]]
 
 https://quickref.me/  
 https://qiita.com/rbtnn/items/a74c38c05d70cde7fe11  
