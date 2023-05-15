@@ -3,6 +3,7 @@ Welcome to the note wiki!
 [[github tips]]  
 [[aws notes]]
 
+https://twitter.com/home  
 https://quickref.me/  
 https://qiita.com/rbtnn/items/a74c38c05d70cde7fe11  
 https://cointoss.hatenablog.com/entry/20110811/1313067890  
