@@ -1,8 +1,8 @@
 Welcome to the note wiki!
 
 [[github tips]]  
-[[aws notes]]
-[[other]]
+[[aws notes]]  
+[[other]]  
 
 https://twitter.com/home  
 https://quickref.me/  
