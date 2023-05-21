@@ -3,7 +3,7 @@ Welcome to the note wiki!
 [[github tips]]  
 [[aws notes]]  
 [[other]]  
-[[jest]]]  
+[[jest]]  
 
 https://twitter.com/home  
 https://quickref.me/  
