@@ -1,3 +1,4 @@
+### Prisma
 * [Lambda関数でPrismaを利用するときのTips](https://kiririmode.hatenablog.jp/entry/20220619/1655622443)
 ```
 しかし、Prismaの公式ドキュメントでは、このRDS Proxyをコネクションプールとして利用するときのメリットは無いと明言しています。
@@ -5,9 +6,15 @@
 * [PrismaはRDS Proxyと相性が良くないらしい](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
 * [AWS CDK Pipeline × Prisma でRDSに接続するLambdaを実装する](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
 
+### TypeORM
 * [実例から学ぶ！AWSを活用したシステム開発の勘所 #devio2022](https://dev.classmethod.jp/articles/devio2022-key-points-for-system-development-using-aws/)
 TypeORMでピン留め発生の事例
 
 ```
 このプロジェクトではTypeORMを利用していましたが、何も意識せずに普通にTypeORMを利用すると、Prepared StatementによってRDS Proxyのピン留めが引き起こされてしまいます。
+```
+### sequelize
+* [Using sequelize in AWS Lambda](https://sequelize.org/docs/v6/other-topics/aws-lambda/)
+```
+Therefore, the most appropriate configuration is to use pooling within the same invocation and avoid pooling across invocations (i.e. close all connections at the end):
 ```
