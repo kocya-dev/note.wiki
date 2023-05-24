@@ -18,3 +18,6 @@ TypeORMでピン留め発生の事例
 ```
 Therefore, the most appropriate configuration is to use pooling within the same invocation and avoid pooling across invocations (i.e. close all connections at the end):
 ```
+
+### 他
+* [AWS LambdaとRDS Proxyとコネクションプールの話](https://tech.buysell-technologies.com/entry/2021/04/23/175313)
