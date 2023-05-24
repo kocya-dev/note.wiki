@@ -13,7 +13,7 @@ Lambda関数からPrismaを利用する場合は、このconnection_limitを1に
 Prismaは「ピン留め」を回避する手段が無いようです。(https://github.com/prisma/prisma/issues/5866)
 ```
 * [PrismaはRDS Proxyと相性が良くないらしい](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
-* [AWS CDK Pipeline × Prisma でRDSに接続するLambdaを実装する](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
+* [AWS CDK Pipeline × Prisma でRDSに接続するLambdaを実装する](https://zenn.dev/taroman_zenn/articles/da11f27537c37d)
 
 ### TypeORM
 * [実例から学ぶ！AWSを活用したシステム開発の勘所 #devio2022](https://dev.classmethod.jp/articles/devio2022-key-points-for-system-development-using-aws/)
