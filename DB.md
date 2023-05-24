@@ -3,6 +3,10 @@
 ```
 しかし、Prismaの公式ドキュメントでは、このRDS Proxyをコネクションプールとして利用するときのメリットは無いと明言しています。
 ```
+* [RDS Proxyが無意味になる恐怖の現象「ピン留め」を回避するための基本的な設定値について](https://dev.classmethod.jp/articles/rds-proxy-avoid-session-pinning/)
+```
+Prismaは「ピン留め」を回避する手段が無いようです。(https://github.com/prisma/prisma/issues/5866)
+```
 * [PrismaはRDS Proxyと相性が良くないらしい](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
 * [AWS CDK Pipeline × Prisma でRDSに接続するLambdaを実装する](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
 
