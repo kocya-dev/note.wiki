@@ -3,6 +3,11 @@
 ```
 しかし、Prismaの公式ドキュメントでは、このRDS Proxyをコネクションプールとして利用するときのメリットは無いと明言しています。
 ```
+```
+例えばPostgresqlに接続する際、Connection URLのconnection_limitパラメータで、コネクションプールのサイズを指定できます。
+Lambda関数からPrismaを利用する場合は、このconnection_limitを1にすることが推奨されます。
+```
+
 * [RDS Proxyが無意味になる恐怖の現象「ピン留め」を回避するための基本的な設定値について](https://dev.classmethod.jp/articles/rds-proxy-avoid-session-pinning/)
 ```
 Prismaは「ピン留め」を回避する手段が無いようです。(https://github.com/prisma/prisma/issues/5866)
@@ -22,6 +27,7 @@ TypeORMでピン留め発生の事例
 ```
 Therefore, the most appropriate configuration is to use pooling within the same invocation and avoid pooling across invocations (i.e. close all connections at the end):
 ```
+結局lambda実行毎に接続/切断を行うことになる。
 
 ### 他
 * [AWS LambdaとRDS Proxyとコネクションプールの話](https://tech.buysell-technologies.com/entry/2021/04/23/175313)
