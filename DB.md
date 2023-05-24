@@ -2,3 +2,12 @@
 ```
 しかし、Prismaの公式ドキュメントでは、このRDS Proxyをコネクションプールとして利用するときのメリットは無いと明言しています。
 ```
+* [PrismaはRDS Proxyと相性が良くないらしい](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
+* [AWS CDK Pipeline × Prisma でRDSに接続するLambdaを実装する](https://qiita.com/4649rixxxz/items/1565b585b8c7ff5e4efb)
+
+* [実例から学ぶ！AWSを活用したシステム開発の勘所 #devio2022](https://dev.classmethod.jp/articles/devio2022-key-points-for-system-development-using-aws/)
+TypeORMでピン留め発生の事例
+
+```
+このプロジェクトではTypeORMを利用していましたが、何も意識せずに普通にTypeORMを利用すると、Prepared StatementによってRDS Proxyのピン留めが引き起こされてしまいます。
+```
