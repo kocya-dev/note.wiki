@@ -21,3 +21,7 @@
 
 ## App Runner / ECS Fargate
 * [App RunnerはECS for Fargateを置き換える存在になるか](https://iridge-tech.hatenablog.com/entry/2022/08/09/120000)
+
+## Lambda
+
+* [Lambda 関数の同時実行数を超えた呼び出しでスロットリングエラーが発生したことを確認する方法](https://dev.classmethod.jp/articles/tsnote-how-to-check-lambda-throttles-error/)
