@@ -4,7 +4,7 @@ Welcome to the note wiki!
 [[aws notes]]  
 [[other]]  
 [[jest]]  
-[[DB]]]  
+[[DB]]  
 
 https://twitter.com/home  
 https://quickref.me/  
