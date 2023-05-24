@@ -18,3 +18,6 @@
 * [Cognito認証の仕組みの移行事例](https://engineering.visional.inc/blog/454/hrmos_core_cognito_migration/)
 
 * [マルチテナント環境構成 QuickStart のデプロイメントガイドを読み進めた人のメモ](https://gist.github.com/noid11/61f89741da2c6a55db98de5b7d223d20)
+
+## App Runner / ECS Fargate
+* [[App RunnerはECS for Fargateを置き換える存在になるか](https://iridge-tech.hatenablog.com/entry/2022/08/09/120000)](https://iridge-tech.hatenablog.com/entry/2022/08/09/120000)
