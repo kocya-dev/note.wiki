@@ -7,8 +7,8 @@
 lambdaの同時起動数をモニタリングして拡張検討必要
 
 ## その他
-* [RFPの書き方](https://tact-info.com/column.html)
 
+* [RFPの書き方](https://tact-info.com/column.html)
 * [VSCodeのワークスペースを素早く切り替える](https://zenn.dev/collabostyle/articles/339b49502fad40)
 * [Dev Home](https://apps.microsoft.com/store/detail/dev-home-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC/9N8MHTPHNGVV)
 * [モノレポにすべきか、レポジトリを分割すべきか](https://blog.ojisan.io/monorepo-vs-polyrepo/)
