@@ -14,3 +14,4 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 * [モノレポにすべきか、レポジトリを分割すべきか](https://blog.ojisan.io/monorepo-vs-polyrepo/)
 * [【スクラムの始め方】「スプリント０」の流れ・やるべきことの具体例](https://do-scrum.com/sprint0/)
 * [Geekly コラムの記事一覧](https://www.geekly.co.jp/column/category/cat-geeklycolumn/)
+* https://twitter.com/RubiconLink/status/1659892865563234307
