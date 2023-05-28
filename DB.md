@@ -1,3 +1,13 @@
+## PostgreSQL
+
+* [PostgreSQL技術インデックス](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/)
+  * [パフォーマンスチューニング9つの技 ～はじめに～](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/tuningrule9-introduction/)
+  * [パフォーマンスチューニング9つの技 ～「書き」について～](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/tuningrule9-write/)
+  * [パフォーマンスチューニング9つの技 ～「探し」について～](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/tuningrule9-search/)
+  * [パフォーマンスチューニング9つの技 ～「基盤」について～](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/tuningrule9-base/)
+
+## ORM
+
 ### Prisma
 * [Lambda関数でPrismaを利用するときのTips](https://kiririmode.hatenablog.jp/entry/20220619/1655622443)
 ```
