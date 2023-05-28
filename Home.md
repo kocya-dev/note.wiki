@@ -2,7 +2,7 @@ Welcome to the note wiki!
 
 [[github tips]]  
 [[aws notes]]  
-[[バッチ処理]]
+[[バッチ処理]]  
 [[other]]  
 [[jest]]  
 [[DB]]  
