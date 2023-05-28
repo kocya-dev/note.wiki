@@ -6,6 +6,7 @@ Welcome to the note wiki!
 [[other]]  
 [[jest]]  
 [[DB]]  
+[[生産管理]]  
 
 https://twitter.com/home  
 https://quickref.me/  
