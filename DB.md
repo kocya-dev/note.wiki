@@ -1,5 +1,7 @@
 ## PostgreSQL
 
+[Amazon Aurora PostgreSQL](https://d1.awsstatic.com/events/jp/2017/summit/slide/D2T1-3.pdf)
+
 * [PostgreSQL技術インデックス](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/)
   * [パフォーマンスチューニング9つの技 ～はじめに～](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/tuningrule9-introduction/)
   * [パフォーマンスチューニング9つの技 ～「書き」について～](https://www.fujitsu.com/jp/products/software/resources/feature-stories/postgres/article-index/tuningrule9-write/)
