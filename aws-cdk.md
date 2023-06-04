@@ -4,3 +4,4 @@
 * [AWS CDKを使うためTypeScriptに入門したので図解してみた](https://qiita.com/minorun365/items/0c8a59af95309b64d624)
 * [CDK関連](https://jawsug-cdk.connpass.com/event/278205/presentation/?utm_campaign=new_event_links_to_participant&utm_source=notifications&utm_medium=email&utm_content=detail_btn)
 * [GitHub ActionsでAWSの永続的なクレデンシャルを渡すことなくIAM Roleが利用できるようになったようです](https://dev.classmethod.jp/articles/github-actions-without-permanent-credential/)
+* [GitHub Actionsのトークンを使ってAWS公式のconfigure-aws-credentialsを使ってみた](https://zenn.dev/yutaro1985/articles/b012f69b49bec095b9f1)
