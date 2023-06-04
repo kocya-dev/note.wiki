@@ -25,5 +25,5 @@
 ## Lambda
 
 * [Lambda 関数の同時実行数を超えた呼び出しでスロットリングエラーが発生したことを確認する方法](https://dev.classmethod.jp/articles/tsnote-how-to-check-lambda-throttles-error/)
-* [[AWS Lambdaの裏側をなるだけ詳しく解説してみる](https://www.keisuke69.net/entry/2020/09/29/131203)(https://www.keisuke69.net/entry/2020/09/29/131203)
+* [[AWS Lambdaの裏側をなるだけ詳しく解説してみる](https://www.keisuke69.net/entry/2020/09/29/131203)(https://www.keisuke69.net/entry/2020/09/29/131203)  
 [[lambda cost]]  
