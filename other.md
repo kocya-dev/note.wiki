@@ -16,3 +16,4 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 * [Geekly コラムの記事一覧](https://www.geekly.co.jp/column/category/cat-geeklycolumn/)
 * [タスク管理よりも議事録管理を徹底すべき](https://innoov.atlassian.net/wiki/spaces/GS/pages/2797109269)
 * https://twitter.com/RubiconLink/status/1659892865563234307
+* [JIRA代替ソフトplaneのproject](https://github.com/makeplane/plane)
