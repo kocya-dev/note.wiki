@@ -7,6 +7,7 @@ Welcome to the note wiki!
 [[jest]]  
 [[DB]]  
 [[生産管理]]  
+[[test]]
 
 https://twitter.com/home  
 https://quickref.me/  
