@@ -8,6 +8,7 @@ Welcome to the note wiki!
 [[DB]]  
 [[生産管理]]  
 [[test]]  
+[[git]]  
 [[news]]  
 
 https://twitter.com/home  
