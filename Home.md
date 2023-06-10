@@ -1,15 +1,15 @@
 Welcome to the note wiki!
 
-[[github tips]]  
-[[aws notes]]  
-[[バッチ処理]]  
-[[other]]  
-[[jest]]  
-[[DB]]  
-[[生産管理]]  
-[[test]]  
-[[git]]  
-[[news]]  
+|カテゴリ|ページ|
+|---|---|
+|AWS|[[aws notes]]  |
+|設計、実装|[[DB]]  [[バッチ処理]]  [[rules]]|
+|テスト|[[test]]  [[jest]]  |
+|ツール|[[github tips]]  [[git]]  |
+|その他|[[生産管理]]  [[news]]  [[other]]  |
+
+
+
 
 https://twitter.com/home  
 https://quickref.me/  
