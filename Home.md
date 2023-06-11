@@ -3,7 +3,7 @@ Welcome to the note wiki!
 |カテゴリ|ページ|
 |---|---|
 |AWS|[[aws notes]],  [[aws cdk]]|
-|設計、実装|[[DB]],  [[バッチ処理]],  [[rules]]|
+|設計、実装|[[DB]],  [[バッチ処理]],  [[rules]], [[react]]|
 |テスト|[[test]],  [[jest]]  |
 |ツール|[[github tips]],  [[git]]  |
 |その他|[[生産管理]], [[news]],  [[other]]  |
