@@ -6,6 +6,9 @@
 
 lambdaの同時起動数をモニタリングして拡張検討必要
 
+## Web全般
+* [ブラウザレンダリングの仕組み](https://zenn.dev/ak/articles/c28fa3a9ba7edb)
+
 ## その他
 
 * [RFPの書き方](https://tact-info.com/column.html)
