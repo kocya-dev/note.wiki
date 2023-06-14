@@ -1,4 +1,4 @@
-Welcome to the note wiki!
+latest api spec update
 
 |カテゴリ|ページ|
 |---|---|
