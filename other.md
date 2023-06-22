@@ -1,6 +1,7 @@
 ## AWS
 * [AWS Dev Day 2023 Tokyo - ブレイクアウトセッション 資料まとめ](https://blog.serverworks.co.jp/2023/06/22/210341)
 * [失敗知識から学ぶ！クラウドアプリ設計で避けるべき事例とその対策](https://speakerdeck.com/twingob/shi-bai-zhi-shi-karaxue-bu-kuraudoapurishe-ji-debi-kerubekishi-li-tosonodui-ce)
+* [老舗企業が開発組織カルチャーの刷新を行い SaaS 戦略に切り替えた話](https://speakerdeck.com/tomuro/lao-pu-qi-ye-gakai-fa-zu-zhi-karutiyanoshua-xin-woxing-i-saas-zhan-lue-niqie-riti-etahua)
 
 ## サーバーレス開発
 * [最近の業務での AWS サーバーレス開発を振り返ってみた](https://dev.classmethod.jp/articles/serverless-develop-review/)
