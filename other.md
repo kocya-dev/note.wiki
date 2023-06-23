@@ -25,4 +25,6 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 * https://twitter.com/RubiconLink/status/1659892865563234307
 * [JIRA代替ソフトplaneのproject](https://github.com/makeplane/plane)
 * [BtoBマーケティングとは｜戦略の立て方やプロセス、手法、成功事例などの基礎とおすすめ本](https://btobmarketing.aluha.net/column-wp/bm/about-btob-marketing)
-* https://twitter.com/suzubotal/status/1671526984059437056
+* [toB/Cで設計思想に違いがあるよねという話](https://twitter.com/suzubotal/status/1671526984059437056)
+* [質とスピード（AWS Dev Day 2023 Tokyo 特別編、質疑応答用資料付き](https://speakerdeck.com/twada/quality-and-speed-aws-dev-day-2023-tokyo-edition)
+* [SoIとは？SoR、SoEとの関係、活用のしかたを解説](https://business.ntt-east.co.jp/content/cloudsolution/column-421.html)
