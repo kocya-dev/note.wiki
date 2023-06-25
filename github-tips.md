@@ -1,5 +1,6 @@
 # GitHub Tips
 
+* [EC2からのECS移行においてIaCとCDをどう変えたか](https://speakerdeck.com/shonansurvivors/transitioning-from-ec2-to-ecs-adapting-iac-and-cd-strategies)
 * [JIRAとGitHub Actionsを活用した複数環境へのデプロイトレーサビリティ向上の取り組み](https://blog.kinto-technologies.com/posts/2023-04-06-deploy-traceability/)
   * `.github/release.yml`　とリリースノート自動生成
 
