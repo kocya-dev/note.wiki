@@ -2,7 +2,7 @@ latest api spec update
 
 |カテゴリ|ページ|
 |---|---|
-|AWS|[[aws notes]],  [[aws cdk]], [[aws tips]]|
+|AWS|[[aws notes]],  [[aws cdk]], [[aws tips]], [[aws community]]|
 |設計、実装|[[DB]],  [[バッチ処理]],  [[rules]], [[react]]|
 |テスト|[[test]],  [[jest]]  |
 |ツール|[[github tips]],  [[git]]  |
