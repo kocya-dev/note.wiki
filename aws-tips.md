@@ -10,3 +10,8 @@
 
 * [AWS re:Post 自分の AWS インフラストラクチャが GDPR に準拠していることを確認する方法を教えてください。](https://repost.aws/ja/knowledge-center/gdpr-compliance)
 * [GDPR関連資格をとろう！QAで学ぶGDPRとCookie規制(68): クラウド・コンピューティング](https://www.corporate-legal.jp/matomes/5053)
+* [GDPR（EU一般データ保護規則）とは？日本企業が対応すべきポイントを考える](https://www.hitachi-solutions.co.jp/hibun/sp/column/leakage/03.html)
+* [ORACLE GDPR対応のポイント](https://www.hitachi-solutions.co.jp/hibun/sp/column/leakage/03.html)
+* [GDPR（EU一般データ保護規則）とは？解説と対策](https://www.manageengine.jp/solutions/gdpr/lp/)
+
+* データの暗号化が必要　& 簡単に復号化できないこと
