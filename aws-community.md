@@ -1,0 +1,1 @@
+* [JAWS-UG CDK支部 #7](https://jawsug-cdk.connpass.com/event/287408/)
