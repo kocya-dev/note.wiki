@@ -5,3 +5,5 @@
   * `.github/release.yml`　とリリースノート自動生成
 
 * [社内用GitHub Actionsのセキュリティガイドラインを公開します](https://engineering.mercari.com/blog/entry/20230609-github-actions-guideline/)
+
+* [AWSでJavaを使うには？AWS SDK for Javaの導入手順を解説！](https://tenshoku-careerchange.jp/column/797/)
