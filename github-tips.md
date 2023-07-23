@@ -7,3 +7,16 @@
 * [社内用GitHub Actionsのセキュリティガイドラインを公開します](https://engineering.mercari.com/blog/entry/20230609-github-actions-guideline/)
 
 * [AWSでJavaを使うには？AWS SDK for Javaの導入手順を解説！](https://tenshoku-careerchange.jp/column/797/)
+
+
+### Lizard
+```
+pip install lizard
+lizard -l java --html -Tcyclomatic_complexity=20 -Tnloc=200 -Tparameter_count=7 -o index.html
+```
+
+Runner
+```
+https://github.com/marketplace/actions/lizard-runner
+```
+
