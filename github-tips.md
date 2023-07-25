@@ -8,6 +8,7 @@
 
 * [AWSでJavaを使うには？AWS SDK for Javaの導入手順を解説！](https://tenshoku-careerchange.jp/column/797/)
 
+* [GitHub Apps / GitHub Actionsを使って別のリポジトリにファイルをコピーするPRを作成する](https://zenn.dev/mh4gf/articles/copy-file-to-another-repository)
 
 ### Lizard
 ```
