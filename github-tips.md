@@ -9,8 +9,8 @@
 * [AWSでJavaを使うには？AWS SDK for Javaの導入手順を解説！](https://tenshoku-careerchange.jp/column/797/)
 
 * [GitHub Apps / GitHub Actionsを使って別のリポジトリにファイルをコピーするPRを作成する](https://zenn.dev/mh4gf/articles/copy-file-to-another-repository)
-
 * [GitHub CLIを使ってターミナルでGitHub Actionsを操作する](https://github.blog/jp/2021-05-10-work-with-github-actions-in-your-terminal-with-github-cli/)
+* [GitHub Actions で別のリポジトリに git push する](https://github.com/kocya-dev/note/wiki/github-tips/_edit)
 
 ### Lizard
 ```
