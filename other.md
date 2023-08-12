@@ -13,7 +13,12 @@
 lambdaの同時起動数をモニタリングして拡張検討必要
 
 ## Web全般
+
 * [ブラウザレンダリングの仕組み](https://zenn.dev/ak/articles/c28fa3a9ba7edb)
+
+## 心構え
+
+* [エンジニアの心構え](https://speakerdeck.com/recruitengineers/engineer_2023)
 
 ## その他
 
