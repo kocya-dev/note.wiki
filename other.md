@@ -26,7 +26,6 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 * [VSCodeのワークスペースを素早く切り替える](https://zenn.dev/collabostyle/articles/339b49502fad40)
 * [Dev Home](https://apps.microsoft.com/store/detail/dev-home-%E3%83%97%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC/9N8MHTPHNGVV)
 * [モノレポにすべきか、レポジトリを分割すべきか](https://blog.ojisan.io/monorepo-vs-polyrepo/)
-* [【スクラムの始め方】「スプリント０」の流れ・やるべきことの具体例](https://do-scrum.com/sprint0/)
 * [Geekly コラムの記事一覧](https://www.geekly.co.jp/column/category/cat-geeklycolumn/)
 * [タスク管理よりも議事録管理を徹底すべき](https://innoov.atlassian.net/wiki/spaces/GS/pages/2797109269)
 * https://twitter.com/RubiconLink/status/1659892865563234307
