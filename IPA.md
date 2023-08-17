@@ -1,0 +1,1 @@
+* [システム構築の上流工程強化（非機能要求グレード）紹介ページ](https://www.ipa.go.jp/archive/digital/iot-en-ci/jyouryuu/hikinou/ent03-b.html)
