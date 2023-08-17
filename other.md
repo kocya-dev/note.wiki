@@ -15,6 +15,7 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 ## Web全般
 
 * [ブラウザレンダリングの仕組み](https://zenn.dev/ak/articles/c28fa3a9ba7edb)
+* [クローラー対策 ロボットテキスト (robots txt)](https://spirits.appirits.com/doruby/11253/)
 
 ## 心構え
 
