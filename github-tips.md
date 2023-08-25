@@ -12,6 +12,10 @@
 * [GitHub CLIを使ってターミナルでGitHub Actionsを操作する](https://github.blog/jp/2021-05-10-work-with-github-actions-in-your-terminal-with-github-cli/)
 * [GitHub Actions で別のリポジトリに git push する](https://github.com/kocya-dev/note/wiki/github-tips/_edit)
 
+* [proxy経由で社内からgithubにアクセスする。](https://qiita.com/rbtnn/items/a74c38c05d70cde7fe11)
+* [proxy 経由で 社内から github にアクセスする方法](https://cointoss.hatenablog.com/entry/20110811/1313067890)
+* [GitHubにSSHで接続する](https://toshiocp.com/entry/2022/08/15/170456)
+
 ### Lizard
 ```
 pip install lizard
