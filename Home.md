@@ -20,9 +20,10 @@ https://techblog.cartaholdings.co.jp/entry/archives/7892
 https://zenn.dev/yamatonokuni/articles/f7801d8dcbebad
 
 ### news
-[100. A Philosophy of Software Design (1/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL2ZSQ0pXQVV5QVlTSUZ6TFlkWENmREdiZ294Y1VaUmVwcjA3RjFodGlJSUU?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
-[101. A Philosophy of Software Design (2/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL0hLWjFVc3VQM0k0eVpCaXJDcHBZSjJzMm1udWVRdW1WSnVkNUUwcTFQeGc?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
-[102. A Philosophy of Software Design (3/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL3hVQkEzbzRRZ3pPTWowRHJ6X0NEdk5rYlpVaU1GNTVXVnE1OVN1T0ljdFE?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
+
+* [100. A Philosophy of Software Design (1/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL2ZSQ0pXQVV5QVlTSUZ6TFlkWENmREdiZ294Y1VaUmVwcjA3RjFodGlJSUU?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
+* [101. A Philosophy of Software Design (2/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL0hLWjFVc3VQM0k0eVpCaXJDcHBZSjJzMm1udWVRdW1WSnVkNUUwcTFQeGc?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
+* [102. A Philosophy of Software Design (3/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL3hVQkEzbzRRZ3pPTWowRHJ6X0NEdk5rYlpVaU1GNTVXVnE1OVN1T0ljdFE?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
 * [ソフトウェア設計についてtwada技術顧問と話してみた 〜 A Philosophy of Software Design をベースに 〜](https://engineers.ntt.com/entry/2022/05/23/083118)
 * [マイクロソフト、ChatGPTに任意のドキュメントを読み込ませて回答を得られる「Azure OpenAI Service On Your Data」パブリックプレビュー開始](https://www.publickey1.jp/blog/23/chatgptazure_openai_service_on_your_data.html)
 * [“AWSたまごっち”の裏側、AWS日本法人が公開　IoTサービスをフル活用](https://www.itmedia.co.jp/news/articles/2306/07/news181.html)
