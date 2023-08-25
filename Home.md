@@ -4,16 +4,12 @@ latest api spec update
 |---|---|
 |AWS|[[aws notes]],  [[aws cdk]], [[aws tips]], [[aws community]]|
 |設計、実装|[[DB]],  [[バッチ処理]],  [[rules]], [[react]]|
-|テスト|[[test]],  [[jest]]  |
+|テスト|[[test]],  [[jest]], [[OpenAPI]  |
 |ツール|[[github tips]],  [[git]]  |
 |その他|[[生産管理]], [[other]], [[scrum]], [[IPA]]|
 
 https://twitter.com/home  
 https://quickref.me/  
-https://blog.nnn.dev/entry/2022/04/20/110000  
-https://zenn.dev/offers/articles/20220530-openapi_stoplight  
-https://techblog.cartaholdings.co.jp/entry/archives/7892  
-https://zenn.dev/yamatonokuni/articles/f7801d8dcbebad
 
 ### news
 
