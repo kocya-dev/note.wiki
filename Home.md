@@ -12,7 +12,7 @@ https://twitter.com/home
 https://quickref.me/  
 
 ### news
-
+* [AWS SDK v3 Client mockでAWS SDK for JavaScript v3をモックする](https://kazuhira-r.hatenablog.com/entry/2023/01/05/232442)
 * [100. A Philosophy of Software Design (1/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL2ZSQ0pXQVV5QVlTSUZ6TFlkWENmREdiZ294Y1VaUmVwcjA3RjFodGlJSUU?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
 * [101. A Philosophy of Software Design (2/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL0hLWjFVc3VQM0k0eVpCaXJDcHBZSjJzMm1udWVRdW1WSnVkNUUwcTFQeGc?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
 * [102. A Philosophy of Software Design (3/3) w/ twada](https://podcasts.google.com/feed/aHR0cHM6Ly9yc3MuYXJ0MTkuY29tL2Z1a2Fib3Jp/episode/Z2lkOi8vYXJ0MTktZXBpc29kZS1sb2NhdG9yL1YwL3hVQkEzbzRRZ3pPTWowRHJ6X0NEdk5rYlpVaU1GNTVXVnE1OVN1T0ljdFE?sa=X&ved=0CAUQkfYCahcKEwiYo5C69veAAxUAAAAAHQAAAAAQCw)
