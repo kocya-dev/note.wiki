@@ -1,3 +1,4 @@
+* [スタートアップでこそCDKが活きた〜生産性を向上できた5つの理由〜 / startup-cdk-productivity](https://speakerdeck.com/gotok365/startup-cdk-productivity)
 
 * [BLEA開発チームが学んだAWS CDKの開発プラクティス 2023年版](https://speakerdeck.com/konokenj/blea-cdk-dev-practice-2023)
 
