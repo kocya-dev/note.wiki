@@ -11,6 +11,10 @@ latest api spec update
 https://twitter.com/home  
 https://quickref.me/  
 
+### books
+
+* コンサルティング会社　完全サバイバルマニュアル
+
 ### news
 * [シニアエンジニアの先にある「スタッフエンジニア」という役職 書籍『Staff Engineer』から見る4つの役割](https://logmi.jp/tech/articles/329276)
 * [AWS SDK v3 Client mockでAWS SDK for JavaScript v3をモックする](https://kazuhira-r.hatenablog.com/entry/2023/01/05/232442)
