@@ -16,7 +16,7 @@ https://quickref.me/
 * コンサルティング会社　完全サバイバルマニュアル
 
 ### news
-
+* [Windows Subsystem for Linux（WSL）に新機能。使用メモリや仮想ディスクの自動縮退、LAN経由でWSLへ直接アクセス可能など](https://www.publickey1.jp/blog/23/windows_subsystem_for_linuxwsllanwsl.html)
 * [マイクロソフト、もしもCopilotの利用者が著作権侵害で訴えられたら、賠償金を代わりに支払うと約束。「Copilot Copyright Commitment」を発表](https://www.publickey1.jp/blog/23/copilotcopilot_copyright_commitment.html)
 * [シニアエンジニアの先にある「スタッフエンジニア」という役職 書籍『Staff Engineer』から見る4つの役割](https://logmi.jp/tech/articles/329276)
 * [AWS SDK v3 Client mockでAWS SDK for JavaScript v3をモックする](https://kazuhira-r.hatenablog.com/entry/2023/01/05/232442)
