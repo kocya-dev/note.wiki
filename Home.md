@@ -5,7 +5,7 @@ latest api spec update
 |AWS|[[aws notes]]<br>[[aws cdk]]<br>[[aws tips]]<br>[[aws community]]|
 |設計、実装|[[DB]],  [[バッチ処理]],  [[rules]], [[react]]|
 |テスト|[[test]]<br>[[jest]]<br>[[OpenAPI]]  |
-|ツール|[[git]]<br>[[github tips]]|
+|ツール|[[git]]<br>[[github tips]]<br>[[WSL]]|
 |その他|[[生産管理]], [[other]], [[scrum]], [[IPA]]|
 
 https://twitter.com/home  
