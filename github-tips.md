@@ -22,8 +22,10 @@ pip install lizard
 lizard -l java --html -Tcyclomatic_complexity=20 -Tnloc=200 -Tparameter_count=7 -o index.html
 ```
 
-Runner
+### Runner
 ```
 https://github.com/marketplace/actions/lizard-runner
 ```
 
+### 分析
+* [GitHub Actionsのワークフローを可視化するactions-timelineを作った](https://zenn.dev/cybozu_ept/articles/20231002_actions_timeline)
