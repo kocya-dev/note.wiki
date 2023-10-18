@@ -14,6 +14,7 @@ https://quickref.me/
 ### books
 
 * コンサルティング会社　完全サバイバルマニュアル
+* [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
 
 ### news
 * [Windows Subsystem for Linux（WSL）に新機能。使用メモリや仮想ディスクの自動縮退、LAN経由でWSLへ直接アクセス可能など](https://www.publickey1.jp/blog/23/windows_subsystem_for_linuxwsllanwsl.html)
