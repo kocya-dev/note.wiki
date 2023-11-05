@@ -33,6 +33,6 @@ https://github.com/marketplace/actions/lizard-runner
 ### ドキュメント管理
 
 * [設計ドキュメント腐る問題、Git管理で運用してみた結果](https://future-architect.github.io/articles/20231101a/)
-** [Pegmatite](https://chrome.google.com/webstore/detail/pegmatite/jegkfbnfbfnohncpcfcimepibmhlkldo)
-** [Widescreen for GitHub](https://chrome.google.com/webstore/detail/widescreen-for-github/elikdceclccjilahimjfceoalhdbndan)
+  * [Pegmatite](https://chrome.google.com/webstore/detail/pegmatite/jegkfbnfbfnohncpcfcimepibmhlkldo)
+  * [Widescreen for GitHub](https://chrome.google.com/webstore/detail/widescreen-for-github/elikdceclccjilahimjfceoalhdbndan)
 
