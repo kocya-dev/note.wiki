@@ -17,6 +17,11 @@ https://quickref.me/
 * [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
 
 ### news
+* [GitHub、Copilotの将来像となる「Copilot Workspace」発表。人間がコードを書くことなく、Copilotが仕様作成からコード作成、デバッグまで実行。GitHub Universe 2023](https://www.publickey1.jp/blog/23/githubcopilotcopilot_workspacecopilotcopilotgithub_universe_2023.html)
+* [［速報］GitHub、開発サイクルの全場面でCopilotを提供する戦略。モバイルアプリ化、GitHub.comサイト上での提供など発表、GitHub Universe 2023
+](https://www.publickey1.jp/blog/23/githubcopilotgithubcomgithub_universe_2023.html)
+* [［速報］GitHub Copilotが外部ツールと統合可能に。DBのクエリ性能の状況もフィーチャーフラグの状態もCopilotが答えてくれる。GitHub Universe 2023](https://www.publickey1.jp/blog/23/github_copilotdbcopilotgithub_universe_2023.html)
+* [［速報］GitHub、組織のコードやドキュメントを学習しカスタマイズやファインチューニングが可能な「Copilot Enterprise」発表。GitHub Universe 2023](https://www.publickey1.jp/blog/23/githubcopilot_enterprisegithub_universe_2023.html)
 * [Windows Subsystem for Linux（WSL）に新機能。使用メモリや仮想ディスクの自動縮退、LAN経由でWSLへ直接アクセス可能など](https://www.publickey1.jp/blog/23/windows_subsystem_for_linuxwsllanwsl.html)
 * [マイクロソフト、もしもCopilotの利用者が著作権侵害で訴えられたら、賠償金を代わりに支払うと約束。「Copilot Copyright Commitment」を発表](https://www.publickey1.jp/blog/23/copilotcopilot_copyright_commitment.html)
 * [シニアエンジニアの先にある「スタッフエンジニア」という役職 書籍『Staff Engineer』から見る4つの役割](https://logmi.jp/tech/articles/329276)
