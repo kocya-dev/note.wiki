@@ -17,6 +17,7 @@ https://quickref.me/
 * [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
 
 ### news
+* [t_wadaさんと「単体テストの使い方/考え方」の疑問点についてディスカッションしました](https://swet.dena.com/entry/2023/11/13/170000)
 * [GitHub、Copilotの将来像となる「Copilot Workspace」発表。人間がコードを書くことなく、Copilotが仕様作成からコード作成、デバッグまで実行。GitHub Universe 2023](https://www.publickey1.jp/blog/23/githubcopilotcopilot_workspacecopilotcopilotgithub_universe_2023.html)
 * [［速報］GitHub、開発サイクルの全場面でCopilotを提供する戦略。モバイルアプリ化、GitHub.comサイト上での提供など発表、GitHub Universe 2023
 ](https://www.publickey1.jp/blog/23/githubcopilotgithubcomgithub_universe_2023.html)
