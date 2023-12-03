@@ -33,4 +33,6 @@ https://www.itochu.co.jp/ja/ir/doc/annual_report/online2021/pest.html
 * S
   * 人権尊重・配慮 
   * SDGs意識高まり、
-
+* T
+  * AI, IoT既存ビジネスモデル陳腐化
+  * サイバーテロ、セキュリティ
