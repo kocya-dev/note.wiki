@@ -1,3 +1,5 @@
+* [製造業を巡る現状と課題 今後の政策の方向性 2023/5 製造産業局](https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/014_04_00.pdf)
+
 * 社内・社外とのネットワークの経済性をM&Aなども含めて活かしていうことが重要な方向性
 
 https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/014_04_00.pdf
