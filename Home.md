@@ -11,6 +11,8 @@ latest api spec update
 https://twitter.com/home  
 https://quickref.me/  
 
+[[note]]
+
 ### books
 
 * コンサルティング会社　完全サバイバルマニュアル
