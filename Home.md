@@ -23,6 +23,7 @@ https://quickref.me/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
+* [海外のCDKの知見を学ぼう！ Advanced AWS CDK: Lessons learned from 4 years of use COM302 参加レポート #AWSreInvent2023](https://dev.classmethod.jp/articles/com302-advanced-aws-cdk-lessons-learned-from-4-years-of-use-com302-participation-report/)
 * [和田卓人氏が教える、自動テストの使い方　学びを自動テストとして書く「学習用テスト」という考え方](https://logmi.jp/tech/articles/329178)
 * [t_wadaさんと「単体テストの使い方/考え方」の疑問点についてディスカッションしました](https://swet.dena.com/entry/2023/11/13/170000)
 * [GitHub、Copilotの将来像となる「Copilot Workspace」発表。人間がコードを書くことなく、Copilotが仕様作成からコード作成、デバッグまで実行。GitHub Universe 2023](https://www.publickey1.jp/blog/23/githubcopilotcopilot_workspacecopilotcopilotgithub_universe_2023.html)
