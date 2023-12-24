@@ -28,8 +28,16 @@ lizard -l java --html -Tcyclomatic_complexity=20 -Tnloc=200 -Tparameter_count=7 
 https://github.com/marketplace/actions/lizard-runner
 ```
 
+### 
+* [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
+* [GitHub Actionsのworking-directory](https://pc.atsuhiro-me.net/entry/2021/02/04/144553)
+* [GitHub Actions で Artifacts v4 が一般利用可能になりました](https://dev.classmethod.jp/articles/github-actions-artifacts-v4-now-generally-available/)
+* [[GitHub Actions]ファイルの差分や更新状態を元にStepの実施を切り分けてみる](https://dev.classmethod.jp/articles/switch-step-by-file-conditions/)
+* [npm workspaces 環境で dorny/paths-filter を使って、workspaces ごとの GitHub Actions の実行を制御してみた](https://dev.classmethod.jp/articles/controlling-github-actions-for-workspaces-with-dorny-paths-filter-in-npm-workspaces-environment/)
+
 ### 分析
 * [GitHub Actionsのワークフローを可視化するactions-timelineを作った](https://zenn.dev/cybozu_ept/articles/20231002_actions_timeline)
+
 
 ### ドキュメント管理
 
