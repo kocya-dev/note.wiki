@@ -1,4 +1,5 @@
 ## AWS
+* [セキュリティエンジニアを3年続けて分かったおすすめ勉強法](https://p-0.me/b/p/614/)
 * [EventBridgeによるStep Functionsの重複実行を排除する方法](https://dev.classmethod.jp/articles/exclude-duplicated-events-on-step-functions/)
 * [第一回 似てるサービス使い分け大会 / AWS DevDay Tokyo 2023 E-5](https://speakerdeck.com/prog893/similar-services-battle-volume-1)
 * [AWS Dev Day 2023 Tokyo - ブレイクアウトセッション 資料まとめ](https://blog.serverworks.co.jp/2023/06/22/210341)
