@@ -1,3 +1,5 @@
+* [データベース研修 パーソル](https://speakerdeck.com/techtekt/detabesuyan-xiu)
+
 ## PostgreSQL
 
 * [Amazon Aurora PostgreSQL](https://d1.awsstatic.com/events/jp/2017/summit/slide/D2T1-3.pdf)
