@@ -18,10 +18,12 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 * [ブラウザレンダリングの仕組み](https://zenn.dev/ak/articles/c28fa3a9ba7edb)
 * [クローラー対策 ロボットテキスト (robots txt)](https://spirits.appirits.com/doruby/11253/)
 * [負荷分散用ミラーサイトをBot(自動実行プログラム)から守る方法](https://dev.classmethod.jp/articles/block-bot/)
+* [HTML, CSS, JavaScriptの標準の仕様書はどこにあるのか](https://zenn.dev/valxony/articles/448fdf12afaeaa)
 
 ## 心構え
 
 * [エンジニアの心構え](https://speakerdeck.com/recruitengineers/engineer_2023)
+* [新人の方によく展開している有益な情報](https://qiita.com/kazuo_reve/items/d1a3f0ee48e24bba38f1)
 
 ## その他
 * [令和4年度燃料安定供給対策に関する調査 （鉱業原簿登録システム・石油情報システムの更改に係る要件定義に関する調査）石油情報システムの更改に係る要件定義に関する調査報告書 2023年1月31日 アビームコンサルティング株式会社](https://www.meti.go.jp/meti_lib/report/2022FY/000249.pdf)
