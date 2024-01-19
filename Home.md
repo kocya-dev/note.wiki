@@ -3,7 +3,7 @@ latest api spec update
 |カテゴリ|ページ|
 |---|---|
 |AWS|[[aws notes]]<br>[[aws cdk]]<br>[[aws tips]]<br>[[aws community]]|
-|設計、実装|[[DB]]<br>[[バッチ処理]]<br>[[Java]]<br>[[rules]]<br>[[react]]<br>[[設計手法]]|
+|設計、実装|[[DB]]<br>[[バッチ処理]]<br>[[Java]]<br>[[JavaScript]]]<br>[[rules]]<br>[[react]]<br>[[設計手法]]|
 |テスト|[[test]] [[jest]] [[OpenAPI]] [[e2e]] |
 |ツール|[[git]]<br>[[GitHub tips]]<br>[[WSL]]|
 |その他|[[総合]]<br>[[生産管理]]<br>[[other]]<br>[[scrum]]<br>[[IPA]]|
