@@ -35,6 +35,12 @@ lizard -l java --html -Tcyclomatic_complexity=20 -Tnloc=200 -Tparameter_count=7 
 https://github.com/marketplace/actions/lizard-runner
 ```
 
+### ローカル動作確認
+* [ローカルPC内でGithub Actionsを実行する – ‘nekos/act’](https://genzouw.com/entry/2023/05/02/083434/3510/)
+* [GitHub Actionsをローカルで実行する(nektos/act)](https://www.memory-lovers.blog/entry/2022/11/13/120000)
+* [【ACT】GitHub Actions のローカル実行ツール使ってみた](https://qiita.com/wwalpha/items/6c303dcf04e236238315)
+* [【新規ツール探し】GitHub Actionsを最速テストできる Act「簡単に動かせすぎてビビった」](https://blog.framinal.life/entry/2022/12/02/101413)
+
 ### 分析
 * [GitHub Actionsのワークフローを可視化するactions-timelineを作った](https://zenn.dev/cybozu_ept/articles/20231002_actions_timeline)
 
