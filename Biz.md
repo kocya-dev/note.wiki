@@ -8,3 +8,5 @@
   * [温海地域乗合タクシー](https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/infomation/atsumi/atkikakuR21005.files/0510gaido.pdf)
   * [温海地域乗合タクシー 乗合タクシーに関する アンケート調査結果 令和4年](https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/infomation/atsumi/atkikakuR21005.files/anketo.pdf)
     * 外出頻度、利用頻度などの事例あり
+
+front いつまで
