@@ -2,12 +2,12 @@ latest api spec update
 
 |カテゴリ|ページ|
 |---|---|
-|AWS|[[aws notes]]<br>[[aws cdk]]<br>[[aws tips]]<br>[[aws community]]|
-|管理|[[PM]]|
-|設計、実装|[[DB]]<br>[[バッチ処理]]<br>[[Java]]<br>[[JavaScript]]<br>[[rules]]<br>[[react]] [[vue]]<br>[[設計手法]]|
+|AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
+|管理|[[PM]] / [[scrum]]|
+|設計、実装|[[DB]]<br>[[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[rules]]<br>[[react]] / [[vue]]<br>[[設計手法]]|
 |テスト|[[test]] [[jest]] [[OpenAPI]] [[e2e]] |
-|ツール|[[git]]<br>[[GitHub tips]]<br>[[WSL]]|
-|その他|[[総合]]<br>[[生産管理]]<br>[[other]]<br>[[scrum]]<br>[[IPA]]<br>[[robot]]<br>[[Biz]]|
+|ツール|[[git]] / [[GitHub tips]] / [[WSL]]|
+|その他|[[総合]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]]|
 
 https://twitter.com/home  
 https://quickref.me/  
