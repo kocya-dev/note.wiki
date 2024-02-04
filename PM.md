@@ -1,0 +1,1 @@
+* [COCOMO（ココモ法）とは何か？システム開発の工数・期間の見積り](https://ssaits.jp/promapedia/method/cocomo-model.html)
