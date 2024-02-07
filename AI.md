@@ -1,0 +1,1 @@
+* [RAGの実案件に取り組んできた今までの知見をまとめてみた](https://dev.classmethod.jp/articles/rag-knowledge-on-real-projects/)
