@@ -4,8 +4,8 @@ latest api spec update
 |---|---|
 |AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
 |管理|[[PM]] / [[scrum]]|
-|設計、実装|[[DB]]<br>[[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[rules]]<br>[[react]] / [[vue]]<br>[[設計手法]]|
-|テスト|[[test]] [[jest]] [[OpenAPI]] [[e2e]] |
+|設計、実装|[[DB]]<br>[[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[rules]]<br>[[react]] / [[vue]]<br>[[設計手法]]| / [[OpenAPI]]
+|テスト|[[test]] / [[jest]] / [[e2e]] |
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]]|
 |その他|[[総合]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]]|
 
