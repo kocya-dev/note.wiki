@@ -27,8 +27,6 @@ https://quickref.me/
 
 * [ロボット産業に激変の予兆…安川もファナックも気がつけず](https://www.youtube.com/watch?v=8sXKR13xd7g)
 * [海外のCDKの知見を学ぼう！ Advanced AWS CDK: Lessons learned from 4 years of use COM302 参加レポート #AWSreInvent2023](https://dev.classmethod.jp/articles/com302-advanced-aws-cdk-lessons-learned-from-4-years-of-use-com302-participation-report/)
-* [和田卓人氏が教える、自動テストの使い方　学びを自動テストとして書く「学習用テスト」という考え方](https://logmi.jp/tech/articles/329178)
-* [t_wadaさんと「単体テストの使い方/考え方」の疑問点についてディスカッションしました](https://swet.dena.com/entry/2023/11/13/170000)
 * [GitHub、Copilotの将来像となる「Copilot Workspace」発表。人間がコードを書くことなく、Copilotが仕様作成からコード作成、デバッグまで実行。GitHub Universe 2023](https://www.publickey1.jp/blog/23/githubcopilotcopilot_workspacecopilotcopilotgithub_universe_2023.html)
 * [［速報］GitHub、開発サイクルの全場面でCopilotを提供する戦略。モバイルアプリ化、GitHub.comサイト上での提供など発表、GitHub Universe 2023
 ](https://www.publickey1.jp/blog/23/githubcopilotgithubcomgithub_universe_2023.html)
