@@ -2,3 +2,11 @@
 * [【OpenAPI】Stoplight Studioを活用して快適＆高速にAPI定義を書く方法｜Offers Tech Blog](https://zenn.dev/offers/articles/20220530-openapi_stoplight)
 * [Stoplight Studio×Redocで理想的なAPIリファレンスを作成してみた](https://techblog.cartaholdings.co.jp/entry/archives/7892)
 * [OpenAPI定義ファイルを分割して管理し易くする](https://zenn.dev/yamatonokuni/articles/f7801d8dcbebad)
+
+### 開発
+
+* openapi ローカルでmockサーバ立ち上げ
+```
+npm i  @stoplight/prism-cli
+npx prisma mock <yaml file name>
+```
