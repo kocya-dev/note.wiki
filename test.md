@@ -1,3 +1,4 @@
+* [変更容易性と理解容易性を支える自動テスト（2024/02版）](https://speakerdeck.com/twada/automated-test-knowledge-from-savanna-202402-yapc-hiroshima-edition)
 * [【アーカイブ動画】t-wadaさんが後世に残したい、実録レガシーコード改善](https://www.youtube.com/watch?v=WQRU_BJaVoU)
 * [バックエンドのテスト戦略について](https://zenn.dev/yangyang/articles/181a075fc8ef30)
 * [メルカリ - ユニットテストのガイドラインを作成しました](https://engineering.mercari.com/blog/entry/20220418-e406d51f15/)
