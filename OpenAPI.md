@@ -3,7 +3,7 @@
 * [Stoplight Studio×Redocで理想的なAPIリファレンスを作成してみた](https://techblog.cartaholdings.co.jp/entry/archives/7892)
 * [OpenAPI定義ファイルを分割して管理し易くする](https://zenn.dev/yamatonokuni/articles/f7801d8dcbebad)
 
-### 開発
+### tips
 
 * openapi ローカルでmockサーバ立ち上げ
 ```
