@@ -26,6 +26,7 @@ lambdaの同時起動数をモニタリングして拡張検討必要
 * [新人の方によく展開している有益な情報](https://qiita.com/kazuo_reve/items/d1a3f0ee48e24bba38f1)
 
 ## その他
+* [拡散の科学](https://marketing.twitter.com/content/dam/marketing-twitter/apac/ja/insights/kakusan/kakusan.pdf)
 * [令和4年度燃料安定供給対策に関する調査 （鉱業原簿登録システム・石油情報システムの更改に係る要件定義に関する調査）石油情報システムの更改に係る要件定義に関する調査報告書 2023年1月31日 アビームコンサルティング株式会社](https://www.meti.go.jp/meti_lib/report/2022FY/000249.pdf)
 * [RFPの書き方](https://tact-info.com/column.html)
 * [VSCodeのワークスペースを素早く切り替える](https://zenn.dev/collabostyle/articles/339b49502fad40)
