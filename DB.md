@@ -1,5 +1,7 @@
 * [データベース研修 パーソル](https://speakerdeck.com/techtekt/detabesuyan-xiu)
 
+* [RDBアンチパターンと戦う - 削除フラグ 完全攻略ガイド / delete flag](https://speakerdeck.com/soudai/delete-flag)
+
 ## PostgreSQL
 
 * [Amazon Aurora PostgreSQL](https://d1.awsstatic.com/events/jp/2017/summit/slide/D2T1-3.pdf)
