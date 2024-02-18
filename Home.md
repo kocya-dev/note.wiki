@@ -7,7 +7,7 @@ latest api spec update
 |設計、実装|[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] |
 |テスト|[[test]] / [[jest]] / [[e2e]] |
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]]|
-|その他|[[総合]] / [[mind]] <br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]]|
+|その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]]|
 
 https://twitter.com/home  
 https://quickref.me/  
