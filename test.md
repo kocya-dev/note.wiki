@@ -1,4 +1,4 @@
-h3. 思想
+### 思想
 
 * [変更容易性と理解容易性を支える自動テスト（2024/02版）](https://speakerdeck.com/twada/automated-test-knowledge-from-savanna-202402-yapc-hiroshima-edition)
 * [和田卓人氏が教える、自動テストの使い方　学びを自動テストとして書く「学習用テスト」という考え方](https://logmi.jp/tech/articles/329178)
@@ -8,7 +8,7 @@ h3. 思想
 * [メルカリ - ユニットテストのガイドラインを作成しました](https://engineering.mercari.com/blog/entry/20220418-e406d51f15/)
 * [プライベートメソッドのテストは書かないもの？](https://t-wada.hatenablog.jp/entry/should-we-test-private-methods)
 
-h3. テストツール
+### テストツール
 
 * [Storybook 7 を Vue 3 + TypeScript ではじめよう！](https://zenn.dev/sa2knight/books/storybook-7-with-vue-3)
 * [module.exports されていない関数を Jest でテストする](https://scrapbox.io/hacks/module.exports_%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E9%96%A2%E6%95%B0%E3%82%92_Jest_%E3%81%A7%E3%83%86%E3%82%B9%E3%83%88%E3%81%99%E3%82%8B)
