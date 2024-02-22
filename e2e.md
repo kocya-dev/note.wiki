@@ -1,3 +1,4 @@
+* [Playwrightのレポート機能を調べてみた](https://daipresents.com/2024/02/22/playwright-reporter/)
 * [Cypress vs Selenium vs Playwright vs Puppeteer speed comparison](https://www.checklyhq.com/blog/cypress-vs-selenium-vs-playwright-vs-puppeteer-speed-comparison/)
 * [テストツールトレンド2022](https://2022.stateofjs.com/ja-JP/libraries/testing/)
 * [CypressからPlaywrightに移行しました](https://developers.prtimes.jp/2023/04/10/migrate-from-cypress-to-playwright/)
