@@ -6,6 +6,10 @@
 
 [lambda実行環境をECRに登録、lambda実行](https://dev.classmethod.jp/articles/aws-cdk-v2-create-ecr-repo-push-image-execute-on-lambda/)
 
+## RDS
+
+* [Amazon RDS for PostgreSQL 16.1 から TLS 1.3 がサポート ...](https://dev.classmethod.jp/articles/rds-postgresql-tlsv_1_3/)
+
 ## Amazon Time Sync Service
 * [Amazon Time Sync Service で時間を維持する](https://aws.amazon.com/jp/blogs/news/keeping-time-with-amazon-time-sync-service/)
 * [Windows インスタンスの時刻の設定](https://docs.aws.amazon.com/ja_jp/AWSEC2/latest/WindowsGuide/windows-set-time.html)
