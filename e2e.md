@@ -12,6 +12,7 @@
 * [Cypressのカスタムコマンドを用いたVue.jsの効率的なE2Eテスト実装](https://techblog.zozo.com/entry/cypress-e2e-test-for-vuejs)
 * [Cypress で html テストレポート (mochawesome) を出力する](https://qiita.com/kobanyan/items/11c67118051c152fdb69)
 * [Cypressテストレポート出力でハマった件](https://qiita.com/ryuseiyarou/items/9915e84211b8a9f12321)
+* [Cypressを使ったE2EテストをGithubActionsで回して結果をHTMLレポートでまとめる](https://qiita.com/dai_zamurai/items/c034c7644b74b2c61107)
 
 #### reporter
 setup
