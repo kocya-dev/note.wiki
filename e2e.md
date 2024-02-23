@@ -31,3 +31,9 @@ cypress.config.js
   }
 }
 ```
+run
+```
+npx cypress run # mochawesome-report以下に生成
+npx mochawesome-merge | Out-File -Encoding Default mochawesome.json # エンコードをUTF-8にする
+npx mochawesome-report-generator mochawesome.json 
+```
