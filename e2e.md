@@ -1,7 +1,11 @@
 * [Playwrightのレポート機能を調べてみた](https://daipresents.com/2024/02/22/playwright-reporter/)
 * [Cypress vs Selenium vs Playwright vs Puppeteer speed comparison](https://www.checklyhq.com/blog/cypress-vs-selenium-vs-playwright-vs-puppeteer-speed-comparison/)
 * [テストツールトレンド2022](https://2022.stateofjs.com/ja-JP/libraries/testing/)
+* [E2E 自動テストの布教に立ち塞がる5つの壁と打ち込んだ楔](https://zenn.dev/magicmoment/articles/e2e-test-20231219)
+
+### Cypress
+
 * [CypressからPlaywrightに移行しました](https://developers.prtimes.jp/2023/04/10/migrate-from-cypress-to-playwright/)
 * [CypressはPlaywrightに負けてない](https://qiita.com/ay5399/items/d6959d20b6a05b52f60e)
 * [Cypressまとめてみた～概要&推しポイント・導入方法・デメリットまで! 特盛版～](https://blog.ecbeing.tech/entry/2021/04/08/114500)
-* [E2E 自動テストの布教に立ち塞がる5つの壁と打ち込んだ楔](https://zenn.dev/magicmoment/articles/e2e-test-20231219)
+* [Cypress で Vue 3 コンポーネントを楽々テストしちゃおう](https://zenn.dev/sa2knight/articles/cypress_component_test_for_vue)
