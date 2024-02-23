@@ -9,3 +9,4 @@
 * [CypressはPlaywrightに負けてない](https://qiita.com/ay5399/items/d6959d20b6a05b52f60e)
 * [Cypressまとめてみた～概要&推しポイント・導入方法・デメリットまで! 特盛版～](https://blog.ecbeing.tech/entry/2021/04/08/114500)
 * [Cypress で Vue 3 コンポーネントを楽々テストしちゃおう](https://zenn.dev/sa2knight/articles/cypress_component_test_for_vue)
+* [Cypressのカスタムコマンドを用いたVue.jsの効率的なE2Eテスト実装](https://techblog.zozo.com/entry/cypress-e2e-test-for-vuejs)
