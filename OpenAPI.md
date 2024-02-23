@@ -16,3 +16,5 @@ npx prism mock <yaml file name>
 npm i @redocly/cli
 npx @redocly/cli build-docs <input yaml path> -o <output html path>
 ```
+
+※ allOfを使った上書きも正しく反映される (https://qiita.com/tashinoso/items/1437ae404cf129d97f2a)
