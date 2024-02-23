@@ -8,5 +8,11 @@
 * openapi ローカルでmockサーバ立ち上げ
 ```
 npm i  @stoplight/prism-cli
-npx prisma mock <yaml file name>
+npx prism mock <yaml file name>
+```
+
+* html生成
+```
+npm i @redocly/cli
+npx @redocly/cli build-docs <input yaml path> -o <output html path>
 ```
