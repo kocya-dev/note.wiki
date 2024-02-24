@@ -12,6 +12,7 @@
 * [VitestのカスタムマッチャでTRPCErrorをテストする](https://zenn.dev/catnose99/scraps/420e060917059f)
 * [【Vitest】絶賛開発中のVitestを使ってみる](https://qiita.com/tak001/items/3491758d95bfee2c65bc)
 * [Jest本をVitestで試してみる](https://zenn.dev/kazokmr/scraps/05b8d7a1caa919)
+* [テストフレームワークをJestからVitest に移管した手順と得た知見](https://qiita.com/itouoti/items/6f03065c68baf4245b2f)
 
 ### 並列化ネタ
 
