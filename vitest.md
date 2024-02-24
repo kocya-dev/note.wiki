@@ -9,4 +9,9 @@
 * [Jest → Vitest に移行してみた感想・速度の比較など](https://zenn.dev/cside/articles/5417f9b3116e46)
 * [VitestのカスタムマッチャでTRPCErrorをテストする](https://zenn.dev/catnose99/scraps/420e060917059f)
 * [【Vitest】絶賛開発中のVitestを使ってみる](https://qiita.com/tak001/items/3491758d95bfee2c65bc)
+* [Jest本をVitestで試してみる](https://zenn.dev/kazokmr/scraps/05b8d7a1caa919)
+
+#### 並列化ネタ
+
 * [JestとVitestのisolateについて](https://zenn.dev/cside/articles/5417f9b3116e46)
+* [Vitestの並列実行が快適だった](https://pc.atsuhiro-me.net/entry/2022/02/28/163920)
