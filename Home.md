@@ -5,7 +5,7 @@ latest api spec update
 |AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
 |管理|[[PM]] / [[scrum]]|
 |設計、実装|[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] |
-|テスト|[[test]] / [[jest]] / [[e2e]] |
+|テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] |
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]]|
 |その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]]|
 
