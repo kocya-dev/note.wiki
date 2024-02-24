@@ -1,9 +1,11 @@
-### 公式
+# vitest
+
+## 公式
 
 * [Test API Reference](https://vitest.dev/api/#test-api-reference)
 * [Configuring Vitest](https://vitest.dev/config/#configuring-vitest)
 
-### 記事
+## 記事
 
 * [vi.fnとvi.spyOnの違い](https://scrapbox.io/mrsekut-p/vi.fn%E3%81%A8vi.spyOn%E3%81%AE%E9%81%95%E3%81%84)
 * [Jest → Vitest に移行してみた感想・速度の比較など](https://zenn.dev/cside/articles/5417f9b3116e46)
@@ -11,7 +13,7 @@
 * [【Vitest】絶賛開発中のVitestを使ってみる](https://qiita.com/tak001/items/3491758d95bfee2c65bc)
 * [Jest本をVitestで試してみる](https://zenn.dev/kazokmr/scraps/05b8d7a1caa919)
 
-#### 並列化ネタ
+### 並列化ネタ
 
 * [JestとVitestのisolateについて](https://zenn.dev/cside/articles/5417f9b3116e46)
 * [Vitestの並列実行が快適だった](https://pc.atsuhiro-me.net/entry/2022/02/28/163920)
