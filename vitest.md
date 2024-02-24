@@ -18,3 +18,10 @@
 
 * [JestとVitestのisolateについて](https://zenn.dev/cside/articles/5417f9b3116e46)
 * [Vitestの並列実行が快適だった](https://pc.atsuhiro-me.net/entry/2022/02/28/163920)
+
+## 関連パッケージ
+
+```
+@vitest/ui # test reporter
+@vitest/coverage-v8 # coverage reporter
+```
