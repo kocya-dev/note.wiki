@@ -1,3 +1,10 @@
+### 公式
+
+* [Test API Reference](https://vitest.dev/api/#test-api-reference)
+* [Configuring Vitest](https://vitest.dev/config/#configuring-vitest)
+
+### 記事
+
 * [vi.fnとvi.spyOnの違い](https://scrapbox.io/mrsekut-p/vi.fn%E3%81%A8vi.spyOn%E3%81%AE%E9%81%95%E3%81%84)
 * [Jest → Vitest に移行してみた感想・速度の比較など](https://zenn.dev/cside/articles/5417f9b3116e46)
 * [VitestのカスタムマッチャでTRPCErrorをテストする](https://zenn.dev/catnose99/scraps/420e060917059f)
