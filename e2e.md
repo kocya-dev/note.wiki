@@ -3,6 +3,7 @@
 * [テストツールトレンド2022](https://2022.stateofjs.com/ja-JP/libraries/testing/)
 * [E2E 自動テストの布教に立ち塞がる5つの壁と打ち込んだ楔](https://zenn.dev/magicmoment/articles/e2e-test-20231219)
 * [E2Eテスト自動化変遷 〜ノーコードからCypress、そしてPlaywrightへ〜](https://www.estie.jp/blog/entry/2023/09/19/133816)
+* [SafeTest](https://github.com/kolodny/safetest)
 
 ### Cypress
 
