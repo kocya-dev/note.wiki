@@ -5,6 +5,14 @@
 * [E2Eテスト自動化変遷 〜ノーコードからCypress、そしてPlaywrightへ〜](https://www.estie.jp/blog/entry/2023/09/19/133816)
 * [SafeTest](https://github.com/kolodny/safetest)
 
+### Playright
+
+* [data-testidはいつ使うべきか？そもそも使うべきなのか？ ](https://future-architect.github.io/articles/20231128a/)
+* [Playwright を使用した E2E テスト (feat. Cypress)](https://zenn.dev/cloud_ace/articles/5024fa2fefcb9f)
+* [E2E テストの決定版！ テスト開発の効率が爆上がりする Playwright (TypeScript版)](https://zenn.dev/takakiriy/articles/8db2c1b95079e3)
+* [PlaywrightによるHTML要素の指定](https://web.biz-prog.net/playwright/locators.html)
+* [idやclassを使ってテストを書くのは、もはやアンチパターンである](https://qiita.com/akameco/items/519f7e4d5442b2a9d2da)
+
 ### Cypress
 
 * [CypressからPlaywrightに移行しました](https://developers.prtimes.jp/2023/04/10/migrate-from-cypress-to-playwright/)
