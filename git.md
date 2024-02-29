@@ -2,3 +2,4 @@
 * [Gitでマージ済みのブランチを一括削除する](https://motemen.hatenablog.com/entry/2023/10/git-delete-merged-branches)
 
 * [Git フック管理ツール「Lefthook」の紹介](https://zenn.dev/sukesan0720/articles/87a8c005f82522)
+* [gitでstashが面倒なあなたにautostash](https://zenn.dev/moozaru/articles/5e158b28785f71)
