@@ -11,7 +11,6 @@
 * [GitHub Actions上でテストを約3倍早くした話](https://kakehashi-dev.hatenablog.com/entry/2023/03/14/103000)
 * [ついに最強のCI/CDが完成した 〜巨大リポジトリで各チームが独立して・安全に・高速にリリースする〜](https://techblog.zozo.com/entry/the-best-cicd)
 
-
 * [EC2からのECS移行においてIaCとCDをどう変えたか](https://speakerdeck.com/shonansurvivors/transitioning-from-ec2-to-ecs-adapting-iac-and-cd-strategies)
 * [JIRAとGitHub Actionsを活用した複数環境へのデプロイトレーサビリティ向上の取り組み](https://blog.kinto-technologies.com/posts/2023-04-06-deploy-traceability/)
   * `.github/release.yml`　とリリースノート自動生成
@@ -26,11 +25,14 @@
 * [AWS CDKでdiffが出るのにdeployでnochangesになる](https://www.hacktotech.net/entry/cdk-diff-deploy-nochanges)
 * [CI/CDサービスからCDKでデプロイする際、差分がないはずなのにno changeにならない原因と対策](https://dev.classmethod.jp/articles/why-cdk-diffs-in-cicd-environment/)
 
+## proxy
+
 * [proxy経由で社内からgithubにアクセスする。](https://qiita.com/rbtnn/items/a74c38c05d70cde7fe11)
 * [proxy 経由で 社内から github にアクセスする方法](https://cointoss.hatenablog.com/entry/20110811/1313067890)
 * [GitHubにSSHで接続する](https://toshiocp.com/entry/2022/08/15/170456)
 
 ### Lizard
+
 ```
 pip install lizard
 lizard -l java --html -Tcyclomatic_complexity=20 -Tnloc=200 -Tparameter_count=7 -o index.html
