@@ -6,8 +6,12 @@
 * [[GitHub Actions]ファイルの差分や更新状態を元にStepの実施を切り分けてみる](https://dev.classmethod.jp/articles/switch-step-by-file-conditions/)
 * [npm workspaces 環境で dorny/paths-filter を使って、workspaces ごとの GitHub Actions の実行を制御してみた](https://dev.classmethod.jp/articles/controlling-github-actions-for-workspaces-with-dorny-paths-filter-in-npm-workspaces-environment/)
 
+## 速度改善
 
+* [GitHub Actions上でテストを約3倍早くした話](https://kakehashi-dev.hatenablog.com/entry/2023/03/14/103000)
 * [ついに最強のCI/CDが完成した 〜巨大リポジトリで各チームが独立して・安全に・高速にリリースする〜](https://techblog.zozo.com/entry/the-best-cicd)
+
+
 * [EC2からのECS移行においてIaCとCDをどう変えたか](https://speakerdeck.com/shonansurvivors/transitioning-from-ec2-to-ecs-adapting-iac-and-cd-strategies)
 * [JIRAとGitHub Actionsを活用した複数環境へのデプロイトレーサビリティ向上の取り組み](https://blog.kinto-technologies.com/posts/2023-04-06-deploy-traceability/)
   * `.github/release.yml`　とリリースノート自動生成
@@ -19,6 +23,8 @@
 * [GitHub Apps / GitHub Actionsを使って別のリポジトリにファイルをコピーするPRを作成する](https://zenn.dev/mh4gf/articles/copy-file-to-another-repository)
 * [GitHub CLIを使ってターミナルでGitHub Actionsを操作する](https://github.blog/jp/2021-05-10-work-with-github-actions-in-your-terminal-with-github-cli/)
 * [GitHub Actions で別のリポジトリに git push する](https://github.com/kocya-dev/note/wiki/github-tips/_edit)
+* [AWS CDKでdiffが出るのにdeployでnochangesになる](https://www.hacktotech.net/entry/cdk-diff-deploy-nochanges)
+* [CI/CDサービスからCDKでデプロイする際、差分がないはずなのにno changeにならない原因と対策](https://dev.classmethod.jp/articles/why-cdk-diffs-in-cicd-environment/)
 
 * [proxy経由で社内からgithubにアクセスする。](https://qiita.com/rbtnn/items/a74c38c05d70cde7fe11)
 * [proxy 経由で 社内から github にアクセスする方法](https://cointoss.hatenablog.com/entry/20110811/1313067890)
