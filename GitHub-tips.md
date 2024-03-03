@@ -1,5 +1,7 @@
 # GitHub Tips
 
+[[GitHub Actions]]
+
 * [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
 * [GitHub Actionsのworking-directory](https://pc.atsuhiro-me.net/entry/2021/02/04/144553)
 * [GitHub Actions で Artifacts v4 が一般利用可能になりました](https://dev.classmethod.jp/articles/github-actions-artifacts-v4-now-generally-available/)
