@@ -3,7 +3,7 @@
 |カテゴリ|ページ|
 |---|---|
 |AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
-|管理|[[PM]] / [[scrum]]|
+|管理|[[PM]] / [[scrum]] / [[思想]]|
 |設計、実装|[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] |
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] |
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]]|
