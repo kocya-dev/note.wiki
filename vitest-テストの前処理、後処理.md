@@ -1,12 +1,10 @@
 vitest.setup.ts (vitest.configでsetupFilesに指定したsetupファイル)
 
 ```ts
-beforeAll(() => {
-  console.log("setup.beforeAll");
-});
-afterAll(() => {
-  console.log("setup.afterAll");
-});
+beforeAll(() => { console.log("setup.beforeAll"); });
+afterAll(() => { console.log("setup.afterAll"); });
+beforeEach(() => { console.log("setup.beforeEach"); });
+afterEach(() => { console.log("setup.afterEach"); });
 ```
 
 example.test.ts
@@ -40,11 +38,13 @@ stdout | test\example.test.ts:16:15
 child.beforeAll
 
 stdout | test/example.test.ts > parent > child > test
+setup.beforeEach
 parent.beforeEach
 child.beforeEach
 test
 child.afterEach
 parent.afterEach
+setup.afterEach
 
 stdout | test\example.test.ts:19:15
 child.afterAll
