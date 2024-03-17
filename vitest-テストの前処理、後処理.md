@@ -14,10 +14,12 @@ example.test.ts
 ```ts
 describe("parent", () => {
   beforeAll(() => { console.log("parent.beforeAll"); });
+  afterAll(() => { console.log("parent.afterAll"); });
   beforeEach(() => { console.log("parent.beforeEach"); });
   afterEach(() => { console.log("parent.afterEach"); });
   describe("child", () => {
     beforeAll(() => { console.log("child.beforeAll"); });
+    afterAll(() => { console.log("child.afterAll"); });
     beforeEach(() => { console.log("child.beforeEach"); });
     afterEach(() => { console.log("child.afterEach"); });
     it("test", async () => { console.log("test"); });
@@ -49,4 +51,7 @@ child.afterAll
 
 stdout | test\example.test.ts:6:13
 parent.afterAll
+
+stdout | vitest.setup.ts:5:11
+setup.afterAll
 ```
