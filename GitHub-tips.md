@@ -9,7 +9,7 @@
 * [GitHub Actions で Artifacts v4 が一般利用可能になりました](https://dev.classmethod.jp/articles/github-actions-artifacts-v4-now-generally-available/)
 * [[GitHub Actions]ファイルの差分や更新状態を元にStepの実施を切り分けてみる](https://dev.classmethod.jp/articles/switch-step-by-file-conditions/)
 * [npm workspaces 環境で dorny/paths-filter を使って、workspaces ごとの GitHub Actions の実行を制御してみた](https://dev.classmethod.jp/articles/controlling-github-actions-for-workspaces-with-dorny-paths-filter-in-npm-workspaces-environment/)
-
+* [業務で使えるかもしれない…！？GitHub Actions の Tips 集 / CI/CD Test Night #7](https://speakerdeck.com/ponkio_o/ci-cd-test-night-number-7)
 ## CDK cache
 
 * [AWS CDK on CI/CD パイプライン](https://speakerdeck.com/wakatsuki/cd-paipurain)
