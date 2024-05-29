@@ -10,6 +10,10 @@
 * [[GitHub Actions]ファイルの差分や更新状態を元にStepの実施を切り分けてみる](https://dev.classmethod.jp/articles/switch-step-by-file-conditions/)
 * [npm workspaces 環境で dorny/paths-filter を使って、workspaces ごとの GitHub Actions の実行を制御してみた](https://dev.classmethod.jp/articles/controlling-github-actions-for-workspaces-with-dorny-paths-filter-in-npm-workspaces-environment/)
 * [業務で使えるかもしれない…！？GitHub Actions の Tips 集 / CI/CD Test Night #7](https://speakerdeck.com/ponkio_o/ci-cd-test-night-number-7)
+* [【Elixir】compile, lint, formatの結果をGitHub ActionのJob Summaryに表示する](https://zenn.dev/koga1020/articles/133dc3bc5fbb6f)
+* [GitHub Actions ジョブサマリー機能を使う](https://developer.mamezou-tech.com/blogs/2022/05/14/github-actions-job-summaries/)
+* [GitHub Actions Job SummariesでJestのカバレッジレポートを表示する](https://blog.chick-p.work/blog/github-actions-job-summary)
+
 ## CDK cache
 
 * [AWS CDK on CI/CD パイプライン](https://speakerdeck.com/wakatsuki/cd-paipurain)
