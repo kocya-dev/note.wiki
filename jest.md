@@ -11,3 +11,5 @@ jest -t ^[ui]t // it, utから始まる名称のtestを実施
 * [Jestテストの並行実行と逐次実行をちゃんと理解する](https://qiita.com/noriaki/items/5d800ea1813c465a0a11)
 
 * [Jest カバレッジレポート [coverageReporters]](https://qiita.com/dpkawa/items/7bdc4b5bad6207ef37d8)
+
+* [CI 環境でのユニットテストの実行時間を2倍速くした話 (Jest + Mongo DB + Circle CI)](https://engineering.meetsmore.com/entry/2021/01/21/134930)
