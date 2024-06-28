@@ -6,6 +6,7 @@
 |管理|[[PM]] / [[scrum]] / [[思想]]|
 |デザイン|[[UI/UX]]|
 |設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] |
+|OS   |[[win]]|
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] |
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]]|
 |その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] <br> [[監視]]|
