@@ -1,0 +1,1 @@
+* [OSごとのデフォルトインストール.NETバージョン](https://learn.microsoft.com/ja-jp/dotnet/framework/get-started/system-requirements#client-operating-systems)
