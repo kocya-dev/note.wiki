@@ -3,3 +3,4 @@
 
 * [Git フック管理ツール「Lefthook」の紹介](https://zenn.dev/sukesan0720/articles/87a8c005f82522)
 * [gitでstashが面倒なあなたにautostash](https://zenn.dev/moozaru/articles/5e158b28785f71)
+* [【Git】同じコンフリクト解消を繰り返している人に教えたい「git rerere」](https://qiita.com/_ken_/items/64856e91e062b325590f)
