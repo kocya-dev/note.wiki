@@ -35,3 +35,7 @@
 ## S3
 * Black Belt
   * [Amazon S3 コスト最適化編](https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2023_Amazon-S3-CostOptimization_0602_v1.pdf)
+
+## Cloudfront
+
+* [キャッシュ制御の観点で見る CloudFront](https://tech.nri-net.com/entry/cloudfront_in_terms_of_cache_control?utm_content=300478482&utm_medium=social&utm_source=twitter&hss_channel=tw-1427218261691703306)
