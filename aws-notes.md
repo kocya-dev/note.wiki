@@ -23,6 +23,11 @@
 
 * [マルチテナント環境構成 QuickStart のデプロイメントガイドを読み進めた人のメモ](https://gist.github.com/noid11/61f89741da2c6a55db98de5b7d223d20)
 
+### Amplify
+
+* [aws-amplify と @aws-amplify/ui-react モジュールを v6 にアップデートしてみた](https://blog.usize-tech.com/upgrade-amplify-ui-v6/)
+* [Amplify Docs - Migrate from v5 to v6](https://docs.amplify.aws/gen1/react-native/build-a-backend/auth/auth-migration-guide/)
+
 ## App Runner / ECS Fargate
 * [App RunnerはECS for Fargateを置き換える存在になるか](https://iridge-tech.hatenablog.com/entry/2022/08/09/120000)
 
