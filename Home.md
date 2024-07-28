@@ -27,6 +27,7 @@ https://codebase.show/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
+* [2024年7月27日時点におけるAWS CodeCommitとAmazon CloudSearchの新規利用に関して](https://dev.classmethod.jp/articles/aws-start-to-restrict-codecommit-and-cloudsearch/)
 * [アジャイルを採用したソフトウェアプロジェクトの失敗率はその他の手法と比べて268％も高いことが判明](https://gigazine.net/news/20240607-higher-failure-rates-for-agile/)
 * [注目のITサービスを支えるアーキテクチャ特集 技術選定のポイントと今後の展望](https://findy-tools.io/articles/architecture1/11)
 * [ロボット産業に激変の予兆…安川もファナックも気がつけず](https://www.youtube.com/watch?v=8sXKR13xd7g)
