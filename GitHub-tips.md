@@ -13,6 +13,7 @@
 * [【Elixir】compile, lint, formatの結果をGitHub ActionのJob Summaryに表示する](https://zenn.dev/koga1020/articles/133dc3bc5fbb6f)
 * [GitHub Actions ジョブサマリー機能を使う](https://developer.mamezou-tech.com/blogs/2022/05/14/github-actions-job-summaries/)
 * [GitHub Actions Job SummariesでJestのカバレッジレポートを表示する](https://blog.chick-p.work/blog/github-actions-job-summary)
+* [GitHub Actions の if と env](https://zenn.dev/matken/articles/github-actions-if-and-env)
 
 ## CDK cache
 
