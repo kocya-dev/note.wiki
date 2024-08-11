@@ -9,7 +9,7 @@
 |OS   |[[win]]|
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] |
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]]|
-|その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] <br> [[監視]]|
+|その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] <br> [[監視]]　<br>[[コンパイラ]]|
 
 https://twitter.com/home  
 https://quickref.me/  
