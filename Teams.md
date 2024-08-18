@@ -1,0 +1,2 @@
+* [Microsoft Teams 内の Office 365 コネクタの廃止(Incoming Webhookの移行)](https://qiita.com/tomoyasasaki1204/items/48ea14c442ea80171daa)
+* [TeamsのIncomming Webhookコネクタが廃止されるようなのでPowerAutomateのワークフローに移行してみる](https://qiita.com/fukasawah/items/896c3638c203a973c2f0)
