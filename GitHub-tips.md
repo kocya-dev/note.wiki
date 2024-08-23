@@ -4,6 +4,7 @@
 
 ## GitHub Actions全般
 
+* [高コスパで電力効率のよい Arm ベースの GitHub Actions Runner を使っていく](https://developer.mamezou-tech.com/blogs/2024/06/05/github-actions-arm-based-runners/)
 * [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
 * [GitHub Actionsのworking-directory](https://pc.atsuhiro-me.net/entry/2021/02/04/144553)
 * [GitHub Actions で Artifacts v4 が一般利用可能になりました](https://dev.classmethod.jp/articles/github-actions-artifacts-v4-now-generally-available/)
