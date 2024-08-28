@@ -1,1 +1,2 @@
+* [Engineering Management Triangle](https://github.com/engineering-manager-meetup/engineering-management-triangle?tab=readme-ov-file#engineering-management-triangle)
 * [connpass: Engineering Manager Meetup - 資料](https://engineering-manager-meetup.connpass.com/presentation/)
