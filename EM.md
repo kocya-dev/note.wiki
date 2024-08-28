@@ -1,0 +1,1 @@
+* [connpass: Engineering Manager Meetup - 資料](https://engineering-manager-meetup.connpass.com/presentation/)
