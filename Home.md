@@ -4,7 +4,7 @@
 |---|---|
 |AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
 |管理|[[PM]] / [[scrum]] / [[思想]] <br> [[EM]]|
-|デザイン|[[UI/UX]]|
+|デザイン|[[UI/UX]]<br>[[チャート]]|
 |設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] |
 |OS   |[[win]]|
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
