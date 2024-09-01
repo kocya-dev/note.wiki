@@ -28,6 +28,7 @@ https://codebase.show/
 
 ### news
 
+* [長期運用プロダクトの開発速度を維持し続けるためのリファクタリング実践例](https://speakerdeck.com/wataruss/chang-qi-yun-yong-purodakutonokai-fa-su-du-wowei-chi-sisok-kerutamenorihuakutaringushi-jian-li)
 * [【AWS】近年の終了サービスから見るAWSの今後の方向性](https://qiita.com/bonjiko/items/d9376531f57e4008c3bd)
 * [2024年7月27日時点におけるAWS CodeCommitとAmazon CloudSearchの新規利用に関して](https://dev.classmethod.jp/articles/aws-start-to-restrict-codecommit-and-cloudsearch/)
 * [アジャイルを採用したソフトウェアプロジェクトの失敗率はその他の手法と比べて268％も高いことが判明](https://gigazine.net/news/20240607-higher-failure-rates-for-agile/)
