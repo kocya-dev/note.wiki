@@ -27,7 +27,7 @@ https://codebase.show/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
-
+* [CompressionStream でブラウザで gzip 圧縮する](https://zenn.dev/mizchi/articles/browser-gzip-inflate-deflate)
 * [長期運用プロダクトの開発速度を維持し続けるためのリファクタリング実践例](https://speakerdeck.com/wataruss/chang-qi-yun-yong-purodakutonokai-fa-su-du-wowei-chi-sisok-kerutamenorihuakutaringushi-jian-li)
 * [【AWS】近年の終了サービスから見るAWSの今後の方向性](https://qiita.com/bonjiko/items/d9376531f57e4008c3bd)
 * [2024年7月27日時点におけるAWS CodeCommitとAmazon CloudSearchの新規利用に関して](https://dev.classmethod.jp/articles/aws-start-to-restrict-codecommit-and-cloudsearch/)
