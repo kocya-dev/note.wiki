@@ -27,6 +27,8 @@ https://codebase.show/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
+
+* [GitHub ActionsでArm64が利用可能に：より高速で効率的なビルドシステムを提供](https://github.blog/jp/2024-06-07-arm64-on-github-actions-powering-faster-more-efficient-build-systems/)
 * [TypeScriptの不要なexportを自動で削除するOSS「ts-remove-unused」を開発しました](https://techblog.lycorp.co.jp/ja/20240906a)
 * [CompressionStream でブラウザで gzip 圧縮する](https://zenn.dev/mizchi/articles/browser-gzip-inflate-deflate)
 * [長期運用プロダクトの開発速度を維持し続けるためのリファクタリング実践例](https://speakerdeck.com/wataruss/chang-qi-yun-yong-purodakutonokai-fa-su-du-wowei-chi-sisok-kerutamenorihuakutaringushi-jian-li)
