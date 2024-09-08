@@ -1,0 +1,1 @@
+* [TypeScript5.2 で追加された using Declarations and Explicit Resource Management をテストで活用する](https://blog.nnn.dev/entry/2023/09/14/110000)
