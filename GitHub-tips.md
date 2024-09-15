@@ -4,6 +4,7 @@
 
 ## GitHub Actions全般
 
+* [GitHub Actionsの最適化どうしてる？ 開発者体験を向上させる運用術](https://findy.connpass.com/event/326645/)
 * [高コスパで電力効率のよい Arm ベースの GitHub Actions Runner を使っていく](https://developer.mamezou-tech.com/blogs/2024/06/05/github-actions-arm-based-runners/)
 * [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
 * [GitHub Actionsのworking-directory](https://pc.atsuhiro-me.net/entry/2021/02/04/144553)
