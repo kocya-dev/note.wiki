@@ -7,6 +7,7 @@
 * [バックエンドのテスト戦略について](https://zenn.dev/yangyang/articles/181a075fc8ef30)
 * [メルカリ - ユニットテストのガイドラインを作成しました](https://engineering.mercari.com/blog/entry/20220418-e406d51f15/)
 * [プライベートメソッドのテストは書かないもの？](https://t-wada.hatenablog.jp/entry/should-we-test-private-methods)
+* [フロントエンドテストにおける知見の宝庫を発見！「javascript-testing-best-practices」](https://zenn.dev/hrbrain/articles/18d4dbc2ac8e4f)
 
 ### テストツール
 
