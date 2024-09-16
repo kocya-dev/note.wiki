@@ -21,6 +21,7 @@ https://codebase.show/
 
 * コンサルティング会社　完全サバイバルマニュアル
 * [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
+* [Web Developer Conference 2024](https://web-study.connpass.com/event/321711/)
 
 ### resources
 
