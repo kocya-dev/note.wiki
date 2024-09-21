@@ -29,6 +29,7 @@ https://codebase.show/
 
 ### news
 
+* [静的サイトのCI/CDでも侮るなかれ！Docs as Codeに沿ったセキュアな開発プロセスの実践](https://speakerdeck.com/mhrtech/secure-docsascode-cicd-for-static-sites)
 * [開発者の定量・定性データを組み合わせて開発者体験を把握するための取り組み](https://speakerdeck.com/ham0215/kai-fa-zhe-noding-liang-ding-xing-detawozu-mihe-wasetekai-fa-zhe-ti-yan-woba-wo-surutamenoqu-rizu-mi)
 * [GitHub ActionsでArm64が利用可能に：より高速で効率的なビルドシステムを提供](https://github.blog/jp/2024-06-07-arm64-on-github-actions-powering-faster-more-efficient-build-systems/)
 * [TypeScriptの不要なexportを自動で削除するOSS「ts-remove-unused」を開発しました](https://techblog.lycorp.co.jp/ja/20240906a)
