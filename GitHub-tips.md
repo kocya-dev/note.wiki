@@ -17,6 +17,10 @@
 * [GitHub Actions Job SummariesでJestのカバレッジレポートを表示する](https://blog.chick-p.work/blog/github-actions-job-summary)
 * [GitHub Actions の if と env](https://zenn.dev/matken/articles/github-actions-if-and-env)
 
+## GitHub Pages
+
+* [新しいGitHub Pagesのデプロイ方法を試す](https://zenn.dev/zozotech/articles/f2509a21b768ed)
+
 ## CDK cache
 
 * [AWS CDK on CI/CD パイプライン](https://speakerdeck.com/wakatsuki/cd-paipurain)
