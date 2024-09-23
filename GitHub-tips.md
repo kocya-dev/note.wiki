@@ -16,6 +16,7 @@
 * [GitHub Actions ジョブサマリー機能を使う](https://developer.mamezou-tech.com/blogs/2022/05/14/github-actions-job-summaries/)
 * [GitHub Actions Job SummariesでJestのカバレッジレポートを表示する](https://blog.chick-p.work/blog/github-actions-job-summary)
 * [GitHub Actions の if と env](https://zenn.dev/matken/articles/github-actions-if-and-env)
+* [GitHub ActionをTypeScriptのテンプレートを使って爆速でマーケットプレイスに公開する](https://paper2.hatenablog.com/entry/2024/09/22/165319)
 
 ## GitHub Pages
 
