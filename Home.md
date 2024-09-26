@@ -8,7 +8,7 @@
 |設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] / [[TypeScript]]|
 |OS   |[[win]]|
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
-|ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] <br>[[Teams]] / [[ブラウザ]]|
+|ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] <br>[[Teams]] / [[ブラウザ]] / [[CICD]]|
 |その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] <br> [[監視]]　<br>[[コンパイラ]]|
 
 https://twitter.com/home  
