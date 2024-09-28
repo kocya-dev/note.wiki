@@ -1,0 +1,1 @@
+* [eBook これから始めるDevOps導入ガイド](https://www.fujitsu.com/jp/services/hybrid-it-service/whitepaper/36/)
