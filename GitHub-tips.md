@@ -18,6 +18,19 @@
 * [GitHub Actions の if と env](https://zenn.dev/matken/articles/github-actions-if-and-env)
 * [GitHub ActionをTypeScriptのテンプレートを使って爆速でマーケットプレイスに公開する](https://paper2.hatenablog.com/entry/2024/09/22/165319)
 
+### cache
+
+* [やんないほうがいいかも、GitHub Actions の setup-xxx での依存キャッシュ保存](https://ymmt.hatenablog.com/entry/2024/10/02/222243)
+
+### 速度改善
+
+* [GitHub Actions上でテストを約3倍早くした話](https://kakehashi-dev.hatenablog.com/entry/2023/03/14/103000)
+* [ついに最強のCI/CDが完成した 〜巨大リポジトリで各チームが独立して・安全に・高速にリリースする〜](https://techblog.zozo.com/entry/the-best-cicd)
+
+* [EC2からのECS移行においてIaCとCDをどう変えたか](https://speakerdeck.com/shonansurvivors/transitioning-from-ec2-to-ecs-adapting-iac-and-cd-strategies)
+* [JIRAとGitHub Actionsを活用した複数環境へのデプロイトレーサビリティ向上の取り組み](https://blog.kinto-technologies.com/posts/2023-04-06-deploy-traceability/)   
+※`.github/release.yml`　とリリースノート自動生成
+
 ## GitHub Pages
 
 * [新しいGitHub Pagesのデプロイ方法を試す](https://zenn.dev/zozotech/articles/f2509a21b768ed)
@@ -28,14 +41,6 @@
 * [AWS CDKでdiffが出るのにdeployでnochangesになる](https://www.hacktotech.net/entry/cdk-diff-deploy-nochanges)
 * [CI/CDサービスからCDKでデプロイする際、差分がないはずなのにno changeにならない原因と対策](https://dev.classmethod.jp/articles/why-cdk-diffs-in-cicd-environment/)
 
-## 速度改善
-
-* [GitHub Actions上でテストを約3倍早くした話](https://kakehashi-dev.hatenablog.com/entry/2023/03/14/103000)
-* [ついに最強のCI/CDが完成した 〜巨大リポジトリで各チームが独立して・安全に・高速にリリースする〜](https://techblog.zozo.com/entry/the-best-cicd)
-
-* [EC2からのECS移行においてIaCとCDをどう変えたか](https://speakerdeck.com/shonansurvivors/transitioning-from-ec2-to-ecs-adapting-iac-and-cd-strategies)
-* [JIRAとGitHub Actionsを活用した複数環境へのデプロイトレーサビリティ向上の取り組み](https://blog.kinto-technologies.com/posts/2023-04-06-deploy-traceability/)   
-※`.github/release.yml`　とリリースノート自動生成
 
 ## リポジトリ連携
 
