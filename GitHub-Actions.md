@@ -1,6 +1,13 @@
-# 文法
+# GitHub Actions
 
-## 条件分岐
+## Runner Spec
+
+* [Ubuntu24.04](https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md)
+* [Windows2022](https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md)
+
+## 文法
+
+### 条件分岐
 
 A -> B or C or D -> Eの場合
 Job Eがneeds = [B, C, D]の場合、Eはskipされる。
