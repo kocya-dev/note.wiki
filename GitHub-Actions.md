@@ -5,6 +5,10 @@
 * [Ubuntu24.04](https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md)
 * [Windows2022](https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md)
 
+## Sample
+
+* [GitHub Actions で .NETプロジェクトのコードカバレッジを計測する](https://zenn.dev/shimat/articles/03ad92427cbed6)
+
 ## 文法
 
 ### 条件分岐
