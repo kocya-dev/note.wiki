@@ -1,6 +1,6 @@
 # GitHub Tips
 
-[[GitHub Actions]]
+[[GitHub Actions]] [[GitHub Actions 学習]]
 
 ## GitHub Actions全般
 
