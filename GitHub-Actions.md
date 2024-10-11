@@ -4,6 +4,7 @@
 
 * [Ubuntu24.04](https://github.com/actions/runner-images/blob/main/images/ubuntu/Ubuntu2404-Readme.md)
 * [Windows2022](https://github.com/actions/runner-images/blob/main/images/windows/Windows2022-Readme.md)
+  * [Winでcomposite actionを利用する際のshell](https://qiita.com/KEINOS/items/ff1bad8fd77bcf4f8428)
 
 ## Actions
 
