@@ -10,11 +10,84 @@
 * CICDについて
 * GitHub Actionsのカバー範囲
 * 目標
-  * PCアプリビルド、テスト、Upload
-  * AWS ビルド、テスト、デプロイ
+  * 実現内容
+    * PCアプリビルド、テスト、Upload
+    * AWS ビルド、テスト、デプロイ
+  * スキル
+    * 基礎編
+      * 基本的なワークフローが読める、書ける
+    * 実践編
+      * カスタムアクションが書ける
+      * ワークフローを再利用できる
+      * ワークフローを任意のパラメータで実行できる
+      * ワークフローの分岐/統合/排他を記述できる
+      * 複数パターンをmatrixで効率的に実行する
 
 ## 基礎編
 
-* 
+* ディレクトリ構成
+* 新規作成の流れ
+* yaml
+* ワークフローの構成
+  * name
+  * on
+    * pull request
+    * push
+    * workflow_dispatch
+      * inputs
+    * scheduled
+  * jobs
+    * runs-on
+    * steps
+    * run
+    * uses-with
+  * env
+* Pull Requestを受けて実行する
+  * ただ動かすだけの事例
+    * on / pull request
+    * run / echo
+  * ビルド、テスト
+    * run / 各種コマンド
+    * GitHub Marketplaceのアクションについて 公式/非公式、セキュリティ
+  * 成果物の登録
+    * upload
+  * おさらい
+* scheduled
+  * 定期的に何らかの処理を行う
+* workflow_dispatch
+  * 手動で実行する
+  * ワークフローを任意のパラメータで実行できる
 
-### 
+### 実践編
+
+* おさらい
+* キーワード
+  * on
+    * workflow_call
+      * inputs
+      * outputs
+    * push
+      * paths
+  * concurrency
+  * need
+  * secrets
+  * environment
+  * matrix
+  * if
+  * working-directory
+* カスタムアクション
+* ワークフローの再利用
+* 同じ処理をカスタムアクションで再利用
+* ワークフローの分岐/統合/排他を記述できる
+* 複数パターンをmatrixで効率的に実行する
+
+### 応用編
+
+* 高速化
+  * キャッシュ
+  * 並列化
+  * 変更ファイルに応じた処理
+* pull request操作
+  * label
+  * assigner
+* issue操作
