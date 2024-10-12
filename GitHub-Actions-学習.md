@@ -85,6 +85,8 @@
   * environment
   * matrix
   * if
+    * success()
+    * failure()
   * working-directory
 * カスタムアクション
 * ワークフローの再利用
