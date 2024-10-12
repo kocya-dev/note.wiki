@@ -39,7 +39,7 @@
         * 'release/**'
     * workflow_dispatch
       * inputs
-    * scheduled
+    * schedule
   * jobs
     * runs-on
     * steps
