@@ -34,6 +34,7 @@
 * yaml
 * ワークフローの構成
   * name
+  * run-name
   * on
     * pull request
     * push
