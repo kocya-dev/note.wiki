@@ -33,6 +33,10 @@
   * on
     * pull request
     * push
+      * branches
+      * branches-ignore
+　　　　 * '!xxxxx'
+        * 'release/**'
     * workflow_dispatch
       * inputs
     * scheduled
