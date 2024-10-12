@@ -29,6 +29,8 @@ https://codebase.show/
 
 ### news
 
+* [Convert AWS console actions to reusable code with AWS Console-to-Code, now generally available](https://aws.amazon.com/jp/blogs/aws/convert-aws-console-actions-to-reusable-code-with-aws-console-to-code-now-generally-available/
+)
 * [「2038年問題」について、現実のものとして考える時期が来たのかもしれない「2000年問題よりはるかに深刻」「映らないテレビとか出てくると思う」](https://togetter.com/li/2438833)
 * [静的サイトのCI/CDでも侮るなかれ！Docs as Codeに沿ったセキュアな開発プロセスの実践](https://speakerdeck.com/mhrtech/secure-docsascode-cicd-for-static-sites)
 * [開発者の定量・定性データを組み合わせて開発者体験を把握するための取り組み](https://speakerdeck.com/ham0215/kai-fa-zhe-noding-liang-ding-xing-detawozu-mihe-wasetekai-fa-zhe-ti-yan-woba-wo-surutamenoqu-rizu-mi)
