@@ -1,5 +1,8 @@
 # GitHub Actions 学習
 
+* https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions
+* [shell種別](https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions#defaultsrunshell)
+
 ## 前提
 
 * GitHub Flow
