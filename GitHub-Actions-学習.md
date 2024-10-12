@@ -4,6 +4,7 @@
 * [shell種別](https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions#defaultsrunshell)
 * [フィルター パターンのチート シート](https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions#filter-pattern-cheat-sheet)
 [GitHub Actions は、 default ブランチで実行しておかないとキャッシュが効かないことがある](https://zenn.dev/mixi/articles/build-github-action-workflow-on-default-branch)
+* [コードレビューの設定について](https://docs.github.com/ja/organizations/organizing-members-into-teams/managing-code-review-settings-for-your-team#about-code-review-settings)
 
 ## 前提
 
