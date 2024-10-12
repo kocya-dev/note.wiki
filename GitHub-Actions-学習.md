@@ -3,6 +3,7 @@
 * https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions
 * [shell種別](https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions#defaultsrunshell)
 * [フィルター パターンのチート シート](https://docs.github.com/ja/actions/writing-workflows/workflow-syntax-for-github-actions#filter-pattern-cheat-sheet)
+[GitHub Actions は、 default ブランチで実行しておかないとキャッシュが効かないことがある](https://zenn.dev/mixi/articles/build-github-action-workflow-on-default-branch)
 
 ## 前提
 
