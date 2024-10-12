@@ -35,7 +35,7 @@
     * push
       * branches
       * branches-ignore
-　　　　 * '!xxxxx'
+        * '!xxxxx'
         * 'release/**'
     * workflow_dispatch
       * inputs
