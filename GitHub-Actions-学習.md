@@ -63,13 +63,14 @@ https://shiftasia.com/ja/column/ci-cd%E3%81%A8%E3%81%AF/
     * run / echo
   * ビルド、テスト
     * run / 各種コマンド
+  * 成果物の登録
+    * upload
+  * 成果物のDL、確認
+  * テストの見せ方を工夫する
     * GitHub Marketplaceのアクションについて 公式/非公式、セキュリティ
       * https://github.com/marketplace/actions/test-reporter
       * https://zenn.dev/shimat/articles/03ad92427cbed6
       * https://iucstscui.hatenablog.com/entry/2021/03/27/223225
-  * 成果物の登録
-    * upload
-  * 成果物のDL、確認
   * おさらい
 * scheduled
   * 定期的に何らかの処理を行う
