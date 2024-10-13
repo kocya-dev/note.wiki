@@ -88,3 +88,6 @@ https://github.com/marketplace/actions/lizard-runner
   * [Pegmatite](https://chrome.google.com/webstore/detail/pegmatite/jegkfbnfbfnohncpcfcimepibmhlkldo)
   * [Widescreen for GitHub](https://chrome.google.com/webstore/detail/widescreen-for-github/elikdceclccjilahimjfceoalhdbndan)
 
+## Tags
+
+* [[GitHub]Workflowでバージョン番号管理とrelease作成に大変便利なGitHub Tagsの使い方を出力図例込でまとめてみた](https://dev.classmethod.jp/articles/howto-use-github-tag/)
