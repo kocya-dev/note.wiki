@@ -66,6 +66,7 @@ https://shiftasia.com/ja/column/ci-cd%E3%81%A8%E3%81%AF/
     * GitHub Marketplaceのアクションについて 公式/非公式、セキュリティ
   * 成果物の登録
     * upload
+  * 成果物のDL、確認
   * おさらい
 * scheduled
   * 定期的に何らかの処理を行う
