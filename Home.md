@@ -3,13 +3,14 @@
 |カテゴリ|ページ|
 |---|---|
 |AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
-|管理|[[PM]] / [[scrum]] / [[思想]] <br> [[EM]] / [[DevOps]]|
+|管理|[[PM]] / [[scrum]] / [[EM]] / [[DevOps]]|
+|メンタル|[[思想]] / [[mind]] |
 |デザイン|[[UI/UX]]<br>[[チャート]]|
 |設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] / [[TypeScript]] / [[html/css]]|
 |OS   |[[win]]|
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] <br>[[Teams]] / [[ブラウザ]] / [[CICD]]|
-|その他|[[総合]] / [[mind]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] <br> [[監視]]　<br>[[コンパイラ]]|
+|その他|[[総合]] / [[セキュリティ]]<br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] <br> [[監視]]　<br>[[コンパイラ]]|
 
 https://twitter.com/home  
 https://quickref.me/  
