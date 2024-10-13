@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [ぼくがかんがえた最強の Visual Studio Code カスタマイズ 2024](https://zenn.dev/udonj/articles/ultimate-vscode-customization-2024)
 * [Convert AWS console actions to reusable code with AWS Console-to-Code, now generally available](https://aws.amazon.com/jp/blogs/aws/convert-aws-console-actions-to-reusable-code-with-aws-console-to-code-now-generally-available/
 )
 * [「2038年問題」について、現実のものとして考える時期が来たのかもしれない「2000年問題よりはるかに深刻」「映らないテレビとか出てくると思う」](https://togetter.com/li/2438833)
