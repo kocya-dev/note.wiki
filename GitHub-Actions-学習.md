@@ -52,6 +52,7 @@ https://shiftasia.com/ja/column/ci-cd%E3%81%A8%E3%81%AF/
     * schedule
   * jobs
     * runs-on
+      * linux/win/max コスト
     * steps
     * run
     * uses-with
