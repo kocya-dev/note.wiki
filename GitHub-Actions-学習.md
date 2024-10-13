@@ -16,6 +16,7 @@
 * CICDについて
   * CI: システム開発におけるコードのビルドとテスト等の反復作業の効率化
   * CD: CIを行い、テスト環境や本番環境へのデプロイの効率化
+https://shiftasia.com/ja/column/ci-cd%E3%81%A8%E3%81%AF/
 * GitHub Actionsのカバー範囲
 * 目標
   * 実現内容
