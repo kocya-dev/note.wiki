@@ -4,6 +4,7 @@
 
 ## GitHub Actions全般
 
+* [プラットフォームエンジニアリングのためのセルフサービス基盤の実装](https://www.docswell.com/s/yaegashi/KN1R1G-gamt4)
 * [ファインディでのGitHub Actions活用事例](https://speakerdeck.com/puku0x/huaindeidenogithub-actionshuo-yong-shi-li)
 * [GitHub Actions ステップアップ Tips 〜高速化・セキュリティ・設計〜 #GitHubActions_findy](https://www.docswell.com/s/uta8a/KYDW9P-2024-08-22-github-actions-tips#p1)
 * [GitHub Actionsの最適化どうしてる？ 開発者体験を向上させる運用術](https://findy.connpass.com/event/326645/)
