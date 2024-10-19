@@ -4,6 +4,8 @@
 
 ## GitHub Actions全般
 
+* [ファインディでのGitHub Actions活用事例](https://speakerdeck.com/puku0x/huaindeidenogithub-actionshuo-yong-shi-li)
+* [GitHub Actions ステップアップ Tips 〜高速化・セキュリティ・設計〜 #GitHubActions_findy](https://www.docswell.com/s/uta8a/KYDW9P-2024-08-22-github-actions-tips#p1)
 * [GitHub Actionsの最適化どうしてる？ 開発者体験を向上させる運用術](https://findy.connpass.com/event/326645/)
 * [高コスパで電力効率のよい Arm ベースの GitHub Actions Runner を使っていく](https://developer.mamezou-tech.com/blogs/2024/06/05/github-actions-arm-based-runners/)
 * [github actionsのartifactsを使ってuploadしたファイルを別jobで呼び出す](https://zenn.dev/jordan/articles/b6c1e905adab31)
