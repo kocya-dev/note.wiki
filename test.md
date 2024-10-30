@@ -18,6 +18,7 @@
 
 #### .NET
 
+* [おすすめの単体テストフレームワークを探してみる（C#編：2024年6月）](https://parasoft.techmatrix.jp/dottest-unittest-202306)
 * https://github.com/dorny/test-reporter
 * https://learn.microsoft.com/ja-jp/dotnet/core/tools/dotnet-test
 * https://github.com/microsoft/vstest/blob/main/docs/report.md#available-test-loggers
