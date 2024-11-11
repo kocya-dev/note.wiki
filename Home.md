@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [ユーザー名が52文字以上だと「パスワードなしでログインできる」欠陥が3カ月間も存在していたことをOktaが公表](https://gigazine.net/news/20241105-okta-ad-ldap-delegated-authentication-username/#google_vignette)
 * [GitHub Copilot Workspace で我々のアプリ開発がどう変わるのか？](https://speakerdeck.com/shuyakinjo/github-copilot-workspace-dewo-noapurikai-fa-gadoubian-warunoka)
 * [Storage Browser for Amazon S3 をやってみる](https://techblog.ap-com.co.jp/entry/2024/10/31/230739)
 * [AWS、WebアプリケーションからAmazon S3にアクセスできるUIコンポーネント「Storage Browser for S3」、オープンソースとして公開](https://publickey1.jp/blog/24/awswebamazon_s3uistorage_browser_for_s3.html)
