@@ -6,7 +6,7 @@
 |管理|[[PM]] / [[scrum]] / [[EM]] / [[DevOps]]|
 |メンタル|[[思想]] / [[mind]] |
 |デザイン|[[UI/UX]]<br>[[チャート]]|
-|設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] / [[TypeScript]] / [[html/css]]|
+|設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] / [[TypeScript]] / [[html/css]] / [[vitepress]]|
 |OS   |[[win]]|
 |サービス| [[セキュリティ]] / [[監視]] |
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
