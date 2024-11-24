@@ -16,5 +16,6 @@
 ### 相対パス指定時の動作
 
 * markdown内で ./xxx をリンク先に指定すると、同ドメイン下の指定リンクに遷移可。
-なので例えば <domain>/docs 以下をvitepressの静的サイトだとして、 
-<domain>/docs/manual 以下を別のvitepressの静的サイトにして行き来は可能。
+例えば <domain>/docs 以下をvitepressの静的サイトだとして、 
+<domain>/docs/manual 以下を別のvitepressの静的サイトにして行き来は可能か？
+※外部リンク扱いにはなっていない。
