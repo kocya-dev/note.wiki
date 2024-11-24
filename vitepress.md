@@ -12,3 +12,9 @@
 ### 環境変数を使う
 * [I can't load env variables from import.meta.env or use loadenv in *.paths.js|ts #3849](https://github.com/vuejs/vitepress/issues/3849)
   * [environment variables to be used in vitepress pages #634](https://github.com/vuejs/vitepress/discussions/634#discussioncomment-10108639)
+
+### 相対パス
+
+* markdown内で ./xxx をリンク先に指定すると、同ドメイン下の指定リンクに遷移可。
+なので例えば <domain>/docs 以下をvitepressの静的サイトだとして、 
+<domain>/docs/manual 以下を別のvitepressの静的サイトにして行き来は可能。
