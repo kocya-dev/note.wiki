@@ -6,3 +6,9 @@
 * [VitePress v1.0 公式リリースにつき簡単にまとめた](https://zenn.dev/rlab/articles/77a702dd61a08a)
 * [VitePressとNetlifyでお問い合わせフォーム付きのドキュメントサイトを作ろう](https://zenn.dev/sikkim/articles/290e49ef0289d7#netlify-forms%E3%81%AE%E8%A8%AD%E5%AE%9A)
 * [(古い。2021) VitePressを使ったサイトの作り方](https://creators.members.co.jp/2021/09/knowledge_051/)
+
+---
+
+### 環境変数を使う
+* [I can't load env variables from import.meta.env or use loadenv in *.paths.js|ts #3849](https://github.com/vuejs/vitepress/issues/3849)
+  * [environment variables to be used in vitepress pages #634](https://github.com/vuejs/vitepress/discussions/634#discussioncomment-10108639)
