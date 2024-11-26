@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [アーキテクチャConference2024の登壇資料一覧](https://findy-tools.io/events/archives/architecture-con-2024/1/materials?utm_source=qr&utm_medium=referral&utm_campaign=opening-session)
 * [ユーザー名が52文字以上だと「パスワードなしでログインできる」欠陥が3カ月間も存在していたことをOktaが公表](https://gigazine.net/news/20241105-okta-ad-ldap-delegated-authentication-username/#google_vignette)
 * [Okta: 52文字以上のユーザネームで認証バイパスできる脆弱性](https://qiita.com/uturned0/items/860b3a25762f679ca358)
 * [GitHub Copilot Workspace で我々のアプリ開発がどう変わるのか？](https://speakerdeck.com/shuyakinjo/github-copilot-workspace-dewo-noapurikai-fa-gadoubian-warunoka)
