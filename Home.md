@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [マークダウンっぽい記法で予定表を書ける「Markwhen」レビュー、VS CodeやObsidian向けの拡張機能もあり](https://gigazine.net/news/20241207-markdown-timeline-markwhen/#google_vignette)
 * [mizchiさんのパフォーマンスチューニングイベントについていくための社内勉強会をやりました](https://tech-blog.lapras.com/techBlogs/web-performance)
 * [書籍『GitHub CI/CD実践ガイド』を読みやすくする技術](https://zenn.dev/tmknom/articles/readable-github-cicd-book)
 * [アーキテクチャConference2024の登壇資料一覧](https://findy-tools.io/events/archives/architecture-con-2024/1/materials?utm_source=qr&utm_medium=referral&utm_campaign=opening-session)
