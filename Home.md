@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [フロントエンドのディレクトリ構成どうしてる？　Feature-Sliced Design 導入体験談](https://speakerdeck.com/osakatechlab/hurontoendonodeirekutorigou-cheng-dousiteru-feature-sliced-design-dao-ru-ti-yan-tan)
 * [マークダウンっぽい記法で予定表を書ける「Markwhen」レビュー、VS CodeやObsidian向けの拡張機能もあり](https://gigazine.net/news/20241207-markdown-timeline-markwhen/#google_vignette)
 * [mizchiさんのパフォーマンスチューニングイベントについていくための社内勉強会をやりました](https://tech-blog.lapras.com/techBlogs/web-performance)
 * [書籍『GitHub CI/CD実践ガイド』を読みやすくする技術](https://zenn.dev/tmknom/articles/readable-github-cicd-book)
