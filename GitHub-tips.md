@@ -21,6 +21,11 @@
 * [GitHub Actions の if と env](https://zenn.dev/matken/articles/github-actions-if-and-env)
 * [GitHub ActionをTypeScriptのテンプレートを使って爆速でマーケットプレイスに公開する](https://paper2.hatenablog.com/entry/2024/09/22/165319)
 
+### Release / Tag
+
+* [アーキテクチャレベルで依存性を逆転させたら最高だった話](https://zenn.dev/litalico/articles/domain-distillation)
+* [CI/CD Test Night #7](https://testnight.connpass.com/event/311263/presentation/)
+
 ### cache
 
 * [やんないほうがいいかも、GitHub Actions の setup-xxx での依存キャッシュ保存](https://ymmt.hatenablog.com/entry/2024/10/02/222243)
