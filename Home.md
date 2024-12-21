@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [組織に自動テストを書く文化を根付かせる戦略（2024冬版）](https://speakerdeck.com/twada/building-automated-test-culture-2024-winter-edition)
 * [フロントエンドのディレクトリ構成どうしてる？　Feature-Sliced Design 導入体験談](https://speakerdeck.com/osakatechlab/hurontoendonodeirekutorigou-cheng-dousiteru-feature-sliced-design-dao-ru-ti-yan-tan)
 * [マークダウンっぽい記法で予定表を書ける「Markwhen」レビュー、VS CodeやObsidian向けの拡張機能もあり](https://gigazine.net/news/20241207-markdown-timeline-markwhen/#google_vignette)
 * [mizchiさんのパフォーマンスチューニングイベントについていくための社内勉強会をやりました](https://tech-blog.lapras.com/techBlogs/web-performance)
