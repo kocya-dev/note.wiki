@@ -31,6 +31,7 @@ https://codebase.show/
 
 ### news
 
+* [GitHub Universe Recap](https://github.registration.goldcast.io/events/f3d6dfde-6341-4a07-a0d0-c93a03ff540e)
 * [組織に自動テストを書く文化を根付かせる戦略（2024冬版）](https://speakerdeck.com/twada/building-automated-test-culture-2024-winter-edition)
 * [フロントエンドのディレクトリ構成どうしてる？　Feature-Sliced Design 導入体験談](https://speakerdeck.com/osakatechlab/hurontoendonodeirekutorigou-cheng-dousiteru-feature-sliced-design-dao-ru-ti-yan-tan)
 * [マークダウンっぽい記法で予定表を書ける「Markwhen」レビュー、VS CodeやObsidian向けの拡張機能もあり](https://gigazine.net/news/20241207-markdown-timeline-markwhen/#google_vignette)
