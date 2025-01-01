@@ -4,6 +4,9 @@
 
 ![image](https://github.com/user-attachments/assets/f86d7e77-161b-4027-8ac6-87b385f9856d)
 
+Suggestを取り込むと自動的にresolveになる。
+![image](https://github.com/user-attachments/assets/03de277f-bfd5-429d-840c-98550ef7bb4e)
+
 Detailからannotation一覧が参照可能
 
 ![image](https://github.com/user-attachments/assets/fb6dcfd6-a3c3-4435-898f-7f8615756a77)
