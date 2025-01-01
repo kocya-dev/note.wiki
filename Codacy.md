@@ -1,6 +1,6 @@
 
-連携しておけばPR発行時に指摘をsuggestしてくれる。
-指摘を手動で修正した場合はPR更新後にコメントをresolveしておくこと。
+連携しておけばPR発行時に指摘をsuggestしてくれる。  
+指摘を手動で修正した場合は、不要なコメントは自動的に消える。
 
 ![image](https://github.com/user-attachments/assets/f86d7e77-161b-4027-8ac6-87b385f9856d)
 
