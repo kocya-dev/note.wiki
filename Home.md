@@ -32,7 +32,9 @@ https://codebase.show/
 
 ### news
 
+* [SPAにおける理想的な認可](https://qiita.com/kura_lab/items/8eda9b2899e00e95a50c)
 * [AWS Lambdaのコールドスタートを短くする為に、ユーザーに出来ること](https://qiita.com/yasuaki9973/items/639336a009f04f77be12)
+
 * [GitHub Universe Recap](https://github.registration.goldcast.io/events/f3d6dfde-6341-4a07-a0d0-c93a03ff540e)
 * [組織に自動テストを書く文化を根付かせる戦略（2024冬版）](https://speakerdeck.com/twada/building-automated-test-culture-2024-winter-edition)
 * [フロントエンドのディレクトリ構成どうしてる？　Feature-Sliced Design 導入体験談](https://speakerdeck.com/osakatechlab/hurontoendonodeirekutorigou-cheng-dousiteru-feature-sliced-design-dao-ru-ti-yan-tan)
