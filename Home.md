@@ -35,6 +35,7 @@ https://codebase.show/
 * [SPAにおける理想的な認可](https://qiita.com/kura_lab/items/8eda9b2899e00e95a50c)
 * [AWS Lambdaのコールドスタートを短くする為に、ユーザーに出来ること](https://qiita.com/yasuaki9973/items/639336a009f04f77be12)
 * [オブジェクトストレージにおけるファイルアップロードセキュリティ - クラウド時代に"悪意のあるデータの書き込み"を再考する](https://blog.flatt.tech/entry/object_storage)
+* [S3のメタデータを用いた攻撃](https://zenn.dev/p0n/articles/3a6139cce9fa17)
 
 ---
 
