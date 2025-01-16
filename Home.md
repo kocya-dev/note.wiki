@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [CDKでマネージドログインを試してみる](https://zenn.dev/shikira/articles/c4032b96231f7e)
 * [「State of JavaScript 2024」公開。フロントエンドライブラリ利用率1位はReact、メタフレームワークはNext.jsなど、1万4000人のエンジニアが回答](https://www.publickey1.jp/blog/25/state_of_javascript_20241reactnextjs14000.html)
 * [GitHub Actionsで定期実行（cron）のワークフローを組んだユーザーが退職すると、ワークフローは無効化される](https://shmokmt.hatenablog.com/entry/2024/12/26/142250)
 * [SPAにおける理想的な認可](https://qiita.com/kura_lab/items/8eda9b2899e00e95a50c)
