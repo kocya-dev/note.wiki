@@ -32,8 +32,9 @@ https://codebase.show/
 
 ### news
 
+* [Amazon CognitoのIDトークンを利用したREST APIの認証例](https://fintan.jp/page/340/)
+* [デベロッパーガイド > JSON Web トークンの検証](https://docs.aws.amazon.com/ja_jp/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html)
 * [CDKでマネージドログインを試してみる](https://zenn.dev/shikira/articles/c4032b96231f7e)
-* [「State of JavaScript 2024」公開。フロントエンドライブラリ利用率1位はReact、メタフレームワークはNext.jsなど、1万4000人のエンジニアが回答](https://www.publickey1.jp/blog/25/state_of_javascript_20241reactnextjs14000.html)
 * [GitHub Actionsで定期実行（cron）のワークフローを組んだユーザーが退職すると、ワークフローは無効化される](https://shmokmt.hatenablog.com/entry/2024/12/26/142250)
 * [SPAにおける理想的な認可](https://qiita.com/kura_lab/items/8eda9b2899e00e95a50c)
 * [オブジェクトストレージにおけるファイルアップロードセキュリティ - クラウド時代に"悪意のあるデータの書き込み"を再考する](https://blog.flatt.tech/entry/object_storage)
@@ -41,6 +42,7 @@ https://codebase.show/
 
 ---
 
+* [「State of JavaScript 2024」公開。フロントエンドライブラリ利用率1位はReact、メタフレームワークはNext.jsなど、1万4000人のエンジニアが回答](https://www.publickey1.jp/blog/25/state_of_javascript_20241reactnextjs14000.html)
 * [AWS Lambdaのコールドスタートを短くする為に、ユーザーに出来ること](https://qiita.com/yasuaki9973/items/639336a009f04f77be12)
 * [GitHub Universe Recap](https://github.registration.goldcast.io/events/f3d6dfde-6341-4a07-a0d0-c93a03ff540e)
 * [組織に自動テストを書く文化を根付かせる戦略（2024冬版）](https://speakerdeck.com/twada/building-automated-test-culture-2024-winter-edition)
