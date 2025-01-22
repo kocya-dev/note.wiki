@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [Lambda Cold Starts benchmark by maxday](https://maxday.github.io/lambda-perf/)
 * [Amazon CognitoのIDトークンを利用したREST APIの認証例](https://fintan.jp/page/340/)
 * [デベロッパーガイド > JSON Web トークンの検証](https://docs.aws.amazon.com/ja_jp/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html)
 * [CDKでマネージドログインを試してみる](https://zenn.dev/shikira/articles/c4032b96231f7e)
