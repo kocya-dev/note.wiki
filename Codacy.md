@@ -1,3 +1,4 @@
+## PR連携
 
 連携しておけばPR発行時に指摘をsuggestしてくれる。  
 * 指摘を手動で修正した場合は、不要なコメントは自動的に消える。
@@ -17,3 +18,9 @@ Detailからannotation一覧が参照可能
 ---
 
 デフォルト
+
+## IDE連携
+
+「問題」タブの内容はPRで指摘された内容と違う…
+
+![image](https://github.com/user-attachments/assets/ee2d6c7c-1d8c-4dd9-a16c-29df322069d2)
