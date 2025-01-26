@@ -33,6 +33,24 @@ https://codebase.show/
 ### news
 
 * [How AI-assisted coding will change software engineering: hard truths](https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering)
+
+<summary><details>
+
+```
+AI支援のコーディングがソフトウェアエンジニアリングに与える影響についての詳細なガイドです。Addy OsmaniとGergely Oroszが、AIツールの現状と将来の展望、そしてそれらがエンジニアリングプロセスにどのように影響を与えるかについて議論しています。主なポイントは以下の通りです：
+
+* AIの実際の使用方法：AIツールを使ってプロジェクトを迅速に立ち上げる「ブートストラッパー」と、日常の開発にAIを利用する「イテレーター」の2つのパターンがある。
+* 70%問題：AIツールは初期の70%の進捗を迅速に達成できるが、残りの30%は経験豊富なエンジニアの知識が必要。
+* 実際に機能するパターン：AIを初期ドラフトとして使用し、手動でレビューとリファクタリングを行う「AIファーストドラフト」パターンなど。
+* 開発者への影響：AIは既知のパターンの実装を加速し、アイデアのプロトタイピングやルーチン作業の自動化に優れている。
+* エージェント的ソフトウェアエンジニアリングの台頭：AIがより自律的にタスクを計画、実行、反復する能力を持つようになる。
+* ソフトウェアのクラフトとしての復活：AIがルーチン作業を処理することで、開発者はユーザー体験に焦点を当てた高品質なソフトウェアを作成する余裕が生まれる。
+
+また、AIツールがソフトウェアエンジニアリングの他の側面（計画、レビュー、保守など）にどのように役立つかについても考察しています。
+```
+
+</details></summary>
+
 * [Lambda Cold Starts benchmark by maxday](https://maxday.github.io/lambda-perf/)
 * [Amazon CognitoのIDトークンを利用したREST APIの認証例](https://fintan.jp/page/340/)
 * [デベロッパーガイド > JSON Web トークンの検証](https://docs.aws.amazon.com/ja_jp/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html)
