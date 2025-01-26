@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [2週に1度のビッグバンリリースをデイリーリリース化するまでの苦悩 ~急成長するスタートアップのリアルな裏側~](https://speakerdeck.com/kworkdev/agony-of-converting-a-bi-weekly-big-bang-release-into-a-daily-release)
 * [How AI-assisted coding will change software engineering: hard truths](https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering)
 
 <summary><details>
