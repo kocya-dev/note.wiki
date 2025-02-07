@@ -8,10 +8,10 @@
 |メンタル|[[思想]] / [[mind]] |
 |デザイン|[[UI/UX]]<br>[[チャート]]|
 |設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] / [[TypeScript]] / [[html/css]] / [[vitepress]]|
-|OS   |[[win]]|
+|OS   |[[win]] /  [[windows]]|
 |サービス| [[セキュリティ]] / [[監視]] |
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
-|ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] <br>[[Teams]] / [[ブラウザ]] / [[CICD]] <br>[[静的解析]]<br> [[勉強会]] <br> [[windows]]|
+|ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] <br>[[Teams]] / [[ブラウザ]] / [[CICD]] <br>[[静的解析]]<br> [[勉強会]] |
 |その他|[[総合]] <br>[[生産管理]]<br>[[other]]<br>[[IPA]]<br>[[robot]] / [[Biz]] / [[AI]] 　<br>[[コンパイラ]]|
 
 https://twitter.com/home  
@@ -31,7 +31,9 @@ https://codebase.show/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
-
+* [GitHub Copilotが進化：エージェントモード、Copilot Edits、Project Padawanで開発を加速](https://xenospectrum.com/github-copilot-adds-agent-mode-copilot-edits-and-project-padawan/)
+* [GitHub Copilot:エージェントの覚醒](https://github.blog/jp/2025-02-07-github-copilot-the-agent-awakens/)
+* [GitHub Copilot（VS Code版）の新機能「Copilot Edits」を使ってAIとテスト駆動開発をする](https://tech.dentsusoken.com/entry/2024/11/11/GitHub_Copilot%EF%BC%88VS_Code%E7%89%88%EF%BC%89%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E3%80%8CCopilot_Edits%E3%80%8D%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6AI%E3%81%A8%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86)
 * [【スライド生成AI】Claudeと「MarpWebEditor」でパワポ自動生成を試してみた](https://note.com/izai/n/n906645bcd266)
 * [製造業とソフトウェアは本当に共存できていたのか？品質とスピードを問い直す](https://speakerdeck.com/takabow/zhi-zao-ye-tosohutoueahaben-dang-nigong-cun-dekiteitanoka-pin-zhi-tosupidowowen-izhi-su-dc76f0ad-2d4c-4f2a-bf4d-cecbceb7eb5e)
 * [DeepSeek-R1の論文読んだ？【勉強になるよ】](https://zenn.dev/asap/articles/34237ad87f8511)
