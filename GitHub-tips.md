@@ -2,6 +2,8 @@
 
 [[GitHub Actions]] [[GitHub Actions 学習]]
 
+[Actions 環境変数](https://docs.github.com/ja/actions/writing-workflows/choosing-what-your-workflow-does/store-information-in-variables#default-environment-variables)
+
 ## GitHub Actions全般
 * [Amazon ECS で作るスケーラブルなセルフホストランナー](https://www.docswell.com/s/yaegashi/KN1R1G-gamt4)
 * [プラットフォームエンジニアリングのためのセルフサービス基盤の実装](https://www.docswell.com/s/yaegashi/KN1R1G-gamt4)
