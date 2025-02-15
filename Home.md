@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [【翻訳】ChatGPT公式・推論モデル利用のベストプラクティス](https://note.com/old_pgmrs_will/n/n47b88079d929)
 * [2025 大賞の発表！](https://www.shoeisha.co.jp/campaign/award/result/)
 * [「Developers Summit 2025」講演スライド・参加ブログまとめ](https://codezine.jp/article/detail/20970)
   * [リーダブルテストコード 〜メンテナンスしやすい テストコードを作成する方法を考える〜](https://speakerdeck.com/nihonbuson/readable-test-code)
