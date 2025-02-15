@@ -34,6 +34,8 @@ https://codebase.show/
 
 * [2025 大賞の発表！](https://www.shoeisha.co.jp/campaign/award/result/)
 * [「Developers Summit 2025」講演スライド・参加ブログまとめ](https://codezine.jp/article/detail/20970)
+  * [リーダブルテストコード 〜メンテナンスしやすい テストコードを作成する方法を考える〜](https://speakerdeck.com/nihonbuson/readable-test-code)
+  * [変わるモデルと変わらぬ本質 - 実践知の深掘りと次世代開発アプローチの探求](https://speakerdeck.com/yuhattor/developer-summit-2025-14-d-1-yuki-hattori)
 * [【スライド生成AI】Claudeと「MarpWebEditor」でパワポ自動生成を試してみた](https://note.com/izai/n/n906645bcd266)
 * [2週に1度のビッグバンリリースをデイリーリリース化するまでの苦悩 ~急成長するスタートアップのリアルな裏側~](https://speakerdeck.com/kworkdev/agony-of-converting-a-bi-weekly-big-bang-release-into-a-daily-release)
 * [How AI-assisted coding will change software engineering: hard truths](https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering)
