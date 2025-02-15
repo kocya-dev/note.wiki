@@ -31,9 +31,9 @@ https://codebase.show/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
-* [GitHub Copilotが進化：エージェントモード、Copilot Edits、Project Padawanで開発を加速](https://xenospectrum.com/github-copilot-adds-agent-mode-copilot-edits-and-project-padawan/)
-* [GitHub Copilot:エージェントの覚醒](https://github.blog/jp/2025-02-07-github-copilot-the-agent-awakens/)
-* [GitHub Copilot（VS Code版）の新機能「Copilot Edits」を使ってAIとテスト駆動開発をする](https://tech.dentsusoken.com/entry/2024/11/11/GitHub_Copilot%EF%BC%88VS_Code%E7%89%88%EF%BC%89%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E3%80%8CCopilot_Edits%E3%80%8D%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6AI%E3%81%A8%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86)
+
+* [2025 大賞の発表！](https://www.shoeisha.co.jp/campaign/award/result/)
+* [「Developers Summit 2025」講演スライド・参加ブログまとめ](https://codezine.jp/article/detail/20970)
 * [【スライド生成AI】Claudeと「MarpWebEditor」でパワポ自動生成を試してみた](https://note.com/izai/n/n906645bcd266)
 * [製造業とソフトウェアは本当に共存できていたのか？品質とスピードを問い直す](https://speakerdeck.com/takabow/zhi-zao-ye-tosohutoueahaben-dang-nigong-cun-dekiteitanoka-pin-zhi-tosupidowowen-izhi-su-dc76f0ad-2d4c-4f2a-bf4d-cecbceb7eb5e)
 * [DeepSeek-R1の論文読んだ？【勉強になるよ】](https://zenn.dev/asap/articles/34237ad87f8511)
@@ -67,6 +67,10 @@ AI支援のコーディングがソフトウェアエンジニアリングに与
 * [S3のメタデータを用いた攻撃](https://zenn.dev/p0n/articles/3a6139cce9fa17)
 
 ---
+
+* [GitHub Copilotが進化：エージェントモード、Copilot Edits、Project Padawanで開発を加速](https://xenospectrum.com/github-copilot-adds-agent-mode-copilot-edits-and-project-padawan/)
+* [GitHub Copilot:エージェントの覚醒](https://github.blog/jp/2025-02-07-github-copilot-the-agent-awakens/)
+* [GitHub Copilot（VS Code版）の新機能「Copilot Edits」を使ってAIとテスト駆動開発をする](https://tech.dentsusoken.com/entry/2024/11/11/GitHub_Copilot%EF%BC%88VS_Code%E7%89%88%EF%BC%89%E3%81%AE%E6%96%B0%E6%A9%9F%E8%83%BD%E3%80%8CCopilot_Edits%E3%80%8D%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6AI%E3%81%A8%E3%83%86%E3%82%B9%E3%83%88%E9%A7%86)
 
 * [「State of JavaScript 2024」公開。フロントエンドライブラリ利用率1位はReact、メタフレームワークはNext.jsなど、1万4000人のエンジニアが回答](https://www.publickey1.jp/blog/25/state_of_javascript_20241reactnextjs14000.html)
 * [AWS Lambdaのコールドスタートを短くする為に、ユーザーに出来ること](https://qiita.com/yasuaki9973/items/639336a009f04f77be12)
