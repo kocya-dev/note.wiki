@@ -35,3 +35,9 @@
 上記でsarifファイルをuploadするとCodeQLの表示箇所にtest=snyk open source, code test=snyk code として表示される
 
 ![image](https://github.com/user-attachments/assets/1447aa6e-17f9-4e2e-a4a8-4b34602856d5)
+
+### Settings
+
+PRのstatus check追加
+
+![image](https://github.com/user-attachments/assets/8e18626c-3aaf-496c-b9d4-6541cc98af18)
