@@ -15,3 +15,4 @@
   * Keeping sessions under 10 ACUs (Devin’s performance degrades in long sessions)
 * 1セッションを長く続けると段々性能が下がっていく。この目安が10ACU
 * 適度にセッションを作り直してコンテキストを引き継がせるべき
+* コードもドキュメントもリポジトリに置いて、どちらもin/outさせるべき
