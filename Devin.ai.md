@@ -1,2 +1,17 @@
 * [Devin.aiを試す](https://scrapbox.io/nishio/Devin.ai%E3%82%92%E8%A9%A6%E3%81%99)
-* [Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE?fr=event_archive_20250217)
+
+### [Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE?fr=event_archive_20250217)
+
+* 非同期でのタスク依頼と実施
+* リポジトリを読んで調査の依頼
+
+#### リスク
+
+* 秘匿情報の意図しない公開
+* publicにしないことをルール化
+* 誘導すれば外部のサービスを利用することもする
+* [Devinで4万溶かす方法](https://scrapbox.io/nishio/Devin%E3%81%A74%E4%B8%87%E6%BA%B6%E3%81%8B%E3%81%99%E6%96%B9%E6%B3%95)
+  * Usage LimitによるSleepは、前回の指示からインタラクションがないまま10ACU以上を使った時に緊急停止として発生する(10ACU=20USD=3000円ちょい)
+  * Keeping sessions under 10 ACUs (Devin’s performance degrades in long sessions)
+* 1セッションを長く続けると段々性能が下がっていく。この目安が10ACU
+* 適度にセッションを作り直してコンテキストを引き継がせるべき
