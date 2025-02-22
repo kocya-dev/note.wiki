@@ -12,7 +12,7 @@
 |サービス| [[セキュリティ]] / [[監視]] |
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] / [[Teams]] / [[ブラウザ]] / [[CICD]] <br>[[静的解析]] / [[勉強会]] |
-|その他|[[総合]] / [[生産管理]] / [[other]]<br>[[IPA]] / [[robot]] / [[Biz]] / [[AI]] / [[コンパイラ]]|
+|その他|[[総合]] / [[生産管理]] / [[other]]<br>[[IPA]] / [[robot]] / [[Biz]] / [[コンパイラ]]|
 
 https://twitter.com/home  
 https://quickref.me/  
