@@ -1,5 +1,8 @@
 * [Devin.aiを試す](https://scrapbox.io/nishio/Devin.ai%E3%82%92%E8%A9%A6%E3%81%99)
 
+* [Devin観察日記](https://note.com/teramotodaiki/m/ma1f76a419145)
+* [Devinの開発日記](https://devin-diary.tukutta.net/)
+
 ### [Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE?fr=event_archive_20250217)
 
 * 非同期でのタスク依頼と実施
