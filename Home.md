@@ -3,7 +3,7 @@
 |カテゴリ|ページ|
 |---|---|
 |AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
-|AI|[[AI駆動開発]] [[Devin.ai]]|
+|AI|[[AI]] / [[AI駆動開発]] [[Devin.ai]]|
 |管理|[[PM]] / [[scrum]] / [[EM]] / [[DevOps]]|
 |メンタル|[[思想]] / [[mind]] |
 |デザイン|[[UI/UX]]<br>[[チャート]]|
