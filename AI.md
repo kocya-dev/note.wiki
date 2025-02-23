@@ -2,6 +2,10 @@
 
 * [note: Weights & Biases Japan](https://note.com/wandb_jp)
 
+
+* [LLMを活用するためのデータのテキストへの変換方法](https://zenn.dev/karaage0703/articles/617c6c4225335a)
+* [ソースコードをリポジトリ丸ごとLLMに読んでもらう方法](https://zenn.dev/karaage0703/articles/0a546df8941057)
+
 ### news
 
 * [ついにBitNet Llama8Bが登場! CPUのみで爆速推論するLLM,BitNet.cpp](https://note.com/shi3zblog/n/n4287130147be)
