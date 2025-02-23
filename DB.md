@@ -1,5 +1,5 @@
 * [データベース研修 パーソル](https://speakerdeck.com/techtekt/detabesuyan-xiu)
-
+* [【データベース基礎】インデックスの仕組みを理解する（初学者向け）](https://zenn.dev/farstep/books/learn-database-index-basics)
 * [RDBアンチパターンと戦う - 削除フラグ 完全攻略ガイド / delete flag](https://speakerdeck.com/soudai/delete-flag)
 * [連番IDを使うと会社が潰れる。(訳: 連番とUUIDのベンチマークを取ってみた❤️）](https://zenn.dev/uncode_jp/articles/dcf20a2c5b0d76)
 
