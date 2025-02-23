@@ -3,6 +3,7 @@
 * [Devin観察日記](https://note.com/teramotodaiki/m/ma1f76a419145)
 * [Devinの開発日記](https://devin-diary.tukutta.net/)
 * [自律型AIエンジニア「Devin」の活用事例 〜1ヶ月の実践から見えた効果的な導入方法〜](https://zenn.dev/smartround_dev/articles/cd6c1e168b4f79)
+* [社内向けにDevinクイックスタートガイドを作った話](https://zenn.dev/tacoms/articles/efeb008ce810f3)
 
 ### [Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE?fr=event_archive_20250217)
 
