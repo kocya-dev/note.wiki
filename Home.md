@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [GitHub Actionsを可視化するGitHub Actions OpenTelemetryの紹介](https://paper2.hatenablog.com/entry/2025/02/24/145546)
 * [AIによるスパイクアクセスを受けたので、 robots.txtの調整や AWS WAFによる対策を試みてみた | DevelopersIO](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
 * [GitHub Copilotを最強にする拡張機能4選](https://zenn.dev/sqer/articles/1535f0a7d2a9b8)
 * [DeNA南場智子が語る「AI時代の会社経営と成長戦略」全文書き起こし](https://fullswing.dena.com/archives/100153/)
