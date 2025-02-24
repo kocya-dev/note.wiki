@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [AIによるスパイクアクセスを受けたので、 robots.txtの調整や AWS WAFによる対策を試みてみた | DevelopersIO](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
 * [GitHub Copilotを最強にする拡張機能4選](https://zenn.dev/sqer/articles/1535f0a7d2a9b8)
 * [DeNA南場智子が語る「AI時代の会社経営と成長戦略」全文書き起こし](https://fullswing.dena.com/archives/100153/)
 * [【翻訳】ChatGPT公式・推論モデル利用のベストプラクティス](https://note.com/old_pgmrs_will/n/n47b88079d929)
