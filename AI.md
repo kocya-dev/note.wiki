@@ -6,6 +6,13 @@
 * [LLMを活用するためのデータのテキストへの変換方法](https://zenn.dev/karaage0703/articles/617c6c4225335a)
 * [ソースコードをリポジトリ丸ごとLLMに読んでもらう方法](https://zenn.dev/karaage0703/articles/0a546df8941057)
 
+### tools
+
+#### Cline
+
+* [【AI開発】VSCode拡張機能「Cline」とは？使い方やCusorとの違いを徹底解説](https://www.ai-souken.com/article/what-is-cline#cline%E3%81%AE%E6%96%99%E9%87%91%E4%BD%93%E7%B3%BB)
+* [Cline 試してみた](https://voluntas.ghost.io/try-cline/)
+
 ### news
 
 * [ついにBitNet Llama8Bが登場! CPUのみで爆速推論するLLM,BitNet.cpp](https://note.com/shi3zblog/n/n4287130147be)
