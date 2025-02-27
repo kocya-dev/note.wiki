@@ -1,5 +1,5 @@
 ### ref
-
+* [「AI Code Agents 祭り」~ 2025 Winter ~](https://www.youtube.com/watch?v=DxteatOlLow)
 * [note: Weights & Biases Japan](https://note.com/wandb_jp)
 * [zenn: サクッと始めるプロンプトエンジニアリング【LangChain / ChatGPT】](https://zenn.dev/umi_mori/books/prompt-engineer)
 
