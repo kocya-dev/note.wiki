@@ -46,11 +46,10 @@ context: {
         {
         }
       ],
-      "author_association": "OWNER",
-      "body": "本文1\n本文2",
-      "labels": [
+      "body": "本文1\n本文2", ★
+      "labels": [ 
         {
-          "name": "documentation",
+          "name": "documentation", ★
         },
         {
           "name": "question",
@@ -60,14 +59,14 @@ context: {
         "creator": {
         },
         "description": "test mileston",
-        "title": "milestone1",
+        "title": "milestone1", ★
       },
       "reactions": {
       },
       "state": "open",
       "sub_issues_summary": {
       },
-      "title": "issueテスト",
+      "title": "issueテスト", ★
       "user": {
       }
     },
