@@ -1,6 +1,6 @@
 # GitHub Tips
 
-[[GitHub Copilot]]]
+[[GitHub Copilot]]
 
 [[GitHub Actions]] [[GitHub Actions 学習]]
 
