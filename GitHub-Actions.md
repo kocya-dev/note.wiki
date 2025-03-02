@@ -29,3 +29,63 @@ job Eがneeds = [A, D]の場合、
 Aは完了済みなのでEに直結しないためEの実施条件を満たさずにskipされる。
 `if: !cancelled() && !failure()` を付与することで解決するが、何故か。前述の条件と同じか？
 
+## context
+
+### issue
+
+```
+context: {
+  "payload": {
+    "action": "assigned",
+    "assignee": {
+    },
+    "issue": {
+      "assignee": {
+      },
+      "assignees": [
+        {
+        }
+      ],
+      "author_association": "OWNER",
+      "body": "本文1\n本文2",
+      "labels": [
+        {
+          "name": "documentation",
+        },
+        {
+          "name": "question",
+        }
+      ],
+      "milestone": {
+        "creator": {
+        },
+        "description": "test mileston",
+        "title": "milestone1",
+      },
+      "reactions": {
+      },
+      "state": "open",
+      "sub_issues_summary": {
+      },
+      "title": "issueテスト",
+      "user": {
+      }
+    },
+    "repository": {
+      "full_name": "kocya-dev/custom-action-user-sample",
+      "name": "custom-action-user-sample",
+      "owner": {
+      },
+    },
+    "sender": {
+    }
+  },
+  "eventName": "issues",
+  "workflow": "Continuous Integration",
+  "action": "test-action",
+  "actor": "kocya-dev",
+  "job": "test-action",
+  "runNumber": 3,
+  "runId": 13615508602,
+}
+```
