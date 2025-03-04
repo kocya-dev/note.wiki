@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [GitHub Copilotでコードをデバッグする方法](https://github.blog/jp/2025-03-04-github-copilot-how-to-debug-code-with-github-copilot/)
 * [GitHub Actionsを可視化するGitHub Actions OpenTelemetryの紹介](https://paper2.hatenablog.com/entry/2025/02/24/145546)
 * [AIによるスパイクアクセスを受けたので、 robots.txtの調整や AWS WAFによる対策を試みてみた | DevelopersIO](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
 * [GitHub Copilotを最強にする拡張機能4選](https://zenn.dev/sqer/articles/1535f0a7d2a9b8)
