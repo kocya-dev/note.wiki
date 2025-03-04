@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [AIコーディング時代の開発環境構築：VS Code × Cline（Roo Code）で爆速開発！](https://zenn.dev/mkj/articles/cf8536923d9cd7)
 * [GitHub Copilotでコードをデバッグする方法](https://github.blog/jp/2025-03-04-github-copilot-how-to-debug-code-with-github-copilot/)
 * [GitHub Actionsを可視化するGitHub Actions OpenTelemetryの紹介](https://paper2.hatenablog.com/entry/2025/02/24/145546)
 * [AIによるスパイクアクセスを受けたので、 robots.txtの調整や AWS WAFによる対策を試みてみた | DevelopersIO](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
