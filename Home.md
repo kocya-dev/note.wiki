@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [AIエージェント時代の可能性と実践 #AIエージェント_findy](https://findy-tools.io/events/052832029167dca24ae3)
 * [そのオブザーバビリティツール、どう活かした？実践例と効果の全貌](https://findy-tools.io/events/052832029167dca24ae3)
 * [Amazon Bedrockの活用事例・アーキテクチャ特集](https://findy-tools.io/articles/bedrock/50?utm_source=20250306&utm_medium=email&utm_campaign=bedrock)
 * [AIコーディング時代の開発環境構築：VS Code × Cline（Roo Code）で爆速開発！](https://zenn.dev/mkj/articles/cf8536923d9cd7)
