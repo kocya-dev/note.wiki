@@ -32,6 +32,8 @@ https://codebase.show/
 
 ### news
 
+* [KDDI髙橋社長、最後のメッセージ　「AIを使えない人はほっておけ」](https://business.nikkei.com/atcl/gen/19/00550/030500103/?n_cid=nbponb_twbn)
+* [OpenHands(OpenDevin)を使った感想「本家Devinは安い」](https://zenn.dev/dyoshikawa/articles/devin-is-reasonable)
 * [AWS 環境チェックツール「Service Screener v2」を使ってみたので使用感を紹介](https://dev.classmethod.jp/articles/aws-service-screener-v2/)
 * [AIエージェント時代の可能性と実践 #AIエージェント_findy](https://findy-tools.io/events/052832029167dca24ae3)
 * [そのオブザーバビリティツール、どう活かした？実践例と効果の全貌](https://findy-tools.io/events/052832029167dca24ae3)
