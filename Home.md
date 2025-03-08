@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [AWS 環境チェックツール「Service Screener v2」を使ってみたので使用感を紹介](https://dev.classmethod.jp/articles/aws-service-screener-v2/)
 * [AIエージェント時代の可能性と実践 #AIエージェント_findy](https://findy-tools.io/events/052832029167dca24ae3)
 * [そのオブザーバビリティツール、どう活かした？実践例と効果の全貌](https://findy-tools.io/events/052832029167dca24ae3)
 * [Amazon Bedrockの活用事例・アーキテクチャ特集](https://findy-tools.io/articles/bedrock/50?utm_source=20250306&utm_medium=email&utm_campaign=bedrock)
