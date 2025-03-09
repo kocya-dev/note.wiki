@@ -20,6 +20,14 @@
 * [JestとVitestのisolateについて](https://zenn.dev/cside/articles/5417f9b3116e46)
 * [Vitestの並列実行が快適だった](https://pc.atsuhiro-me.net/entry/2022/02/28/163920)
 
+## 差分実行
+
+mainとの差分
+```
+npx vitest run --changed main
+```
+
+
 ## 関連パッケージ
 
 ```
