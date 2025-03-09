@@ -47,6 +47,7 @@ context: {
         }
       ],
       "body": "本文1\n本文2", ★
+      "html_url": "https://github.com/kocya-dev/custom-action-user-sample/issues/1", ★
       "labels": [ 
         {
           "name": "documentation", ★
