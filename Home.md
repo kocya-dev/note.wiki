@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [俺たちのGitHub Actions活用術-なんとなくから脱却する選抜グッドプラクティス-](https://findy.connpass.com/event/346633/)
 * [KDDI髙橋社長、最後のメッセージ　「AIを使えない人はほっておけ」](https://business.nikkei.com/atcl/gen/19/00550/030500103/?n_cid=nbponb_twbn)
 * [OpenHands(OpenDevin)を使った感想「本家Devinは安い」](https://zenn.dev/dyoshikawa/articles/devin-is-reasonable)
 * [AWS 環境チェックツール「Service Screener v2」を使ってみたので使用感を紹介](https://dev.classmethod.jp/articles/aws-service-screener-v2/)
