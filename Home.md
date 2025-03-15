@@ -32,45 +32,22 @@ https://codebase.show/
 
 ### news
 
-* [俺たちのGitHub Actions活用術-なんとなくから脱却する選抜グッドプラクティス-](https://findy.connpass.com/event/346633/)
+* [アダプティブ カードを使用した受信 Webhook でのユーザー メンション](https://learn.microsoft.com/ja-jp/microsoftteams/platform/task-modules-and-cards/cards/cards-format?tabs=adaptive-md%2Cdesktop%2Cdesktop1%2Cdesktop2%2Cconnector-html)
 * [KDDI髙橋社長、最後のメッセージ　「AIを使えない人はほっておけ」](https://business.nikkei.com/atcl/gen/19/00550/030500103/?n_cid=nbponb_twbn)
 * [OpenHands(OpenDevin)を使った感想「本家Devinは安い」](https://zenn.dev/dyoshikawa/articles/devin-is-reasonable)
-* [AWS 環境チェックツール「Service Screener v2」を使ってみたので使用感を紹介](https://dev.classmethod.jp/articles/aws-service-screener-v2/)
 * [AIエージェント時代の可能性と実践 #AIエージェント_findy](https://findy-tools.io/events/052832029167dca24ae3)
 * [そのオブザーバビリティツール、どう活かした？実践例と効果の全貌](https://findy-tools.io/events/052832029167dca24ae3)
-* [Amazon Bedrockの活用事例・アーキテクチャ特集](https://findy-tools.io/articles/bedrock/50?utm_source=20250306&utm_medium=email&utm_campaign=bedrock)
 * [AIコーディング時代の開発環境構築：VS Code × Cline（Roo Code）で爆速開発！](https://zenn.dev/mkj/articles/cf8536923d9cd7)
 * [GitHub Copilotでコードをデバッグする方法](https://github.blog/jp/2025-03-04-github-copilot-how-to-debug-code-with-github-copilot/)
 * [GitHub Actionsを可視化するGitHub Actions OpenTelemetryの紹介](https://paper2.hatenablog.com/entry/2025/02/24/145546)
 * [AIによるスパイクアクセスを受けたので、 robots.txtの調整や AWS WAFによる対策を試みてみた | DevelopersIO](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
 * [GitHub Copilotを最強にする拡張機能4選](https://zenn.dev/sqer/articles/1535f0a7d2a9b8)
-* [DeNA南場智子が語る「AI時代の会社経営と成長戦略」全文書き起こし](https://fullswing.dena.com/archives/100153/)
 * [【翻訳】ChatGPT公式・推論モデル利用のベストプラクティス](https://note.com/old_pgmrs_will/n/n47b88079d929)
-* [2025 大賞の発表！](https://www.shoeisha.co.jp/campaign/award/result/)
-* [「Developers Summit 2025」講演スライド・参加ブログまとめ](https://codezine.jp/article/detail/20970)
   * [リーダブルテストコード 〜メンテナンスしやすい テストコードを作成する方法を考える〜](https://speakerdeck.com/nihonbuson/readable-test-code)
   * [変わるモデルと変わらぬ本質 - 実践知の深掘りと次世代開発アプローチの探求](https://speakerdeck.com/yuhattor/developer-summit-2025-14-d-1-yuki-hattori)
 * [【スライド生成AI】Claudeと「MarpWebEditor」でパワポ自動生成を試してみた](https://note.com/izai/n/n906645bcd266)
 * [2週に1度のビッグバンリリースをデイリーリリース化するまでの苦悩 ~急成長するスタートアップのリアルな裏側~](https://speakerdeck.com/kworkdev/agony-of-converting-a-bi-weekly-big-bang-release-into-a-daily-release)
 * [How AI-assisted coding will change software engineering: hard truths](https://newsletter.pragmaticengineer.com/p/how-ai-will-change-software-engineering)
-
-<summary><details>
-
-```
-AI支援のコーディングがソフトウェアエンジニアリングに与える影響についての詳細なガイドです。Addy OsmaniとGergely Oroszが、AIツールの現状と将来の展望、そしてそれらがエンジニアリングプロセスにどのように影響を与えるかについて議論しています。主なポイントは以下の通りです：
-
-* AIの実際の使用方法：AIツールを使ってプロジェクトを迅速に立ち上げる「ブートストラッパー」と、日常の開発にAIを利用する「イテレーター」の2つのパターンがある。
-* 70%問題：AIツールは初期の70%の進捗を迅速に達成できるが、残りの30%は経験豊富なエンジニアの知識が必要。
-* 実際に機能するパターン：AIを初期ドラフトとして使用し、手動でレビューとリファクタリングを行う「AIファーストドラフト」パターンなど。
-* 開発者への影響：AIは既知のパターンの実装を加速し、アイデアのプロトタイピングやルーチン作業の自動化に優れている。
-* エージェント的ソフトウェアエンジニアリングの台頭：AIがより自律的にタスクを計画、実行、反復する能力を持つようになる。
-* ソフトウェアのクラフトとしての復活：AIがルーチン作業を処理することで、開発者はユーザー体験に焦点を当てた高品質なソフトウェアを作成する余裕が生まれる。
-
-また、AIツールがソフトウェアエンジニアリングの他の側面（計画、レビュー、保守など）にどのように役立つかについても考察しています。
-```
-
-</details></summary>
-
 * [Lambda Cold Starts benchmark by maxday](https://maxday.github.io/lambda-perf/)
 * [Amazon CognitoのIDトークンを利用したREST APIの認証例](https://fintan.jp/page/340/)
 * [デベロッパーガイド > JSON Web トークンの検証](https://docs.aws.amazon.com/ja_jp/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-verifying-a-jwt.html)
@@ -82,6 +59,12 @@ AI支援のコーディングがソフトウェアエンジニアリングに与
 
 ---
 
+* [DeNA南場智子が語る「AI時代の会社経営と成長戦略」全文書き起こし](https://fullswing.dena.com/archives/100153/)
+* [2025 大賞の発表！](https://www.shoeisha.co.jp/campaign/award/result/)
+* [「Developers Summit 2025」講演スライド・参加ブログまとめ](https://codezine.jp/article/detail/20970)
+* [俺たちのGitHub Actions活用術-なんとなくから脱却する選抜グッドプラクティス-](https://findy.connpass.com/event/346633/)
+* [AWS 環境チェックツール「Service Screener v2」を使ってみたので使用感を紹介](https://dev.classmethod.jp/articles/aws-service-screener-v2/)
+* [Amazon Bedrockの活用事例・アーキテクチャ特集](https://findy-tools.io/articles/bedrock/50?utm_source=20250306&utm_medium=email&utm_campaign=bedrock)
 * [製造業とソフトウェアは本当に共存できていたのか？品質とスピードを問い直す](https://speakerdeck.com/takabow/zhi-zao-ye-tosohutoueahaben-dang-nigong-cun-dekiteitanoka-pin-zhi-tosupidowowen-izhi-su-dc76f0ad-2d4c-4f2a-bf4d-cecbceb7eb5e)
 * [DeepSeek-R1の論文読んだ？【勉強になるよ】](https://zenn.dev/asap/articles/34237ad87f8511)
 * [GitHub Copilotが進化：エージェントモード、Copilot Edits、Project Padawanで開発を加速](https://xenospectrum.com/github-copilot-adds-agent-mode-copilot-edits-and-project-padawan/)
