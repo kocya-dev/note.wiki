@@ -31,7 +31,7 @@ https://codebase.show/
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
 ### news
-
+* [[log‐202503]]
 * [アダプティブ カードを使用した受信 Webhook でのユーザー メンション](https://learn.microsoft.com/ja-jp/microsoftteams/platform/task-modules-and-cards/cards/cards-format?tabs=adaptive-md%2Cdesktop%2Cdesktop1%2Cdesktop2%2Cconnector-html)
 ** https://qiita.com/chaonanwang/items/1530313a70fa6f96bb70#%E5%AE%9F%E8%A1%8C%E7%B5%90%E6%9E%9C%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%84%E3%81%A6%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E9%80%9A%E7%9F%A5teams2%E3%81%A4%E3%81%AE%E6%96%B9%E6%B3%95
 * [KDDI髙橋社長、最後のメッセージ　「AIを使えない人はほっておけ」](https://business.nikkei.com/atcl/gen/19/00550/030500103/?n_cid=nbponb_twbn)
