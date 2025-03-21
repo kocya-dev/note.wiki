@@ -32,8 +32,11 @@ https://codebase.show/
 
 ### news
 
+* [GitHub Copilot Trust Center](https://copilot.github.trust.page/)
+* [GitHub プレビュー版 ライセンス条項とお客様のデータ利用について](https://github.blog/jp/2025-03-21-licenseterm-and-your-data/)
 * [GitHubのBranch Protectionの突破方法
-](https://engineering.mercari.com/blog/entry/20241217-github-branch-protection/)* [利用する Action のバージョン固定](https://developers.cyberagent.co.jp/blog/archives/36423/#%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B-action-%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%9B%BA%E5%AE%9A)
+](https://engineering.mercari.com/blog/entry/20241217-github-branch-protection/)
+* [利用する Action のバージョン固定](https://developers.cyberagent.co.jp/blog/archives/36423/#%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B-action-%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E5%9B%BA%E5%AE%9A)
 * [[log‐202503]]
 * [アダプティブ カードを使用した受信 Webhook でのユーザー メンション](https://learn.microsoft.com/ja-jp/microsoftteams/platform/task-modules-and-cards/cards/cards-format?tabs=adaptive-md%2Cdesktop%2Cdesktop1%2Cdesktop2%2Cconnector-html)
 ** https://qiita.com/chaonanwang/items/1530313a70fa6f96bb70#%E5%AE%9F%E8%A1%8C%E7%B5%90%E6%9E%9C%E3%81%AB%E5%9F%BA%E3%81%A5%E3%81%84%E3%81%A6%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E9%80%9A%E7%9F%A5teams2%E3%81%A4%E3%81%AE%E6%96%B9%E6%B3%95
