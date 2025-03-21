@@ -10,6 +10,10 @@
 
 ### tools
 
+#### Cursor
+
+* [プロダクト開発に必要なもの全部繋げたらCursorが最強のプロダクトマネージャーになった](https://note.com/guchey/n/n773a2efd78cf)
+
 #### Cline
 
 * [【AI開発】VSCode拡張機能「Cline」とは？使い方やCusorとの違いを徹底解説](https://www.ai-souken.com/article/what-is-cline#cline%E3%81%AE%E6%96%99%E9%87%91%E4%BD%93%E7%B3%BB)
