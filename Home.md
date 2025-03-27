@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [企業188社に聞いた「AI活用の実態とエンジニア採用への影響」| 2025年3月版](https://findy-code.io/blog/AI-company-20250326/)
 * [GitHub Copilot Trust Center](https://copilot.github.trust.page/)
 * [GitHub プレビュー版 ライセンス条項とお客様のデータ利用について](https://github.blog/jp/2025-03-21-licenseterm-and-your-data/)
 * [GitHubのBranch Protectionの突破方法
