@@ -33,6 +33,7 @@ https://codebase.show/
 ### news
 
 * [Technology Radar Vol 32](https://www.thoughtworks.com/radar)
+  * ThoughtWorks社が定期的に発表する技術動向レポートTechnology RadarのVolume 32が公開。技法、ツール、プラットフォーム、言語とフレームワークの各カテゴリについて「即採用できる(ADOPT) / 投資価値あり(TRIAL) / 調査段階(ASSESS) / 使うなら注意(HOLD)」の四段階で評価
 * [企業188社に聞いた「AI活用の実態とエンジニア採用への影響」| 2025年3月版](https://findy-code.io/blog/AI-company-20250326/)
 * [GitHub Copilot Trust Center](https://copilot.github.trust.page/)
 * [GitHub プレビュー版 ライセンス条項とお客様のデータ利用について](https://github.blog/jp/2025-03-21-licenseterm-and-your-data/)
