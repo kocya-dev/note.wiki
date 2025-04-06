@@ -3,6 +3,7 @@
 * 機能
   * Slackの対話指示 / Devin IDEからの指示 / Devin側のVSCodeからの直接指示 
   * (Team以上)API ※GitHub Actionsからdevinにレビュー指示を出すなど
+  * Playbook
   * Claude Sonnet 3.7統合
   * Devin Search コード検索機能
   * Devin's Wiki リポジトリ解析のためのwiki作成
