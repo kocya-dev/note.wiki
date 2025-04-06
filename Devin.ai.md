@@ -1,4 +1,21 @@
-### ref
+## summary (2025/4/6時点)
+
+* 機能
+  * Slackの対話指示 + VSCodeからの直接指示 (これはDevin側？それともVSCode 拡張？)
+  * Claude Sonnet 3.7統合
+  * ユーザーの承認を待つモードも搭載、暴走防止
+  * オンボーディング機能 Devinの仮想マシンのスナップショット作成
+  * EnterpriseではVPCへのデプロイやSSO等にも対応
+* 料金体系
+  * Enterpriseや500$のプランに加えて20$からの完全重量課金制プランにも対応
+20$～のプランは2.25$/ACUと、通常の2$/ACUに比べて僅かにコスパ悪い
+* 競合
+  * Cosine社Genie, Amazon Code Droid, OSS Devika / OpenDevinなど
+*
+
+
+
+## ref
 
 [[Devinまとめ]]
 
@@ -9,6 +26,8 @@
 * [Devinを導入して1ヶ月経ったので、人間とAIとでどのような開発の役割分担をするべきか振り返ってみる](https://blog.generative-agents.co.jp/entry/with-devin)
 * [社内向けにDevinクイックスタートガイドを作った話](https://zenn.dev/tacoms/articles/efeb008ce810f3)
 * [安野寺本西尾Devin座談会](https://scrapbox.io/nishio/%E5%AE%89%E9%87%8E%E5%AF%BA%E6%9C%AC%E8%A5%BF%E5%B0%BEDevin%E5%BA%A7%E8%AB%87%E4%BC%9A)
+* [2025/3/21 自律型ソフトウェア開発AI「Devin」の最新動向と活用事例](https://note.com/shigel_jp/n/n42d576fc90f7)
+## event
 
 ### [対談：Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE?fr=event_archive_20250217)
 
