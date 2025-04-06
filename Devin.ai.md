@@ -14,9 +14,34 @@
   * 参考: 1ACU = 約15分作業時間 シンプルなフロントエンドのバグ修正で1件5-15分かかるとの報告あり。
 * 競合
   * Cosine社Genie, Amazon Code Droid, OSS Devika / OpenDevinなど
-* 初期設定
+* アシスタントAIとの違い
+  * クラウド上の環境で自律動作するため、利用者のローカル環境を使わずに済む
+  * (現時点では)修正以外のタスクを行える範囲が広い。MCPサーバーの普及と対応AIの増加によってこのメリットはなくなる見込み。
+* [初期設定](https://dev.classmethod.jp/articles/devin-init/)
   * [2025/01/24 注目のAIエンジニア「Devin」を入れてみた！購入から初期設定まで](https://dev.classmethod.jp/articles/devin-init/)
-
+  * GitHubとの接続でOrganizationのオーナー権のあるユーザーでないと操作できない。
+  * GitHub Appsをインストールすることになる (Devin.ai iIntegration)
+    * 必要権限は下記の通り
+      * Read access to Dependabot alerts, actions, checks, commit statuses, deployments, members, metadata, packages, pages, repository advisories, repository hooks, and repository projects
+      * Read and write access to code, discussions, issues, pull requests, and workflows
+* [数十人規模の利用例](https://zenn.dev/globis/articles/7733191f62d1e7)
+  * good
+    * コードレビュー(knowledge蓄積による確認ミス、漏れの防止)に役立つとの意見が多い
+    * 簡単な修正やたたき台レベルの実装とPR作成
+    * 単純作業の自動化
+      * エラー調査、単純作業の大量ファイル適用
+      * 文言変更、不要コード削除
+    * デザイナ業務(html/cssの変更レベル)
+    * Issue作成支援、Slackのスレッドのやり取りを元にissue起票
+    * Issueチケットの情報収集や要約
+  * bad
+    * 遅い
+    * 進捗が見えにくい
+    * 高度な実装がまかせられない
+      * 精度が100%ではない
+      * コンテキストをknowledgeに貯める、リポジトリにドキュメントを寄せるなどしないと完結できない
+    * 大規模処理が苦手
+    * 意図しないリポジトリにpushすることがある (プロダクトを複数触らせていると、ということ？)
 
 
 ## ref
