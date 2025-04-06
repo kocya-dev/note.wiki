@@ -10,6 +10,14 @@
 
 ### tools
 
+#### Perplexity
+
+
+
+#### Devin
+
+* [[Devin.ai]]
+
 #### Cursor
 
 * [プロダクト開発に必要なもの全部繋げたらCursorが最強のプロダクトマネージャーになった](https://note.com/guchey/n/n773a2efd78cf)
