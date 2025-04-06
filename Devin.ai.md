@@ -1,4 +1,4 @@
-## summary (2025/4/6時点)
+## Note (2025/4/6時点)
 
 * 機能
   * Slackの対話指示 / Devin IDEからの指示 / Devin側のVSCodeからの直接指示 
@@ -75,9 +75,9 @@
 
 ## 導入事例
 
-* [コクヨ内製開発エンジニア](https://note.com/kokuyo_engineer)
-* [サイボウズ・ラボ株式会社 / 株式会社Helpfeel / Ubie株式会社 : Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE)
-* [モノタロウ リスクが取りにくいシステム開発でのDevinとの付き合い方](https://speakerdeck.com/monotaro/risukugaqu-rinikuisisutemukai-fa-denodevintonofu-kihe-ifang)
+* [コクヨ - コクヨ内製開発エンジニア](https://note.com/kokuyo_engineer)
+* [サイボウズ・ラボ株式会社 / 株式会社Helpfeel / Ubie株式会社 - Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE)
+* [モノタロウ - リスクが取りにくいシステム開発でのDevinとの付き合い方](https://speakerdeck.com/monotaro/risukugaqu-rinikuisisutemukai-fa-denodevintonofu-kihe-ifang)
 * [クラスメソッド - DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 * [株式会社LayerX AI・LLM事業部のDevin導入事例](https://findy-tools.io/products/devin/399/403)
 * [株式会社DeskrexのDevin導入事例](https://findy-tools.io/products/devin/399/415)
