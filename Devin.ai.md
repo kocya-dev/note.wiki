@@ -1,17 +1,21 @@
 ## summary (2025/4/6時点)
 
 * 機能
-  * Slackの対話指示 + VSCodeからの直接指示 (これはDevin側？それともVSCode 拡張？)
+  * Slackの対話指示 / Devin IDEからの指示 / Devin側のVSCodeからの直接指示 
   * Claude Sonnet 3.7統合
+  * Devin Search コード検索機能
+  * Devin's Wiki リポジトリ解析のためのwiki作成
   * ユーザーの承認を待つモードも搭載、暴走防止
   * オンボーディング機能 Devinの仮想マシンのスナップショット作成
   * EnterpriseではVPCへのデプロイやSSO等にも対応
-* 料金体系
-  * Enterpriseや500$のプランに加えて20$からの完全重量課金制プランにも対応
+* [料金体系](https://devin.ai/pricing)
+  * EnterpriseやTeamプラン(500$/Month)に加えてCoreプラン(20$～)が完全重量課金制プランとして利用可能
 20$～のプランは2.25$/ACUと、通常の2$/ACUに比べて僅かにコスパ悪い
+  * 参考: 1ACU = 約15分作業時間 シンプルなフロントエンドのバグ修正で1件5-15分かかるとの報告あり。
 * 競合
   * Cosine社Genie, Amazon Code Droid, OSS Devika / OpenDevinなど
-*
+* 初期設定
+  * [2025/01/24 注目のAIエンジニア「Devin」を入れてみた！購入から初期設定まで](https://dev.classmethod.jp/articles/devin-init/)
 
 
 
