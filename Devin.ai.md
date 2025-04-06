@@ -42,7 +42,17 @@
       * コンテキストをknowledgeに貯める、リポジトリにドキュメントを寄せるなどしないと完結できない
     * 大規模処理が苦手
     * 意図しないリポジトリにpushすることがある (プロダクトを複数触らせていると、ということ？)
-
+* [tips](https://zenn.dev/cureapp/articles/75b405a89068df#devin%E3%82%92%E4%BD%BF%E3%81%86%E4%B8%8A%E3%81%A7%E3%81%AE%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88)
+  * 最初に日本語でお願いと伝える
+  * スコープを制限する。おそらくトークン量の都合でリポジトリ全体のようなスコープの処理は向いていない
+  * パスを指定する際はフルパスなど詳細な方が良い
+  * [公式の情報](https://docs.devin.ai/essential-guidelines/good-vs-bad-instructions)
+* その他
+  * 結局アシスタントAIと同じノウハウが通用する
+    * 作業指示は「簡潔な表現」かつ「詳細な指示」
+    * 「スコープを絞る」
+    * 「否定形の表現をしない。～しないで、よりも～してください」
+    * 既存コードを参考にした改変作業が向いている。新規構築は向かない。
 
 ## ref
 
@@ -57,7 +67,7 @@
 * [安野寺本西尾Devin座談会](https://scrapbox.io/nishio/%E5%AE%89%E9%87%8E%E5%AF%BA%E6%9C%AC%E8%A5%BF%E5%B0%BEDevin%E5%BA%A7%E8%AB%87%E4%BC%9A)
 * [2025/03/21 自律型ソフトウェア開発AI「Devin」の最新動向と活用事例](https://note.com/shigel_jp/n/n42d576fc90f7)
 * [2025/02/28 2025年2月最新版：Devinに関するおすすめ資料（2/17追記）](https://zenn.dev/yukinagae/articles/5f8f1d69116402)
-
+* [2025/03/26「AI駆動開発勉強会 臨時回【Devin Meetup Japan #1】」に「DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計」というタイトルで登壇しました！ ](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 
 ## event
 
