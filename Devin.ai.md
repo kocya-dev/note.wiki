@@ -73,6 +73,16 @@
 * [2025/02/28 2025年2月最新版：Devinに関するおすすめ資料（2/17追記）](https://zenn.dev/yukinagae/articles/5f8f1d69116402)
 * [2025/03/26「AI駆動開発勉強会 臨時回【Devin Meetup Japan #1】」に「DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計」というタイトルで登壇しました！ ](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 
+## 導入事例
+
+* [コクヨ内製開発エンジニア](https://note.com/kokuyo_engineer)
+* [サイボウズ・ラボ株式会社 / 株式会社Helpfeel / Ubie株式会社 : Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE)
+* [モノタロウ リスクが取りにくいシステム開発でのDevinとの付き合い方](https://speakerdeck.com/monotaro/risukugaqu-rinikuisisutemukai-fa-denodevintonofu-kihe-ifang)
+* [クラスメソッド - DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
+* [株式会社LayerX AI・LLM事業部のDevin導入事例](https://findy-tools.io/products/devin/399/403)
+* [株式会社DeskrexのDevin導入事例](https://findy-tools.io/products/devin/399/415)
+* [DMM - DevinとClineをDMMで導入しました〜トライアルから見えた成果の共有〜](https://developersblog.dmm.com/entry/2025/04/04/110000)
+
 ## event
 
 ### [対談：Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE?fr=event_archive_20250217)
