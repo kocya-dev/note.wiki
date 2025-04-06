@@ -7,7 +7,9 @@
   * Devin's Wiki リポジトリ解析のためのwiki作成
   * ユーザーの承認を待つモードも搭載、暴走防止
   * オンボーディング機能 Devinの仮想マシンのスナップショット作成
-  * EnterpriseではVPCへのデプロイやSSO等にも対応
+  * Enterprise
+    * VPCへのデプロイやSSO等にも対応
+    * Multi Devin, DevinがDevinを起動してタスクの分解・並列化が可能
   * Teamsプラン以上では投入データが学習に利用されることを無効化することができる
 * [料金体系](https://devin.ai/pricing)
   * EnterpriseやTeamプラン(500$/Month)に加えてCoreプラン(20$～)が完全重量課金制プランとして利用可能
