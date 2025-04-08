@@ -52,7 +52,8 @@
   * 最初に日本語でお願いと伝える
   * スコープを制限する。おそらくトークン量の都合でリポジトリ全体のようなスコープの処理は向いていない
   * パスを指定する際はフルパスなど詳細な方が良い
-  * [公式の情報](https://docs.devin.ai/essential-guidelines/good-vs-bad-instructions)
+  * [公式の情報 1](https://docs.devin.ai/essential-guidelines/good-vs-bad-instructions)
+  * [公式の情報 2](https://docs.devin.ai/learn-about-devin/prompting)
 * その他
   * 結局アシスタントAIと同じノウハウが通用する
     * 作業指示は「簡潔な表現」かつ「詳細な指示」
