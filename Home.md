@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [企業向けAIソリューションAtlassian Rovoをすべてのユーザーに提供](https://www.atlassian.com/ja/blog/team25-rovo-for-all)
 * [Technology Radar Vol 32](https://www.thoughtworks.com/radar)
   * ThoughtWorks社が定期的に発表する技術動向レポートTechnology RadarのVolume 32が公開。技法、ツール、プラットフォーム、言語とフレームワークの各カテゴリについて「即採用できる(ADOPT) / 投資価値あり(TRIAL) / 調査段階(ASSESS) / 使うなら注意(HOLD)」の四段階で評価
   * [Thoughtworks Technology Radar とはなにか](https://yoshidashingo.com/entry/2025/04/03/035901)
