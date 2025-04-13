@@ -29,6 +29,8 @@
 
 ### news
 
+* [次のMCP？？A2Aはなんですか](https://zenn.dev/wooheum/articles/8f1da485810b42)
+* [roo-logger: Cline Memory Bankとは違うAIの記憶システムを（MCPで）作った理由](https://zenn.dev/annenpolka/articles/roo-logger-introduction)
 * [ついにBitNet Llama8Bが登場! CPUのみで爆速推論するLLM,BitNet.cpp](https://note.com/shi3zblog/n/n4287130147be)
 
 * [RAGの実案件に取り組んできた今までの知見をまとめてみた](https://dev.classmethod.jp/articles/rag-knowledge-on-real-projects/)
