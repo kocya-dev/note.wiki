@@ -73,6 +73,15 @@ Devinをはじめとするプログラミング用AIエージェントは、単�
 
 ---
 
+https://qiita.com/Satoshi_Numasawa/items/2a4067bbb3b20864c397
+https://note.com/teramotodaiki/n/n349d1d361804
+https://note.com/morioki_3/n/n8a94dc95dde8
+https://zenn.dev/paiza/articles/introducing-devin
+https://zenn.dev/smartround_dev/articles/cd6c1e168b4f79
+https://zenn.dev/cureapp/articles/75b405a89068df
+https://zenn.dev/nemunyan/articles/cf3b7fefd7536b
+https://zenn.dev/hand_dot/articles/38f5bfaf80aab5
+
 ## Devinを有効に活用するために守るべきポイント
 
 1. 利用者のスキル
