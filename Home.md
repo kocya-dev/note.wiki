@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [AIプログラミング雑キャッチアップ](https://speakerdeck.com/yuheinakasaka/aipuroguraminguza-kiyatutiatupu)
 * [roo-logger: Cline Memory Bankとは違うAIの記憶システムを（MCPで）作った理由](https://zenn.dev/annenpolka/articles/roo-logger-introduction)
 * [企業向けAIソリューションAtlassian Rovoをすべてのユーザーに提供](https://www.atlassian.com/ja/blog/team25-rovo-for-all)
 * [Technology Radar Vol 32](https://www.thoughtworks.com/radar)
