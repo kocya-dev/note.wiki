@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [Mastraで作るAIエージェント入門](https://zenn.dev/serinuntius/books/4346a0fc6818f3)
 * [AIプログラミング雑キャッチアップ](https://speakerdeck.com/yuheinakasaka/aipuroguraminguza-kiyatutiatupu)
 * [roo-logger: Cline Memory Bankとは違うAIの記憶システムを（MCPで）作った理由](https://zenn.dev/annenpolka/articles/roo-logger-introduction)
 * [企業向けAIソリューションAtlassian Rovoをすべてのユーザーに提供](https://www.atlassian.com/ja/blog/team25-rovo-for-all)
