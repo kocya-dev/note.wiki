@@ -32,6 +32,9 @@ https://codebase.show/
 
 ### news
 
+* [VS CodeのCopilotとCopilot Chatの機能と活用方法](https://dev.classmethod.jp/articles/vs-code-copilot-features/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074#smart-actions)
+* [AWS Lambda MCP Serverを試してみた](https://dev.classmethod.jp/articles/aws-lambda-mpc-server/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074)
+* [Perplexityの公式MCPサーバがリリースされてたので試してみた](https://dev.classmethod.jp/articles/perplexity-mcp/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074)
 * [Mastraで作るAIエージェント入門](https://zenn.dev/serinuntius/books/4346a0fc6818f3)
 * [AIプログラミング雑キャッチアップ](https://speakerdeck.com/yuheinakasaka/aipuroguraminguza-kiyatutiatupu)
 * [roo-logger: Cline Memory Bankとは違うAIの記憶システムを（MCPで）作った理由](https://zenn.dev/annenpolka/articles/roo-logger-introduction)
