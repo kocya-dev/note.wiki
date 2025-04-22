@@ -22,6 +22,7 @@ https://codebase.show/
 
 ### books
 
+* [Javaアプリケーションモニタリングの基本](https://speakerdeck.com/irof/an-introduction-to-monitoring-java-applications)
 * コンサルティング会社　完全サバイバルマニュアル
 * [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
 * [Web Developer Conference 2024](https://web-study.connpass.com/event/321711/)
