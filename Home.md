@@ -22,7 +22,6 @@ https://codebase.show/
 
 ### books
 
-* [Javaアプリケーションモニタリングの基本](https://speakerdeck.com/irof/an-introduction-to-monitoring-java-applications)
 * コンサルティング会社　完全サバイバルマニュアル
 * [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
 * [Web Developer Conference 2024](https://web-study.connpass.com/event/321711/)
@@ -33,7 +32,7 @@ https://codebase.show/
 
 ### news
 
-* [AWS、通常のAmazon S3より最大10倍高速な「Amazon S3 Express One Zone」の価格を最大で85％引き下げ](https://www.publickey1.jp/blog/25/awsamazon_s310amazon_s3_express_one_zone85.html)
+* [VitestのIn-Source Testingが便利](https://speakerdeck.com/taro28/vitestnoin-source-testinggabian-li)
 * [VS CodeのCopilotとCopilot Chatの機能と活用方法](https://dev.classmethod.jp/articles/vs-code-copilot-features/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074#smart-actions)
 * [AWS Lambda MCP Serverを試してみた](https://dev.classmethod.jp/articles/aws-lambda-mpc-server/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074)
 * [Perplexityの公式MCPサーバがリリースされてたので試してみた](https://dev.classmethod.jp/articles/perplexity-mcp/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074)
@@ -80,6 +79,8 @@ https://codebase.show/
 
 ---
 
+* [AWS、通常のAmazon S3より最大10倍高速な「Amazon S3 Express One Zone」の価格を最大で85％引き下げ](https://www.publickey1.jp/blog/25/awsamazon_s310amazon_s3_express_one_zone85.html)
+* [Javaアプリケーションモニタリングの基本](https://speakerdeck.com/irof/an-introduction-to-monitoring-java-applications)
 * [DeNA南場智子が語る「AI時代の会社経営と成長戦略」全文書き起こし](https://fullswing.dena.com/archives/100153/)
 * [2025 大賞の発表！](https://www.shoeisha.co.jp/campaign/award/result/)
 * [「Developers Summit 2025」講演スライド・参加ブログまとめ](https://codezine.jp/article/detail/20970)
