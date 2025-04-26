@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [提案のレベルを上げる #QiitaConference](https://speakerdeck.com/konifar/ti-an-noreberuwoshang-geru-number-qiitaconference)
 * [VitestのIn-Source Testingが便利](https://speakerdeck.com/taro28/vitestnoin-source-testinggabian-li)
 * [VS CodeのCopilotとCopilot Chatの機能と活用方法](https://dev.classmethod.jp/articles/vs-code-copilot-features/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074#smart-actions)
 * [AWS Lambda MCP Serverを試してみた](https://dev.classmethod.jp/articles/aws-lambda-mpc-server/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074)
