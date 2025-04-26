@@ -78,7 +78,7 @@
 * [2025/03/12 Devin の良い感じの使い方を模索する：草創編](https://zenn.dev/cloud_ace/articles/5f7036fb07c2bd#playbook)
 * [2025/01/15 月500ドルから始まる“AIチームメイト”との開発生活 〜Devinとの理想の開発プロセスを求めて〜](https://zenn.dev/loglass/articles/2d48f39c3e6424)
 * [2025/04/18 Devin開発を効率化するClineとMCP Server活用術](https://zenn.dev/codynog/articles/26f5b2a66d3608)
-* [Cursor/Devin全社導入の理想と現実](https://speakerdeck.com/saitoryc/devinquan-she-dao-ru-noli-xiang-toxian-shi)
+* [2025/04/24 Cursor/Devin全社導入の理想と現実](https://speakerdeck.com/saitoryc/devinquan-she-dao-ru-noli-xiang-toxian-shi)
 
 ## 導入事例
 
