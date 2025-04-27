@@ -17,6 +17,7 @@
 ### MCP Server
 
 * [MCPサーバー自作入門](https://zenn.dev/zaki_yama/articles/mcp-server-getting-started#mcp-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B3%E3%81%A4%E3%81%AE%E6%A9%9F%E8%83%BD)
+* [ここはMCPの夜明けまえ](https://speakerdeck.com/nwiizo/kokohamcpnoye-ming-kemae)
 
 #### Devin
 
