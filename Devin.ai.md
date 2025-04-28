@@ -27,10 +27,10 @@
 
 * [コクヨ - コクヨ内製開発エンジニア](https://note.com/kokuyo_engineer)
 * [2025/02/17 サイボウズ・ラボ株式会社 / 株式会社Helpfeel / Ubie株式会社 - Devin使ってみてどうだった？ ～活用事例と導入時のポイント～](https://findy-code.io/events/kqCRbtt4GKIcE)
-* [2025/03/26 モノタロウ - リスクが取りにくいシステム開発でのDevinとの付き合い方](https://speakerdeck.com/monotaro/risukugaqu-rinikuisisutemukai-fa-denodevintonofu-kihe-ifang)
-* [2025/03/26 クラスメソッド - DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 * [2025/02/19 株式会社LayerX AI・LLM事業部のDevin導入事例](https://findy-tools.io/products/devin/399/403)
 * [2025/03/03 株式会社DeskrexのDevin導入事例](https://findy-tools.io/products/devin/399/415)
+* [2025/03/26 モノタロウ - リスクが取りにくいシステム開発でのDevinとの付き合い方](https://speakerdeck.com/monotaro/risukugaqu-rinikuisisutemukai-fa-denodevintonofu-kihe-ifang)
+* [2025/03/26 クラスメソッド - DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 * [2025/04/04 DMM - DevinとClineをDMMで導入しました〜トライアルから見えた成果の共有〜](https://developersblog.dmm.com/entry/2025/04/04/110000)
 * [2025/04/24 SmartHR Cursor/Devin全社導入の理想と現実](https://speakerdeck.com/saitoryc/devinquan-she-dao-ru-noli-xiang-toxian-shi)
 
