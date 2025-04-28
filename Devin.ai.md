@@ -82,7 +82,7 @@
 * [2025/01/15 月500ドルから始まる“AIチームメイト”との開発生活 〜Devinとの理想の開発プロセスを求めて〜](https://zenn.dev/loglass/articles/2d48f39c3e6424)
 * [2025/04/07 Devinの衝撃、エンジニアの未来](https://creators.bengo4.com/entry/2025/04/07/070000)
 * [2025/04/18 Devin開発を効率化するClineとMCP Server活用術](https://zenn.dev/codynog/articles/26f5b2a66d3608)
-
+* [2025/04/17 虎の穴ラボで「Devin」導入に向けて実践したTips 3選 〜AI用モノレポ作成、ナレッジ整備など〜](https://toranoana-lab.hatenablog.com/entry/2025/04/17/120000)
 ## 導入事例
 
 * [コクヨ - コクヨ内製開発エンジニア](https://note.com/kokuyo_engineer)
