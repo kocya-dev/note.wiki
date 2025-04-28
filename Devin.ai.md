@@ -78,6 +78,7 @@
 * [2025/03/11 ZennチームにもDevinがジョインしました。そしてAIコーディング時代におけるエンジニアの役割について](https://zenn.dev/team_zenn/articles/devin-joined-to-zenn-team)
 * [2025/03/26「AI駆動開発勉強会 臨時回【Devin Meetup Japan #1】」に「DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計」というタイトルで登壇しました！ ](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 * [2025/03/12 Devin の良い感じの使い方を模索する：草創編](https://zenn.dev/cloud_ace/articles/5f7036fb07c2bd#playbook)
+* [2025/03/19 チームでのDevin使いこなし術](https://note.com/suthio/n/n193a73f9eed4)
 * [2025/01/15 月500ドルから始まる“AIチームメイト”との開発生活 〜Devinとの理想の開発プロセスを求めて〜](https://zenn.dev/loglass/articles/2d48f39c3e6424)
 * [2025/04/18 Devin開発を効率化するClineとMCP Server活用術](https://zenn.dev/codynog/articles/26f5b2a66d3608)
 
