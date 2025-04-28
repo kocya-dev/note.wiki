@@ -13,6 +13,7 @@
 * [社内向けにDevinクイックスタートガイドを作った話](https://zenn.dev/tacoms/articles/efeb008ce810f3)
 * [安野寺本西尾Devin座談会](https://scrapbox.io/nishio/%E5%AE%89%E9%87%8E%E5%AF%BA%E6%9C%AC%E8%A5%BF%E5%B0%BEDevin%E5%BA%A7%E8%AB%87%E4%BC%9A)
 * [2025/01/15 月500ドルから始まる“AIチームメイト”との開発生活 〜Devinとの理想の開発プロセスを求めて〜](https://zenn.dev/loglass/articles/2d48f39c3e6424)
+* [Omni Hub の開発で AI エージェントの Devin との「協業」を始めてみた](https://developer.feedforce.jp/entry/2025/02/21/190504)
 * [2025/02/25 例えば、これがめんどくさいよ、Devinくん](https://x.com/hayata_yamamoto/status/1893278143525626190?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1893278143525626190%7Ctwgr%5E033ff4823b870788e0b1ba877121d647d10495b0%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fembed.zenn.studio%2Ftweetzenn-embedded__9f73c6e214c9)
 * [2025/02/28 2025年2月最新版：Devinに関するおすすめ資料（2/17追記）](https://zenn.dev/yukinagae/articles/5f8f1d69116402)
 * [2025/03/11 ZennチームにもDevinがジョインしました。そしてAIコーディング時代におけるエンジニアの役割について](https://zenn.dev/team_zenn/articles/devin-joined-to-zenn-team)
@@ -31,6 +32,7 @@
 * [2025/03/03 株式会社DeskrexのDevin導入事例](https://findy-tools.io/products/devin/399/415)
 * [2025/03/26 モノタロウ - リスクが取りにくいシステム開発でのDevinとの付き合い方](https://speakerdeck.com/monotaro/risukugaqu-rinikuisisutemukai-fa-denodevintonofu-kihe-ifang)
 * [2025/03/26 クラスメソッド - DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
+* [2025/03/26 Lograss株式会社 Devin入門と最近のアップデートから見るDevinの進化](https://speakerdeck.com/rkaga/introduction-to-devin-and-the-evolution-of-devin-as-seen-in-recent-update)
 * [2025/04/04 DMM - DevinとClineをDMMで導入しました〜トライアルから見えた成果の共有〜](https://developersblog.dmm.com/entry/2025/04/04/110000)
 * [2025/04/24 SmartHR Cursor/Devin全社導入の理想と現実](https://speakerdeck.com/saitoryc/devinquan-she-dao-ru-noli-xiang-toxian-shi)
 
