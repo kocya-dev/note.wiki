@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### news
 
+* [丁度ええ! ロギング](https://scrapbox.io/kawasima/%E4%B8%81%E5%BA%A6%E3%81%88%E3%81%88!_%E3%83%AD%E3%82%AE%E3%83%B3%E3%82%B0)
 * [提案のレベルを上げる #QiitaConference](https://speakerdeck.com/konifar/ti-an-noreberuwoshang-geru-number-qiitaconference)
 * [VitestのIn-Source Testingが便利](https://speakerdeck.com/taro28/vitestnoin-source-testinggabian-li)
 * [VS CodeのCopilotとCopilot Chatの機能と活用方法](https://dev.classmethod.jp/articles/vs-code-copilot-features/?utm_campaign=8628558-Twitter%E6%8A%95%E7%A8%BF&utm_content=330799442&utm_medium=social&utm_source=twitter&hss_channel=tw-24665074#smart-actions)
