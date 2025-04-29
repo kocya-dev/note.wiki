@@ -20,10 +20,13 @@
 * [2025/03/12 Devin の良い感じの使い方を模索する：草創編](https://zenn.dev/cloud_ace/articles/5f7036fb07c2bd#playbook)
 * [2025/03/19 チームでのDevin使いこなし術](https://note.com/suthio/n/n193a73f9eed4)
 * [2025/03/21 自律型ソフトウェア開発AI「Devin」の最新動向と活用事例](https://note.com/shigel_jp/n/n42d576fc90f7)
+* [2025/03/24 Devinはどこまでできる？自律型AIエージェントDevinを2ヶ月試した結果を公開！](https://tech.findy.co.jp/entry/2025/03/24/070000)
 * [2025/03/26「AI駆動開発勉強会 臨時回【Devin Meetup Japan #1】」に「DevinはクラウドエンジニアAIになれるのか!? 実践的なガードレール設計」というタイトルで登壇しました！ ](https://dev.classmethod.jp/articles/devin-can-become-a-cloud-engineer-ai-practical-guardrail-design/)
 * [2025/04/07 Devinの衝撃、エンジニアの未来](https://creators.bengo4.com/entry/2025/04/07/070000)
 * [2025/04/18 Devin開発を効率化するClineとMCP Server活用術](https://zenn.dev/codynog/articles/26f5b2a66d3608)
 * [2025/04/17 虎の穴ラボで「Devin」導入に向けて実践したTips 3選 〜AI用モノレポ作成、ナレッジ整備など〜](https://toranoana-lab.hatenablog.com/entry/2025/04/17/120000)
+
+
 ## 導入事例
 
 * [コクヨ - コクヨ内製開発エンジニア](https://note.com/kokuyo_engineer)
