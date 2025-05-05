@@ -1,0 +1,1 @@
+* [robots.txt の書き方、設定と送信](https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt?hl=ja)
