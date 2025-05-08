@@ -32,6 +32,9 @@ https://codebase.show/
 
 ### news
 
+[Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
+
+* [話題のDeepWikiをセルフホスト？Open DeepWikiを試してみた](https://zenn.dev/iwatagumi/articles/f1787a1221d010?redirected=1)
 * [実践Webフロントパフォーマンスチューニング](https://speakerdeck.com/cp20/shi-jian-webhurontopahuomansutiyuningu)
 * [丁度ええ! ロギング](https://scrapbox.io/kawasima/%E4%B8%81%E5%BA%A6%E3%81%88%E3%81%88!_%E3%83%AD%E3%82%AE%E3%83%B3%E3%82%B0)
 * [提案のレベルを上げる #QiitaConference](https://speakerdeck.com/konifar/ti-an-noreberuwoshang-geru-number-qiitaconference)
