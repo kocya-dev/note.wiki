@@ -34,6 +34,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [API仕様書を読み取れるMCPサーバーを自作したら開発が爆速になった](https://zenn.dev/notahotel/articles/93c091713bb199)
 * [GitHub Copilot の指示書が複数ファイル対応に！ルールを用途別に整理できる新機能](https://zenn.dev/m10maeda/articles/copilot-multi-instruction-files)
 * [CursorにPMBOKやDMBOKを叩き込んで、専門業務を爆速化する未来、見えた！](https://zenn.dev/channnnsm/articles/215208b067f430)
 * [話題のDeepWikiをセルフホスト？Open DeepWikiを試してみた](https://zenn.dev/iwatagumi/articles/f1787a1221d010?redirected=1)
