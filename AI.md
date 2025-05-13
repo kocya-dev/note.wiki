@@ -1,7 +1,6 @@
 [[プロンプト]]
 
 ### ref
-* [After Cline - あるいは語りえぬ者について語ろうとする時代について](https://gist.github.com/mizchi/1ad9d75fd008201571e85496fc736185)
 
 * [「AI Code Agents 祭り」~ 2025 Winter ~](https://www.youtube.com/watch?v=DxteatOlLow)
 * [note: Weights & Biases Japan](https://note.com/wandb_jp)
@@ -26,11 +25,14 @@
 #### Cursor
 
 * [プロダクト開発に必要なもの全部繋げたらCursorが最強のプロダクトマネージャーになった](https://note.com/guchey/n/n773a2efd78cf)
+* [Cursorを全エンジニアに配布 その先に見据えるAI駆動開発の未来 / 2025-05-13...](https://speakerdeck.com/itohiro73/cursorwoquan-enzinianipei-bu-sonoxian-nijian-ju-eruaiqu-dong-kai-fa-nowei-lai)
 
 #### Cline
 
 * [【AI開発】VSCode拡張機能「Cline」とは？使い方やCusorとの違いを徹底解説](https://www.ai-souken.com/article/what-is-cline#cline%E3%81%AE%E6%96%99%E9%87%91%E4%BD%93%E7%B3%BB)
 * [Cline 試してみた](https://voluntas.ghost.io/try-cline/)
+* [After Cline - あるいは語りえぬ者について語ろうとする時代について](https://gist.github.com/mizchi/1ad9d75fd008201571e85496fc736185)
+* [ClineとDDDと私](https://tech.codmon.com/entry/2025/05/01/132700)
 
 ### news
 
