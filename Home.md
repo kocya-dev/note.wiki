@@ -33,7 +33,8 @@ https://codebase.show/
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
-
+* [Cursorで要件定義がエラいスムーズになった話](https://qiita.com/WdknWdkn/items/7c130f2febfdf33b31a4)
+* [（続）Cursorで「詳細設計→ガントチャート草稿」作成がめっちゃ楽になった話](https://qiita.com/WdknWdkn/items/b0d9807e32acfc328f2e)
 * [API仕様書を読み取れるMCPサーバーを自作したら開発が爆速になった](https://zenn.dev/notahotel/articles/93c091713bb199)
 * [GitHub Copilot の指示書が複数ファイル対応に！ルールを用途別に整理できる新機能](https://zenn.dev/m10maeda/articles/copilot-multi-instruction-files)
 * [CursorにPMBOKやDMBOKを叩き込んで、専門業務を爆速化する未来、見えた！](https://zenn.dev/channnnsm/articles/215208b067f430)
