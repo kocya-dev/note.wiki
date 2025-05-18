@@ -33,6 +33,7 @@ https://codebase.show/
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
+* [Playwright MCP を使ってAIにUXを評価してもらう](https://qiita.com/Takenoko4594/items/cc36ca3043f11ca175c1)
 * [Cursorで要件定義がエラいスムーズになった話](https://qiita.com/WdknWdkn/items/7c130f2febfdf33b31a4)
 * [（続）Cursorで「詳細設計→ガントチャート草稿」作成がめっちゃ楽になった話](https://qiita.com/WdknWdkn/items/b0d9807e32acfc328f2e)
 * [API仕様書を読み取れるMCPサーバーを自作したら開発が爆速になった](https://zenn.dev/notahotel/articles/93c091713bb199)
