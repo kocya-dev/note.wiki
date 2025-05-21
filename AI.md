@@ -22,6 +22,10 @@
 
 * [[Devin.ai]]
 
+#### Codex
+
+* [【ついにきたか】OpenAI Codex - OpenAIが生み出した天才コーディングエージェント](https://zenn.dev/holy_fox/articles/39a03defbced35)
+
 #### Cursor
 
 * [プロダクト開発に必要なもの全部繋げたらCursorが最強のプロダクトマネージャーになった](https://note.com/guchey/n/n773a2efd78cf)
