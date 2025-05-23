@@ -28,6 +28,7 @@
 * [2025/05/12 御社のDevin、何してる？ 各社の事例に学ぶ！組織の一員としての付き合い方](https://findy.connpass.com/event/352468/?utm_campaign=&utm_source=notifications&utm_medium=email&utm_content=title_link)
   * [データと事例で振り返るDevin導入の"リアル" / The Realities of Dev...](https://speakerdeck.com/rkaga/the-realities-of-devin-reflected-in-data-and-case-studies)
   * [Devinにファーストレビューをさせ、コードレビューを効率化するには / Using Devi...](https://speakerdeck.com/technuma/using-devin-to-make-code-reviews-more-efficient)
+* [2025/05/24 Devin Searchのプロンプト生成機能で指示の精度を上げる](https://zenn.dev/knowledgework/articles/97184cf5b974a2)
 
 ## 導入事例
 
