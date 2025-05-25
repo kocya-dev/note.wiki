@@ -8,6 +8,7 @@
 
 * [LLMを活用するためのデータのテキストへの変換方法](https://zenn.dev/karaage0703/articles/617c6c4225335a)
 * [ソースコードをリポジトリ丸ごとLLMに読んでもらう方法](https://zenn.dev/karaage0703/articles/0a546df8941057)
+* [Claude Code Actionのプロンプト設計が、AIエージェント開発にかなり参考になる件](https://zenn.dev/gotalab/articles/claudecode_9626d853742423)
 
 ### tools
 
