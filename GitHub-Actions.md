@@ -11,6 +11,9 @@
 * mstest/jest/junitなどのtest reporter
   * [dorny/test-reporter](https://github.com/dorny/test-reporter)
 
+* actions/upload-artifact
+  * `retention-days: 1` などでartifactで残す必要がないものは早めに消す。private repoの容量節約。
+
 ## Sample
 
 * [GitHub Actions で .NETプロジェクトのコードカバレッジを計測する](https://zenn.dev/shimat/articles/03ad92427cbed6)
