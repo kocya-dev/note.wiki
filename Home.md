@@ -34,6 +34,8 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [【アップデート】 AWS Cost Explorer で期間ごとのコスト比較ができるようになりました](https://dev.classmethod.jp/articles/aws-cost-explorer-comparison/)
+* [GitHub ロードマップウェビナー#3](https://github.zoom.us/webinar/register/4917484051322/WN_qvoRTglVQDySD-KfFcybzA?twclid=2-6o7v8nalj6jvcptnagw3t8cgb#/registration)
 * [全37社のインフラアーキテクチャが見れる 投票キャンペーン](https://findy-tools.io/articles/architectures-catalog-infrastructure/82)
 * [About assigning tasks to Copilot](https://docs.github.com/ja/enterprise-cloud@latest/copilot/using-github-copilot/using-copilot-coding-agent-to-work-on-tasks/about-assigning-tasks-to-copilot)
 * [Playwright MCP を使ってAIにUXを評価してもらう](https://qiita.com/Takenoko4594/items/cc36ca3043f11ca175c1)
