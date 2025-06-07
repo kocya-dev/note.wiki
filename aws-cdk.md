@@ -15,3 +15,8 @@
 * [AWS CDK Conference Japan 2024](https://jawsug-cdk.connpass.com/event/317921/presentation/?utm_campaign=new_event_links_to_group_member&utm_source=notifications&utm_medium=email&utm_content=detail_btn)
 
 * [JAWS-UG CDK支部 #16 ~CDK Conference 2024 Extra~](https://jawsug-cdk.connpass.com/event/328676/)
+
+### CDK tips
+
+* [AWS CDKで構築したLambda@Edge関数を削除する際の注意点](https://dev.classmethod.jp/articles/deleting-lambda-edge-built-with-aws-cdk/)
+* [CDKでデプロイしたLambda Functionsで `Cannot find module '@smithy/service-error-classification'`が発生したので対応した話](https://dev.classmethod.jp/articles/fix-cdk-nodejs-functions-bundle-error/)
