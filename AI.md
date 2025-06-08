@@ -5,23 +5,26 @@
 * [「AI Code Agents 祭り」~ 2025 Winter ~](https://www.youtube.com/watch?v=DxteatOlLow)
 * [note: Weights & Biases Japan](https://note.com/wandb_jp)
 * [zenn: サクッと始めるプロンプトエンジニアリング【LangChain / ChatGPT】](https://zenn.dev/umi_mori/books/prompt-engineer)
-
 * [LLMを活用するためのデータのテキストへの変換方法](https://zenn.dev/karaage0703/articles/617c6c4225335a)
 * [ソースコードをリポジトリ丸ごとLLMに読んでもらう方法](https://zenn.dev/karaage0703/articles/0a546df8941057)
-* [Claude Code Actionのプロンプト設計が、AIエージェント開発にかなり参考になる件](https://zenn.dev/gotalab/articles/claudecode_9626d853742423)
 
 ### tools
 
 #### Perplexity
 
-### MCP Server
+#### Claude Code
 
-* [MCPサーバー自作入門](https://zenn.dev/zaki_yama/articles/mcp-server-getting-started#mcp-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B3%E3%81%A4%E3%81%AE%E6%A9%9F%E8%83%BD)
-* [ここはMCPの夜明けまえ](https://speakerdeck.com/nwiizo/kokohamcpnoye-ming-kemae)
+* [Claude Code の CLAUDE.mdは設定した方がいい](https://syu-m-5151.hatenablog.com/entry/2025/06/06/190847)
+* [Claude Code Actionのプロンプト設計が、AIエージェント開発にかなり参考になる件](https://zenn.dev/gotalab/articles/claudecode_9626d853742423)
 
 #### Devin
 
 * [[Devin.ai]]
+
+#### MCP Server
+
+* [MCPサーバー自作入門](https://zenn.dev/zaki_yama/articles/mcp-server-getting-started#mcp-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B3%E3%81%A4%E3%81%AE%E6%A9%9F%E8%83%BD)
+* [ここはMCPの夜明けまえ](https://speakerdeck.com/nwiizo/kokohamcpnoye-ming-kemae)
 
 #### Codex
 
