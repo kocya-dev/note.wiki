@@ -34,6 +34,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [Cursorで要件定義がエラいスムーズになった話](https://qiita.com/WdknWdkn/items/7c130f2febfdf33b31a4?__readwiseLocation=)
 * [AIによるスパイクアクセスを受けたので、 robots.txtの調整など極力AIを排除しない対策を試みてみた](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
 * [【アップデート】 AWS Cost Explorer で期間ごとのコスト比較ができるようになりました](https://dev.classmethod.jp/articles/aws-cost-explorer-comparison/)
 * [GitHub ロードマップウェビナー#3](https://github.zoom.us/webinar/register/4917484051322/WN_qvoRTglVQDySD-KfFcybzA?twclid=2-6o7v8nalj6jvcptnagw3t8cgb#/registration)
