@@ -16,6 +16,7 @@
 
 * [Claude Code の CLAUDE.mdは設定した方がいい](https://syu-m-5151.hatenablog.com/entry/2025/06/06/190847)
 * [Claude Code Actionのプロンプト設計が、AIエージェント開発にかなり参考になる件](https://zenn.dev/gotalab/articles/claudecode_9626d853742423)
+* [Claude Code 版 Orchestaror で複雑なタスクをステップ実行する](https://zenn.dev/mizchi/articles/claude-code-orchestrator)
 
 #### Devin
 
