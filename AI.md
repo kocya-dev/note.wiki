@@ -2,6 +2,8 @@
 
 ### ref
 
+* [LLMのプロンプトエンジニアリング FL#98](https://www.youtube.com/watch?v=zCNHKS33cJo)  
+* [AI Engineering Summitプレイベント](https://www.youtube.com/watch?v=BYKEbPeGsxc)
 * [「AI Code Agents 祭り」~ 2025 Winter ~](https://www.youtube.com/watch?v=DxteatOlLow)
 * [note: Weights & Biases Japan](https://note.com/wandb_jp)
 * [zenn: サクッと始めるプロンプトエンジニアリング【LangChain / ChatGPT】](https://zenn.dev/umi_mori/books/prompt-engineer)
@@ -47,9 +49,7 @@
 * [After Cline - あるいは語りえぬ者について語ろうとする時代について](https://gist.github.com/mizchi/1ad9d75fd008201571e85496fc736185)
 * [ClineとDDDと私](https://tech.codmon.com/entry/2025/05/01/132700)
 
-### news / event
-
-* [AI Engineering Summitプレイベント](https://www.youtube.com/watch?v=BYKEbPeGsxc)
+### news
 
 * [次のMCP？？A2Aはなんですか](https://zenn.dev/wooheum/articles/8f1da485810b42)
 * [roo-logger: Cline Memory Bankとは違うAIの記憶システムを（MCPで）作った理由](https://zenn.dev/annenpolka/articles/roo-logger-introduction)
