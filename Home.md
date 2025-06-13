@@ -34,6 +34,8 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [Remote GitHub MCP Server is now in public preview](https://github.blog/changelog/2025-06-12-remote-github-mcp-server-is-now-available-in-public-preview/)
+* [20 Git Command-Line Tricks Every Developer Should Know](https://dev.to/jagroop2001/20-git-command-line-tricks-every-developer-should-know-1i21)
 * [Cursorで要件定義がエラいスムーズになった話](https://qiita.com/WdknWdkn/items/7c130f2febfdf33b31a4?__readwiseLocation=)
 * [AIによるスパイクアクセスを受けたので、 robots.txtの調整など極力AIを排除しない対策を試みてみた](https://dev.classmethod.jp/articles/aws-waf-bot-control-claudebot-spike/)
 * [【アップデート】 AWS Cost Explorer で期間ごとのコスト比較ができるようになりました](https://dev.classmethod.jp/articles/aws-cost-explorer-comparison/)
