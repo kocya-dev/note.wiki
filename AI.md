@@ -47,7 +47,9 @@
 * [After Cline - あるいは語りえぬ者について語ろうとする時代について](https://gist.github.com/mizchi/1ad9d75fd008201571e85496fc736185)
 * [ClineとDDDと私](https://tech.codmon.com/entry/2025/05/01/132700)
 
-### news
+### news / event
+
+* [AI Engineering Summitプレイベント](https://www.youtube.com/watch?v=BYKEbPeGsxc)
 
 * [次のMCP？？A2Aはなんですか](https://zenn.dev/wooheum/articles/8f1da485810b42)
 * [roo-logger: Cline Memory Bankとは違うAIの記憶システムを（MCPで）作った理由](https://zenn.dev/annenpolka/articles/roo-logger-introduction)
