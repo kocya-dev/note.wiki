@@ -34,6 +34,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [Copilot code review: Customization for all](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)
 * [AWS LambdaのコールドスタートとLLRTによる改善について](https://zenn.dev/penginpenguin/articles/fe42ba481ab5a1)
 * [Remote GitHub MCP Server is now in public preview](https://github.blog/changelog/2025-06-12-remote-github-mcp-server-is-now-available-in-public-preview/)
 * [20 Git Command-Line Tricks Every Developer Should Know](https://dev.to/jagroop2001/20-git-command-line-tricks-every-developer-should-know-1i21)
