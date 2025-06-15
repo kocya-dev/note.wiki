@@ -34,6 +34,9 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [コーディングエージェントの現状の整理とエンジニアの仕事の変化について](https://azukiazusa.dev/blog/coding-agents-and-developers-work/#ai-%E7%96%B2%E3%82%8C%E3%81%AB%E3%81%A9%E3%81%86%E5%90%91%E3%81%8D%E5%90%88%E3%81%86%E3%81%8B)
+* [一休.comの多言語対応](https://user-first.ikyu.co.jp/entry/2025/05/30/181047)
+* [[2025年6月13日] やっぱりClaude Codeしか勝たんかもしれない (週刊AI)](https://zenn.dev/carenet/articles/59f62014092a1b)
 * [Copilot code review: Customization for all](https://github.blog/changelog/2025-06-13-copilot-code-review-customization-for-all/)
 * [AWS LambdaのコールドスタートとLLRTによる改善について](https://zenn.dev/penginpenguin/articles/fe42ba481ab5a1)
 * [Remote GitHub MCP Server is now in public preview](https://github.blog/changelog/2025-06-12-remote-github-mcp-server-is-now-available-in-public-preview/)
