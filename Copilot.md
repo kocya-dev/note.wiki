@@ -1,6 +1,8 @@
 # Prompt例
 
-## 例1
+<details>
+
+<summary>例1</summary>
 
 ```
 このリポジトリGithub actionsのカスタムアクションです。
@@ -45,8 +47,11 @@ PR発行指示を与えなかったために、コミットもせず中断した
 Pull Requestの発行先はfolk元ではなく、forkした後のリポジトリにお願いします。
 ```
 MCPサーバーがあればMCPサーバー、なければgithub cliを使おうとしていた。
+</details>
 
-## 例2
+<details>
+
+<summary>例2</summary>
 
 ```
 このリポジトリGithub actionsのカスタムアクションです。
@@ -93,3 +98,5 @@ configファイルの例は"notify-config.json"を参考にしてください。
 - liinter実行: npm run lint
 - フォーマッタ実行: format:write
 ```
+
+</details>
