@@ -2,6 +2,8 @@
 
 ## [AI駆動開発勉強会【Devin Meetup Japan #2】](https://www.youtube.com/live/hRqZN6YTLGA)
 
+- [enterprise, sub organizationに言及する登壇内容](https://youtu.be/hRqZN6YTLGA?t=5218)あり。
+
 ## [AI駆動開発(AI-Driven Development) 勉強会（第5回）](https://www.youtube.com/watch?v=zl8e0eipQCM)
 
 ![image](https://github.com/user-attachments/assets/ebb59557-2484-45fe-9aac-c852544f2eb0)
