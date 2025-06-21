@@ -2,6 +2,8 @@
 
 ### ref
 
+* [AI活用を加速するバクラクカード：Claude Max導入の舞台裏](https://tech.layerx.co.jp/entry/2025/06/05/161631)
+* [大手企業のAIツール導入の壁を越えて：サイバーエージェントのCursor活用戦略](https://speakerdeck.com/gunta/da-shou-qi-ye-noaiturudao-ru-nobi-woyue-ete-saibaezientonocursorhuo-yong-zhan-lue)
 * [LLMのプロンプトエンジニアリング FL#98](https://www.youtube.com/watch?v=zCNHKS33cJo)  
 * [AI Engineering Summitプレイベント](https://www.youtube.com/watch?v=BYKEbPeGsxc)
 * [「AI Code Agents 祭り」~ 2025 Winter ~](https://www.youtube.com/watch?v=DxteatOlLow)
