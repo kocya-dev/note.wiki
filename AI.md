@@ -14,8 +14,6 @@
 
 ### tools
 
-#### Perplexity
-
 #### Claude Code
 
 * [Claude Code の CLAUDE.mdは設定した方がいい](https://syu-m-5151.hatenablog.com/entry/2025/06/06/190847)
@@ -25,6 +23,10 @@
 #### Devin
 
 * [[Devin.ai]]
+
+### Gemini CLI
+
+* [Gemini CLI の簡単チュートリアル](https://zenn.dev/schroneko/articles/gemini-cli-tutorial)
 
 #### Copilot
 
