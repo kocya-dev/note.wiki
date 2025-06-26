@@ -16,6 +16,11 @@
 
 #### Claude Code
 
+* [Claude Code 中級者ガイド](https://zenn.dev/medicalforce/articles/8bc0b6afbbb8a7?redirected=1)
+* [【Claude Code Tips】私のマイCLAUDE.mdを解説します](https://zenn.dev/dirtyman/articles/ddbec05fd9fbb4)
+* [Claude Codeとplaywright mcpを連携させると開発体験が向上するのでみんなやろう](https://zenn.dev/sesere/articles/4c0b55102dcc84)
+* [Claude Code 逆引きコマンド事典](https://zenn.dev/ml_bear/articles/84e92429698177)
+* [Claude Code を初めて使う人向けの実践ガイド](https://zenn.dev/hokuto_tech/articles/86d1edb33da61a?redirected=1)
 * [Claude Code の CLAUDE.mdは設定した方がいい](https://syu-m-5151.hatenablog.com/entry/2025/06/06/190847)
 * [Claude Code Actionのプロンプト設計が、AIエージェント開発にかなり参考になる件](https://zenn.dev/gotalab/articles/claudecode_9626d853742423)
 * [Claude Code 版 Orchestaror で複雑なタスクをステップ実行する](https://zenn.dev/mizchi/articles/claude-code-orchestrator)
