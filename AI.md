@@ -41,6 +41,7 @@
 
 #### MCP Server
 
+* [Model Context Protocol (MCP) サーバを使ってみた・作ってみた](https://zenn.dev/karaage0703/articles/42f7b0655a6af8#%E8%89%B2%E3%80%85%E3%81%AAmcp%E3%82%B5%E3%83%BC%E3%83%90%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B)
 * [MCPサーバー自作入門](https://zenn.dev/zaki_yama/articles/mcp-server-getting-started#mcp-%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B3%E3%81%A4%E3%81%AE%E6%A9%9F%E8%83%BD)
 * [ここはMCPの夜明けまえ](https://speakerdeck.com/nwiizo/kokohamcpnoye-ming-kemae)
 
