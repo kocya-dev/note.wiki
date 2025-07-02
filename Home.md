@@ -34,6 +34,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [Clineを200人で試してみた - モノタロウのAI駆動開発実践記](https://tech-blog.monotaro.com/entry/2025/07/02/090000)
 * [DeNA AI LinkがAIソフトウェアエンジニア『Devin』の日本展開を開始](https://dena.com/jp/news/5269/)
 * [ターミナルを使う人は、とりあえず「mise」を入れておく時代。　　・・・を夢見て。](https://zenn.dev/dress_code/articles/a99ff13634bbe6)
 * [コーディングエージェントの現状の整理とエンジニアの仕事の変化について](https://azukiazusa.dev/blog/coding-agents-and-developers-work/#ai-%E7%96%B2%E3%82%8C%E3%81%AB%E3%81%A9%E3%81%86%E5%90%91%E3%81%8D%E5%90%88%E3%81%86%E3%81%8B)
