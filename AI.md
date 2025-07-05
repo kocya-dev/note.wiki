@@ -18,6 +18,7 @@
 
 #### Claude Code
 
+* [AIの暴走を防ぐ！Claude Codeで危険なコマンド rm -rf を禁止する安全設定](https://zenn.dev/taiyogakuse/articles/claude-safe-command)
 * [Claude Code 中級者ガイド](https://zenn.dev/medicalforce/articles/8bc0b6afbbb8a7?redirected=1)
 * [【Claude Code Tips】私のマイCLAUDE.mdを解説します](https://zenn.dev/dirtyman/articles/ddbec05fd9fbb4)
 * [Claude Codeとplaywright mcpを連携させると開発体験が向上するのでみんなやろう](https://zenn.dev/sesere/articles/4c0b55102dcc84)
