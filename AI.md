@@ -2,6 +2,7 @@
 
 ### ref
 
+* [Coding Agents 101: The Art of Actually Getting Things Done](https://devin.ai/agents101#introduction)
 * [Claude向け人名＋テクニック一覧(t_wadaさんのTDDなど)](https://www.memory-lovers.blog/entry/2025/06/27/102550)
 * [エンジニアの開発AIエージェント活用に年間約4億円投資します！](https://developers.cyberagent.co.jp/blog/archives/57194/)
 * [大手企業のAIツール導入の壁を越えて：サイバーエージェントのCursor活用戦略](https://speakerdeck.com/gunta/da-shou-qi-ye-noaiturudao-ru-nobi-woyue-ete-saibaezientonocursorhuo-yong-zhan-lue)
