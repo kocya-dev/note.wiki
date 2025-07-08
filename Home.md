@@ -38,6 +38,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [これからのAIスキルは「プロンプト」ではなく「コンテキスト・エンジニアリング」──Google DeepMind フィリップ・シュミット氏が提起](https://ledge.ai/articles/context_engineering_deepmind)
 * [テスト用に適当なドメインを注入したいときは .invalid を使うとよさそう](https://blog.3qe.us/entry/2025/07/02/170320)
 * [Clineを200人で試してみた - モノタロウのAI駆動開発実践記](https://tech-blog.monotaro.com/entry/2025/07/02/090000)
 * [DeNA AI LinkがAIソフトウェアエンジニア『Devin』の日本展開を開始](https://dena.com/jp/news/5269/)
