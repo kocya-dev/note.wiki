@@ -30,6 +30,10 @@ https://codebase.show/
 
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
 
+### 勉強会
+
+* [Devin Developer Interview by 東京AI祭
+](https://ai-fest-tokyo.connpass.com/event/361261/?utm_campaign=event_participate_to_follower&utm_source=notifications&utm_medium=twitter)
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
