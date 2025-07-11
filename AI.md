@@ -1,7 +1,7 @@
 [[プロンプト]]
 
 ### ref
-
+* [GitHub Copilot Meetup Tokyo | AIAU](https://www.youtube.com/live/M-rvq2LJKlU)
 * [cursorrules 「v5」](https://github.com/kinopeee/cursorrules)
 * [Coding Agents 101: The Art of Actually Getting Things Done](https://devin.ai/agents101#introduction)
 * [Claude向け人名＋テクニック一覧(t_wadaさんのTDDなど)](https://www.memory-lovers.blog/entry/2025/06/27/102550)
