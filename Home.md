@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### 勉強会
 
+* [Amazon S3 へデータ転送速度が早いと噂の s5cmd を使って aws s3 cp と比べてみた](https://dev.classmethod.jp/articles/s5cmd-vs-aws-s3-cp-speed-comparison/)
 * [Devin Developer Interview by 東京AI祭
 ](https://ai-fest-tokyo.connpass.com/event/361261/?utm_campaign=event_participate_to_follower&utm_source=notifications&utm_medium=twitter)
 ### news
