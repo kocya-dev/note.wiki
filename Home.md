@@ -39,7 +39,9 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [フロントエンドのパフォーマンスチューニング](https://speakerdeck.com/koukimiura/hurontoendonopahuomansutiyuningu)
 * [これからのAIスキルは「プロンプト」ではなく「コンテキスト・エンジニアリング」──Google DeepMind フィリップ・シュミット氏が提起](https://ledge.ai/articles/context_engineering_deepmind)
+
 * [AI時代のソフトウェア開発を考える（2025/07版）](https://speakerdeck.com/twada/agentic-software-engineering-findy-2025-07-edition)
 * [テスト用に適当なドメインを注入したいときは .invalid を使うとよさそう](https://blog.3qe.us/entry/2025/07/02/170320)
 * [Clineを200人で試してみた - モノタロウのAI駆動開発実践記](https://tech-blog.monotaro.com/entry/2025/07/02/090000)
