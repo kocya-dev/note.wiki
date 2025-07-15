@@ -34,6 +34,8 @@
 
 * [[Devin.ai]]
 
+### [[Kiro]]
+
 ### Gemini CLI
 
 * [Gemini CLI の簡単チュートリアル](https://zenn.dev/schroneko/articles/gemini-cli-tutorial)
