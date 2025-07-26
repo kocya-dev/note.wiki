@@ -6,6 +6,7 @@
 ## ref
 
 * [Devin Meetup Tokyo](https://www.youtube.com/watch?v=uC1cg3KVKQ0)  
+  * policy-botの方法説明あり
 * [Devinが作るPull Requestのセルフマージを禁止する](https://tech.newmo.me/entry/ai-pull-request-protection)  
 
 ---
