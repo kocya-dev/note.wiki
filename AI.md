@@ -1,6 +1,11 @@
 [[プロンプト]]
 
 ### ref
+
+* [【t-wadaさんに聞く】なぜCursorよりClaude Codeが優れているのか](https://www.youtube.com/watch?v=c2IHEeBbY5s)
+  * レビューがボトルネック
+    * 振る舞いの変化と構造の変化、構造の変化は可逆でAIレビューでどんどんマージする
+    * 混ぜると保守性が落ちる、diffが大きい (特に構造の変化がdiffが増える要因)
 * [GitHub Copilot Meetup Tokyo | AIAU](https://www.youtube.com/live/M-rvq2LJKlU)
 * [cursorrules 「v5」](https://github.com/kinopeee/cursorrules)
 * [Coding Agents 101: The Art of Actually Getting Things Done](https://devin.ai/agents101#introduction)
