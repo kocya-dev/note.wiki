@@ -16,6 +16,7 @@
 * [料金体系](https://devin.ai/pricing)
   * EnterpriseやTeamプラン(500$/Month)に加えてCoreプラン(20$～)が完全重量課金制プランとして利用可能
 20$～のプランは2.25$/ACUと、通常の2$/ACUに比べて僅かにコスパ悪い
+    * EnterpriseはAPIでhttps://docs.devin.ai/api-reference/enterprise/get-enterprise-consumption
   * 参考: 1ACU = 約15分作業時間 シンプルなフロントエンドのバグ修正で1件5-15分かかるとの報告あり。
 * 競合
   * Cosine社Genie, Amazon Code Droid, OSS Devika / OpenDevinなど
