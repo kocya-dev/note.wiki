@@ -44,6 +44,7 @@
   * User Settings
     * Devin should proceed without waiting for approval on complex tasks
       * When Devin detects a task that requires codebase information, it will begin by investigating the repo and creating a plan. This setting controls whether Devin should by default proceed with its plan without waiting for your approval. Devin will always allow you to override this per-session.
+        * 最初はON推奨
     * Git Commit Authoring
       * Choose how git commits are authored when Devin makes changes. Co-authored commits are recommended for best contribution tracking.
         * = Co-authored (Devin + User)
@@ -52,21 +53,25 @@
       * When enabled, Devin will include the original prompt in PR comments and Slack "PR Merged" notifications
     * Reply in existing Slack thread
       * When enabled, Devin will respond in the same thread where it was mentioned instead of creating a new thread. Note: Sending any message in the existing thread wakes Devin up.
+        * OFF推奨
     * Auto-close stale Devin PRs
       * Configure whether Devin will close unmerged PRs after several days of inactivity
         * = After 7 days
     * Only respond to PR comments that mention Devin
       * When enabled, Devin will only process PR comments that explicitly start with 'DevinAI' (case insensitive). When disabled, Devin will process all PR comments (unless marked as aside).
+        * ON推奨
     * Auto-add user as reviewer on PRs
       * When enabled, Devin will automatically add the user as a reviewer when creating pull requests.
+        * ON推奨
     * Open PRs as
       * Choose whether PRs are opened as Devin or in the name of the user
         * = Devin
     * Enable knowledge suggestions for admins only
       * When enabled, only admins will be able to approve knowledge suggestions.
+        * ON推奨 (全員に許可を与えると知識のない人まで関与してしまう)
     * Default Mode
       * Set the default mode for new Devin sessions. Fast mode is optimized for small to medium-sized tickets while deep mode excels at complex instruction following and tasks that involve applying the same instructions to over 8 files.
-        * = Fast / Deep
+        * = Fast / Deep (Fast推奨)
 * [数十人規模の利用例](https://zenn.dev/globis/articles/7733191f62d1e7)
   * good
     * コードレビュー(knowledge蓄積による確認ミス、漏れの防止)に役立つとの意見が多い
