@@ -25,6 +25,22 @@
 
 #### Claude Code
 
+* 用に年間約4億円投資します！](https://developers.cyberagent.co.jp/blog/archives/57194/)
+* [大手企業のAIツール導入の壁を越えて：サイバーエージェントのCursor活用戦略](https://speakerdeck.com/gunta/da-shou-qi-ye-noaiturudao-ru-nobi-woyue-ete-saibaezientonocursorhuo-yong-zhan-lue)
+* [AI活用を加速するバクラクカード：Claude Max導入の舞台裏](https://tech.layerx.co.jp/entry/2025/06/05/161631)
+* [LLMのプロンプトエンジニアリング FL#98](https://www.youtube.com/watch?v=zCNHKS33cJo)  
+* [AI Engineering Summitプレイベント](https://www.youtube.com/watch?v=BYKEbPeGsxc)
+* [「AI Code Agents 祭り」~ 2025 Winter ~](https://www.youtube.com/watch?v=DxteatOlLow)
+* [note: Weights & Biases Japan](https://note.com/wandb_jp)
+* [zenn: サクッと始めるプロンプトエンジニアリング【LangChain / ChatGPT】](https://zenn.dev/umi_mori/books/prompt-engineer)
+* [LLMを活用するためのデータのテキストへの変換方法](https://zenn.dev/karaage0703/articles/617c6c4225335a)
+* [ソースコードをリポジトリ丸ごとLLMに読んでもらう方法](https://zenn.dev/karaage0703/articles/0a546df8941057)
+
+### tools
+
+#### Claude Code
+
+* [AI駆動開発 - デザインドキュメント](https://gist.github.com/rymajp/903d695b2d03955ccd0877f68dfdad16)
 * [AIの暴走を防ぐ！Claude Codeで危険なコマンド rm -rf を禁止する安全設定](https://zenn.dev/taiyogakuse/articles/claude-safe-command)
 * [Claude Code 中級者ガイド](https://zenn.dev/medicalforce/articles/8bc0b6afbbb8a7?redirected=1)
 * [【Claude Code Tips】私のマイCLAUDE.mdを解説します](https://zenn.dev/dirtyman/articles/ddbec05fd9fbb4)
