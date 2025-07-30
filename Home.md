@@ -39,6 +39,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* DynamoDBのlastupdatedを見てsessionのgetdateと比較して再取得するか決める
 * [Devin vs Cursor Background Agents: 完全自律型AIエージェントの性能比較](https://blog.lai.so/devin-vs-cursor-background-agents/)
 * [完全自律型AIエージェントのベンチマーク(2): Codex、Jules、OpenHandsを加えて](https://blog.lai.so/agent-benchmark-202507/)
 * [GitHub、自然言語の指示だけでアプリが自動生成される「GitHub Spark」パブリックプレビュー開始](https://www.publickey1.jp/blog/25/githubgithub_spark_1.html)
