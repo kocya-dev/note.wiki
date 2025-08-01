@@ -39,6 +39,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [社内で「え、そんなことできるの？」と話題になった Claude Code Custom slash commands の実践活用](https://zenn.dev/hacobu/articles/d4a194b95aacd5?redirected=1#%E3%81%AA%E3%81%9C-custom-slash-commands-%E3%81%AA%E3%81%AE%E3%81%8B%EF%BC%9F)
 * DynamoDBのlastupdatedを見てsessionのgetdateと比較して再取得するか決める
 * [Devin vs Cursor Background Agents: 完全自律型AIエージェントの性能比較](https://blog.lai.so/devin-vs-cursor-background-agents/)
 * [完全自律型AIエージェントのベンチマーク(2): Codex、Jules、OpenHandsを加えて](https://blog.lai.so/agent-benchmark-202507/)
