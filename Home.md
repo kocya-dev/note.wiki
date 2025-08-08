@@ -39,6 +39,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [俺のLambdaがこんなに遅いわけがない](https://qiita.com/kter/items/749062b35cff9297f77e)
 * [ウーブン・バイ・トヨタがマルチエージェント化された Azure OpenAI Service を車載ソフトウェア「MISRA」準拠に活用、コード修正の約 80％ を自動化](https://www.microsoft.com/ja-jp/customers/story/23667-woven-by-toyota-co-ltd-azure)
 * [社内で「え、そんなことできるの？」と話題になった Claude Code Custom slash commands の実践活用](https://zenn.dev/hacobu/articles/d4a194b95aacd5?redirected=1)
 * DynamoDBのlastupdatedを見てsessionのgetdateと比較して再取得するか決める
