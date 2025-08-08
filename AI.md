@@ -2,6 +2,7 @@
 
 ### ref
 
+* [GPT-5 prompting guide](https://cookbook.openai.com/examples/gpt-5/gpt-5_prompting_guide)
 * [【t-wadaさんに聞く】なぜCursorよりClaude Codeが優れているのか](https://www.youtube.com/watch?v=c2IHEeBbY5s)
   * レビューがボトルネック
     * 振る舞いの変化と構造の変化、構造の変化は可逆でAIレビューでどんどんマージする
