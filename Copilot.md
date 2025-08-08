@@ -1,3 +1,4 @@
+* [【アーカイブ動画】GitHub Copilotの全体像と活用のヒント AI駆動開発の最初の一歩](https://www.youtube.com/watch?v=MhovR_aRMIg)
 * [GitHub上でのCopilotに議事録を渡してissueを作ってもらうのが便利](https://zenn.dev/kesin11/articles/20250712_github_copilot_create_issue)
 * [awesome-copilot](https://github.com/github/awesome-copilot)
 
