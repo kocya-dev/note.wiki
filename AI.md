@@ -36,6 +36,7 @@
 * [zenn: サクッと始めるプロンプトエンジニアリング【LangChain / ChatGPT】](https://zenn.dev/umi_mori/books/prompt-engineer)
 * [LLMを活用するためのデータのテキストへの変換方法](https://zenn.dev/karaage0703/articles/617c6c4225335a)
 * [ソースコードをリポジトリ丸ごとLLMに読んでもらう方法](https://zenn.dev/karaage0703/articles/0a546df8941057)
+* [Claude Code Meetup Japan #2 (Claude Code祭り!)](https://www.youtube.com/live/1IfoHU7UEgQ)
 
 ### tools
 
