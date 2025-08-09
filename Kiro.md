@@ -1,5 +1,9 @@
 # kiro
 
+## ref
+
+* [Kiro使ってみてどうだった？ ～試してわかった活用のヒント～](https://findy-code.io/events/mNYVOt1Bds7LU?fr=event_20250808)
+
 ## mode
 
 - vibe
