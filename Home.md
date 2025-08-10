@@ -35,11 +35,22 @@ https://codebase.show/
 * [Amazon S3 へデータ転送速度が早いと噂の s5cmd を使って aws s3 cp と比べてみた](https://dev.classmethod.jp/articles/s5cmd-vs-aws-s3-cp-speed-comparison/)
 * [Devin Developer Interview by 東京AI祭
 ](https://ai-fest-tokyo.connpass.com/event/361261/?utm_campaign=event_participate_to_follower&utm_source=notifications&utm_medium=twitter)
+
+### memo 
+
+* NAT Gatewayは使わずインターフェースエンドポイントでlamdba -> cognitoを実装するべきではないか
+```
+はい、2022年当時はCognitoユーザープール（cognito-idp）はVPCエンドポイント（インターフェースエンドポイント）非対応でしたが、
+2023年7月にAmazon Cognito User PoolsのインターフェースVPCエンドポイント（PrivateLink）サポートが正式リリースされました。
+
+現在は「com.amazonaws.<region>.cognito-idp」エンドポイントを作成することで、VPC内からプライベートにCognitoユーザープールAPIへアクセス可能です。
+そのため、最新のAWSではNAT Gateway不要でLambda等からCognitoユーザープールAPIに接続できます。
+```
+
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
-* NAT Gatewayは使わずインターフェースエンドポイントでlamdba -> cognitoを実装するべきではないか
 * [俺のLambdaがこんなに遅いわけがない](https://qiita.com/kter/items/749062b35cff9297f77e)
 * [ウーブン・バイ・トヨタがマルチエージェント化された Azure OpenAI Service を車載ソフトウェア「MISRA」準拠に活用、コード修正の約 80％ を自動化](https://www.microsoft.com/ja-jp/customers/story/23667-woven-by-toyota-co-ltd-azure)
 * [社内で「え、そんなことできるの？」と話題になった Claude Code Custom slash commands の実践活用](https://zenn.dev/hacobu/articles/d4a194b95aacd5?redirected=1)
