@@ -51,6 +51,7 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+* [設計・開発・テストにおけるセキュリティの実践と考え方を知ろう](https://www.docswell.com/s/a-zara-n/KPGX74-2025-08-14-143959)
 * [OSS の AI レビューツール「PR-Agent」を全社導入し、コスト効率の高い開発支援を実現した話](https://engineering.dena.com/blog/2025/08/pr-agent/)
 * [俺のLambdaがこんなに遅いわけがない](https://qiita.com/kter/items/749062b35cff9297f77e)
 * [ウーブン・バイ・トヨタがマルチエージェント化された Azure OpenAI Service を車載ソフトウェア「MISRA」準拠に活用、コード修正の約 80％ を自動化](https://www.microsoft.com/ja-jp/customers/story/23667-woven-by-toyota-co-ltd-azure)
