@@ -9,6 +9,8 @@
 - gh auth token のCLI認証の続き。デバイス認証を進める (https://www.rk-k.com/archives/6923)
 - そもそもgithubappにdevin.aiが存在するのに何でdisconnectedの状態になっているのか (他が接続していないか？)
 - owner権限をもらえないか
+- [クラスメソッドの記事](https://dev.classmethod.jp/articles/devin-init/)より以下コメントあり
+> 現状ではGitHub Orgのオーナー権のあるユーザでなければConnect GitHubの操作ができないようなので、Invite Teammatesから管理者を招待して操作を行ってもらってください。またオーナーに直接Devin.ai IntegrationのGitHub Appを登録しても現状ではうまく連携できないようなので、後続のメンバーの追加作業後に実施してください。
 
 ## ref
 
