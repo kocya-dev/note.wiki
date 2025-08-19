@@ -3,6 +3,12 @@
 * [[Devin Summary]]
 * [[Devinまとめ]] ※AIによる公開資料の雑なまとめ
 
+## Settings
+
+- orgを切り替えてみる
+- gh auth token のCLI認証の続き。デバイス認証を進める (https://www.rk-k.com/archives/6923)
+- そもそもdevin.aiが存在するのに何でdisconnectedの状態になっているのか
+
 ## ref
 
 * [Devin Meetup Tokyo](https://www.youtube.com/watch?v=uC1cg3KVKQ0)  
