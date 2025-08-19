@@ -7,7 +7,8 @@
 
 - orgを切り替えてみる
 - gh auth token のCLI認証の続き。デバイス認証を進める (https://www.rk-k.com/archives/6923)
-- そもそもdevin.aiが存在するのに何でdisconnectedの状態になっているのか
+- そもそもgithubappにdevin.aiが存在するのに何でdisconnectedの状態になっているのか (他が接続していないか？)
+- owner権限をもらえないか
 
 ## ref
 
