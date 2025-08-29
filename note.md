@@ -1,2 +1,2 @@
 - [[note‐course‐planning]]
-- [[ai-drive-dev-memo]]
+- [[note-ai-drive-dev-memo]]
