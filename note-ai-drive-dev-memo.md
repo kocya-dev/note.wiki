@@ -1,3 +1,9 @@
+- ポイント
+  - コンテキストの重要性
+  - 既存のソフトウェア開発のベストプラクティスの重要性
+
+---
+
 ## xxxでの活動
 
 - GitHub Copilot Agent ModeによるVibe coding事例
@@ -32,7 +38,7 @@
 「適切な情報」を「適切な範囲と量」だけ与える
 
 - Copilotならcopilot-instructions / *.instructions.md
-※今ならAGENT.mdがおすすめでしょうか？
+
 
 ---
 
@@ -207,7 +213,10 @@ linter/formatter/unit testが通るまで、かつ計画の内容を満たすま
 - コードベース上の知識を多く残す
   - リポジトリ内の情報をmdファイルに保存
   - 適切なコメント記述
-  - コンテキスト情報の定義 (各種instructionファイル)
+    - Devinのナレッジに蓄積されやすい？
+  - コンテキスト情報の定義
+    - 各種instructionファイル
+    - 仕様書は基本的にmarkdownで作成する
 - 品質担保方法の整備
   - linter, formatter, unit test環境の準備
   - CICDワークフローの準備
@@ -218,22 +227,46 @@ linter/formatter/unit testが通るまで、かつ計画の内容を満たすま
 
 AIが自律動作するには指示(プロンプト)以外に下記の整備が必要
 
-- 情報
+- 開発対象に関する適切な情報(コンテキスト)の整備
   - 各種instructionファイルによるコンテキスト
-  - テンプレートを用いたIssue起票で必要な情報を記述
-  - テンプレートを用いたPR起票で必要な情報を記述
-- ルール
-  - linter
-  - formatter
-  - unit test
-  - CICD
+- AIに対するin/outを正規化するためのルール
+  - テンプレートを用いたIssue起票/PR起票で最低限必要な情報を整理
+  - linter、formatterによるコード出力の補正
+  - unit testによるコードを壊さない仕組みの整備
+  - CICDによるPR発行された内容に対する検査
 
-生成AI登場以前のソフトウェア開発からずっと重要な基本的な要素の積み重ね
+後半は生成AIが台頭する以前からソフトウェア開発で重要な基本的な要素の積み重ね
 
 ---
 
 ### 現在の開発構成
 
+※これをいい感じに図にしたい
+
+- service: GitHub + Slack + Devin (Copilot Coding Agent)
+- github: Issue/PR/actions
+- actor: user/devin
+- source: code, documents
+
+---
+
+### チームの状況
+
+※これを図にできないか？
+
+|プロセス|状況|備考|
+|---|---|---|
+|要件定義|人||
+|仕様作成|人 + AI(壁打ち、影響範囲調査)|仕様書更新範囲や影響相談をDevinと相談|
+|タスク化|人 + AI(タスク分割、Issue作成)|Devinに実施依頼することあり|
+|設計|人 + AI(変更内容相談、影響範囲調査)|Devinと相談して決めるケースあり|
+|実装|人 + AI|一部のタスクはDevinで自律動作|
+|単体テスト|人 + AI|↑|
+|動作確認|人 + AI|↑|
+|レビュー|人 + AI (事前レビューはCopilot、一部はDevin)|↑|
+|レビュー指摘修正|人 + AI|↑|
+|開発環境デプロイ|GitHub Actionsで自動|
+|テスト/本番環境デプロイ|GitHub Actionsで手動トリガー|
 
 ---
 
