@@ -50,7 +50,10 @@ https://codebase.show/
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
+https://github.com/github
 
+* [spec-kit](https://github.com/github/spec-kit)
+* [claude-code-spec-workflowで始める仕様書駆動開発](https://creators.bengo4.com/entry/2025/09/03/080000)
 * [設計・開発・テストにおけるセキュリティの実践と考え方を知ろう](https://www.docswell.com/s/a-zara-n/KPGX74-2025-08-14-143959)
 * [OSS の AI レビューツール「PR-Agent」を全社導入し、コスト効率の高い開発支援を実現した話](https://engineering.dena.com/blog/2025/08/pr-agent/)
 * [俺のLambdaがこんなに遅いわけがない](https://qiita.com/kter/items/749062b35cff9297f77e)
