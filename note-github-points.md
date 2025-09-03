@@ -25,3 +25,4 @@
 - merge
   - branch protection rule
   - actions: deploy
+- wiki
