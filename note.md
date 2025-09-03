@@ -1,2 +1,3 @@
 - [[note‐course‐planning]]
 - [[note-ai-drive-dev-memo]]
+- [[note-github-points]]
