@@ -52,6 +52,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* [AIが“思った通りに動かない”理由とコンテキストエンジニアリング](https://zenn.dev/knowledgework/articles/learning-context-engineering)
 * [spec-kit](https://github.com/github/spec-kit)
 * [claude-code-spec-workflowで始める仕様書駆動開発](https://creators.bengo4.com/entry/2025/09/03/080000)
 * [設計・開発・テストにおけるセキュリティの実践と考え方を知ろう](https://www.docswell.com/s/a-zara-n/KPGX74-2025-08-14-143959)
