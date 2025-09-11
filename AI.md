@@ -2,6 +2,7 @@
 
 ### ref
 
+* [MCP Meetup Tokyo | AIAU](https://www.youtube.com/live/SWjP2WXNJMg)
 * [【レバテックLAB】Devin/Cursor/Cline全社導入 セキュリティリスクにどう対策した？　～ DMM.com、エムスリー、freee 3社実践の裏側 ～](https://www.youtube.com/watch?v=fFUUA9ScvNo)
 * [GPT-5 prompting guide](https://cookbook.openai.com/examples/gpt-5/gpt-5_prompting_guide)
 * [【t-wadaさんに聞く】なぜCursorよりClaude Codeが優れているのか](https://www.youtube.com/watch?v=c2IHEeBbY5s)
