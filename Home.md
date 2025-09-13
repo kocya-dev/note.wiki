@@ -52,6 +52,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* [Internal MCP registry and allowlist controls for VS Code Insiders](https://github.blog/changelog/2025-09-12-internal-mcp-registry-and-allowlist-controls-for-vs-code-insiders/)
 * [AIが“思った通りに動かない”理由とコンテキストエンジニアリング](https://zenn.dev/knowledgework/articles/learning-context-engineering)
 * [spec-kit](https://github.com/github/spec-kit)
 * [claude-code-spec-workflowで始める仕様書駆動開発](https://creators.bengo4.com/entry/2025/09/03/080000)
