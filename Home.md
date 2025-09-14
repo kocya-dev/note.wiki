@@ -54,6 +54,8 @@ https://github.com/github
 
 * VSCode GitHub Copilot allow/deny list -> Setting:  chat.tools.edits.autoApprove
 * [Internal MCP registry and allowlist controls for VS Code Insiders](https://github.blog/changelog/2025-09-12-internal-mcp-registry-and-allowlist-controls-for-vs-code-insiders/)
+* [KNOWLEDGE WORK Blog Sprint 始まります！（9/1-9/30）](https://zenn.dev/knowledgework/articles/20fb768ee2e5e7)
+* [LayerX、毎日AI Agentブログリレー始めるってよ。](https://tech.layerx.co.jp/entry/aiagentblogrelay)
 * [AIが“思った通りに動かない”理由とコンテキストエンジニアリング](https://zenn.dev/knowledgework/articles/learning-context-engineering)
 * [spec-kit](https://github.com/github/spec-kit)
 * [claude-code-spec-workflowで始める仕様書駆動開発](https://creators.bengo4.com/entry/2025/09/03/080000)
