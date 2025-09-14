@@ -41,6 +41,7 @@ if (returnedState) {
     console.error('State parameter parsing failed:', error);
   }
 }
+```
 
 ### 重要な注意点
 1. URL-encoded JSON形式の制限: AWS Cognitoのドキュメントによると、stateパラメータにURL-encoded JSON文字列は直接設定できません。JSON形式のデータを渡す場合は、base64エンコードしてから設定し、アプリケーション側でデコードする必要があります。
