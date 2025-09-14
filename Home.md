@@ -38,14 +38,6 @@ https://codebase.show/
 
 ### memo 
 
-* NAT Gatewayは使わずインターフェースエンドポイントでlamdba -> cognitoを実装するべきではないか
-```
-はい、2022年当時はCognitoユーザープール（cognito-idp）はVPCエンドポイント（インターフェースエンドポイント）非対応でしたが、
-2023年7月にAmazon Cognito User PoolsのインターフェースVPCエンドポイント（PrivateLink）サポートが正式リリースされました。
-
-現在は「com.amazonaws.<region>.cognito-idp」エンドポイントを作成することで、VPC内からプライベートにCognitoユーザープールAPIへアクセス可能です。
-そのため、最新のAWSではNAT Gateway不要でLambda等からCognitoユーザープールAPIに接続できます。
-```
 
 ### news
 
