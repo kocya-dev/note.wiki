@@ -44,6 +44,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* [[cognitoでクエリパラメータ引継ぎ]]
 * [AI時代のアジャイルジャーニーとさらなる変革](https://t.co/FVvfYAu8Uw)
 * VSCode GitHub Copilot allow/deny list -> Setting:  chat.tools.edits.autoApprove
 * [Internal MCP registry and allowlist controls for VS Code Insiders](https://github.blog/changelog/2025-09-12-internal-mcp-registry-and-allowlist-controls-for-vs-code-insiders/)
