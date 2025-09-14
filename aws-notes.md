@@ -16,6 +16,7 @@
 
 ## Cognito
 
+* [[cognitoでクエリパラメータ引継ぎ]]
 * [cognitoで認証基盤を作成](https://makky12.hatenablog.com/entry/2019/09/21/190641)
 * [cognitoのレスポンスなど](https://qiita.com/sugo/items/07a249405477e56163dd)
 * [cognito実装例](https://qiita.com/kai_kou/items/aa7dc0042b44649f576a)
