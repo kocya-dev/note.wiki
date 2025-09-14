@@ -2,17 +2,17 @@
 
 |カテゴリ|ページ|
 |---|---|
-|AWS|[[aws notes]]<br>[[aws cdk]] / [[aws tips]] / [[aws community]]|
+|AWS|[[aws notes]] / [[aws cdk]] / [[aws tips]] / [[aws community]]|
 |AI|[[AI]] / [[AI駆動開発]] / [[Devin.ai]]|
 |管理|[[PM]] / [[scrum]] / [[EM]] / [[DevOps]]|
 |メンタル|[[思想]] / [[mind]] |
 |デザイン|[[UI/UX]]<br>[[チャート]]|
-|設計、実装|[[アーキテクチャ]] / [[b2b]]<br>[[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]]<br>[[react]] / [[vue]] / [[TypeScript]] / [[html/css]] / [[vitepress]]|
+|設計、実装|[[アーキテクチャ]] / [[b2b]] / [[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]] / [[react]] / [[vue]] / [[TypeScript]] / [[html/css]] / [[vitepress]]|
 |OS   |[[win]] /  [[windows]]|
 |サービス| [[セキュリティ]] / [[監視]] / [[Web]] |
-|テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] <br>[[負荷テスト]]|
-|ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] / [[Teams]] / [[ブラウザ]] / [[CICD]] <br>[[静的解析]] / [[勉強会]] |
-|その他|[[総合]] / [[生産管理]] / [[other]]<br>[[IPA]] / [[robot]] / [[Biz]] / [[コンパイラ]]|
+|テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] / [[負荷テスト]]|
+|ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] / [[Teams]] / [[ブラウザ]] / [[CICD]] / [[静的解析]] / [[勉強会]] |
+|その他|[[総合]] / [[生産管理]] / [[other]] / [[IPA]] / [[robot]] / [[Biz]] / [[コンパイラ]]|
 
 https://twitter.com/home  
 https://quickref.me/  
