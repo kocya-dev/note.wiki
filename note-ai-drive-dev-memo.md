@@ -39,7 +39,7 @@
   - ソフトウェアエンジニアリングの整備　(既知のソフトウェアのベストプラクティス)
     - 人が開発しやすい環境を同じように用意するべき
 
-- 任せる範囲を用意するもの
+- 任せる範囲と用意しておくと良いもの
   - コード補間、質問
   - Agent Mode (指示) -> copilot-instructions.md, *.instructions.md
   - Agent Mode (PRまで) -> unit test, formatter, linter
