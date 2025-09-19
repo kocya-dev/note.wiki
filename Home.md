@@ -38,6 +38,7 @@ https://codebase.show/
 
 ### memo 
 
+devin reviewはrepository指定
 
 ### news
 
