@@ -38,7 +38,8 @@ https://codebase.show/
 
 ### memo 
 
-devin reviewはrepository指定
+- devin reviewはrepository指定(indexが利用されるはず)、playbook指定もあり
+- aurora serverless v2 zero scale: cluster constructor props { serverlessV2MinCapacity=0(number), serverlessV2AutoPauseDuration=Duration.minutes(30) }など
 
 ### news
 
