@@ -1,0 +1,1 @@
+- [メール設計ガイドライン](https://future-architect.github.io/arch-guidelines/documents/forMail/mail_guidelines.html#html%E3%83%A1%E3%83%BC%E3%83%AB)
