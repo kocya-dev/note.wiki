@@ -67,6 +67,10 @@ GitHub Spec Kitまたはその他の仕様駆動開発フレームワークを�
 - GitHub API: token発行種別、必要permission
 - git: [コマンドとオプション](https://git-scm.com/docs/git-help)
 
+### API
+
+tsなら[Octokit.js](https://octokit.github.io/rest.js/v22/)が利用しやすい
+
 ### token
 
 > user menu > Settings > Developer Settings > Personal Access Tokens > Fine-granted tokens
