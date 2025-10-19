@@ -1,13 +1,15 @@
-## 概要
+# 概要
 
-GitHub Spec Kitまたはその他の仕様駆動開発フレームワークを利用して開発を進める  
+[GitHub Spec Kit](https://github.com/github/spec-kit)またはその他の仕様駆動開発フレームワークを利用して開発を進める  
 お題はいくつか用意 + 持ち寄り  
 
-## point
+## Spec Kit
 
-### Spec Kit
+### One time install
 
-#### /speckit.constitution
+> uvx --from git+https://github.com/github/spec-kit.git specify init <PROJECT_NAME>
+
+### /speckit.constitution
 
 - 開発対象の概要
 - 開発環境
@@ -24,7 +26,7 @@ GitHub Spec Kitまたはその他の仕様駆動開発フレームワークを�
 - 仕様の全体方針
   - シンプルにする、エラー無視、などなど仕様の生成の方向性
 
-#### /speckit.specify
+### /speckit.specify
 
 仕様書(spec.md)とチェックリスト(checklists/requirements.md)作成
 
@@ -42,11 +44,11 @@ GitHub Spec Kitまたはその他の仕様駆動開発フレームワークを�
   - 性能、タイムアウト、エラーの取り扱い、ロギング、競合処理
 - 仕様制約
 
-#### /speckit.clarify
+### /speckit.clarify
 
 - 仕様矛盾や不明瞭な点のチェック
 
-#### /speckit.plan
+### /speckit.plan
 
 - 実装計画作成 (plan.md)
 - データエンティティ定義 (data-model.md)
@@ -54,13 +56,17 @@ GitHub Spec Kitまたはその他の仕様駆動開発フレームワークを�
 - 制約 (contruct.md)
 - カスタム命令 (copilot-instructions.md)
 
-#### /speckit.tasks
+### /speckit.tasks
 
 - タスク作成 (tasks.md)
 
-#### /speckit.implement
+### /speckit.implement
 
 - 実装
+
+### /speckit.analyze
+
+- 成果物の矛盾性チェック
 
 ## 注意事項
 
@@ -82,4 +88,7 @@ tsなら[Octokit.js](https://octokit.github.io/rest.js/v22/)が利用しやす�
 
 上記設定後、Generate tokenを実行した後でtokenを保存しておく
 
+### バックアップ
+
+- [リポジトリのバックアップ](https://docs.github.com/ja/repositories/archiving-a-github-repository/backing-up-a-repository)
 
