@@ -70,12 +70,10 @@
 
 ## 注意事項
 
-- GitHub API: token発行種別、必要permission
-- git: [コマンドとオプション](https://git-scm.com/docs/git-help)
-
 ### API
 
-tsなら[Octokit.js](https://octokit.github.io/rest.js/v22/)が利用しやすい
+- GitHub API: token発行種別、必要permission
+- tsなら[Octokit.js](https://octokit.github.io/rest.js/v22/)が利用しやすい
 
 ### token
 
@@ -92,3 +90,8 @@ tsなら[Octokit.js](https://octokit.github.io/rest.js/v22/)が利用しやす�
 
 - [リポジトリのバックアップ](https://docs.github.com/ja/repositories/archiving-a-github-repository/backing-up-a-repository)
 
+
+### Tips
+
+- git: [コマンドとオプション](https://git-scm.com/docs/git-help)
+- 事前にcopilot-instructions.mdに日本語化指示を記載しておけば成果物は日本語になる
