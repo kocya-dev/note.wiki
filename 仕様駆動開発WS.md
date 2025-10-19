@@ -68,7 +68,7 @@
 
 - 成果物の矛盾性チェック
 
-## 注意事項
+## Tips
 
 ### API
 
@@ -90,8 +90,8 @@
 
 - [リポジトリのバックアップ](https://docs.github.com/ja/repositories/archiving-a-github-repository/backing-up-a-repository)
 
-
-### Tips
+### その他
 
 - git: [コマンドとオプション](https://git-scm.com/docs/git-help)
 - 事前にcopilot-instructions.mdに日本語化指示を記載しておけば成果物は日本語になる
+- VSCodeの場合、githubの機能は `@github` を付与して質問することで適切な回答が得られる
