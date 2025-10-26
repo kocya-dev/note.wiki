@@ -27,8 +27,7 @@
       "url": "https://api.githubcopilot.com/mcp/",
       "tools": ["*","create_pull_request_with_copilot","get_copilot_space","list_copilot_spaces"],
       "headers": {
-        "Authorization": "Bearer $COPILOT_MCP_GITHUB_PERSONAL_ACCESS_TOKEN",
-        "X-MCP-Readonly": "true"
+        "Authorization": "Bearer $COPILOT_MCP_GITHUB_PERSONAL_ACCESS_TOKEN"
       }
     }
 } }
