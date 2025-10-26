@@ -24,7 +24,7 @@
 { "mcpServers": {
     "github": {
       "type": "http",
-      "url": "https://api.githubcopilot.com/mcp",
+      "url": "https://api.githubcopilot.com/mcp/",
       "tools": ["context","repos","issues","pull_requests","copilot","copilot_spaces"],
       "headers": {
         "X-MCP-Toolsets": "context,repos,issues,pull_requests,copilot,copilot_spaces",
