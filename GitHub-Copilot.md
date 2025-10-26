@@ -25,9 +25,8 @@
     "github": {
       "type": "http",
       "url": "https://api.githubcopilot.com/mcp/",
-      "tools": ["context","repos","issues","pull_requests","copilot","copilot_spaces"],
+      "tools": ["*","create_pull_request_with_copilot","get_copilot_space","list_copilot_spaces"],
       "headers": {
-        "X-MCP-Toolsets": "context,repos,issues,pull_requests,copilot,copilot_spaces",
         "Authorization": "Bearer $COPILOT_MCP_GITHUB_PERSONAL_ACCESS_TOKEN",
         "X-MCP-Readonly": "true"
       }
