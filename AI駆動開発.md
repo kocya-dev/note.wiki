@@ -1,5 +1,19 @@
 # [AI駆動開発勉強会](https://www.youtube.com/@AI_Driven_Development0202)
 
+## AI駆動開発カンファレンス 2025秋 10/30
+
+- [AI駆動開発カンファレンス 2025秋 10/30 Room A](https://www.youtube.com/live/fi7AVV8BdF8)
+  - KDDIアジャイル SDD取り組み結果
+    - AI-DLC (AWS提唱の開発スタイル)
+- [AI駆動開発カンファレンス 2025秋 10/30 Room CD](https://youtu.be/lXsFIbkjhDY)
+  - モノタロウの現状
+    - トレンドラボ: 月1の共有
+    - DOJO: マス層向け研修、基本スキル定義、認定
+    - Cursor/ClineとDevinの生産性影響について (Devinの方が影響大)
+    - Devin活用度合いが高いケース
+      - リプレース案件で新旧システムの差分の原因調査/修正/PR/レビューを委譲
+      - 基盤提供で入力フォームに対する対応操作を委譲
+
 ## [AI駆動開発勉強会【Devin Meetup Japan #2】](https://www.youtube.com/live/hRqZN6YTLGA)
 
 - [enterprise, sub organizationに言及する登壇内容](https://youtu.be/hRqZN6YTLGA?t=5218)あり。
