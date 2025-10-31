@@ -13,7 +13,11 @@
     - Devin活用度合いが高いケース
       - リプレース案件で新旧システムの差分の原因調査/修正/PR/レビューを委譲
       - 基盤提供で入力フォームに対する対応操作を委譲
-
+- [AI駆動開発カンファレンス 2025秋 10/31 Room A](https://www.youtube.com/live/xBzJi-efuvk)
+  - [SI企業における開発プロセス再設計](https://youtu.be/xBzJi-efuvk?t=3878)
+- [AI駆動開発カンファレンス 2025秋 10/31 Room CD](https://www.youtube.com/live/Rei97TSw64g)
+  - [クラスメソッドの失敗事例集](https://youtu.be/Rei97TSw64g?t=7514)
+  - [AI駆動開発のその先へ](https://youtu.be/Rei97TSw64g?t=14694) (開発の進め方に応じたAI駆動開発の事例)
 ## [AI駆動開発勉強会【Devin Meetup Japan #2】](https://www.youtube.com/live/hRqZN6YTLGA)
 
 - [enterprise, sub organizationに言及する登壇内容](https://youtu.be/hRqZN6YTLGA?t=5218)あり。
