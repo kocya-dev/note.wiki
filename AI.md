@@ -1,5 +1,7 @@
 [[プロンプト]]
 
+[[DeepSeek-OCR]]
+
 ### ref
 
 * [2025/5/25 Ambient Agent：AI新時代の幕開け](https://arpable.com/artificial-intelligence/ambient-agent-ai-guide-2025/)
