@@ -13,7 +13,7 @@
 - RAM 16.0 GB
 - GeForce RTX 3060 12GB
 
-### WSL2セットアップ
+### WSL2でGPU/Cuda利用前提のセットアップ
 
 - [https://github.com/vllm-project/vllm/releases/tag/v0.8.5](https://github.com/vllm-project/vllm/releases/tag/v0.8.5)から[vllm-0.8.5+cu118-cp38-abi3-manylinux1_x86_64.whl](https://github.com/vllm-project/vllm/releases/download/v0.8.5/vllm-0.8.5+cu118-cp38-abi3-manylinux1_x86_64.whl)をDLする
 - [https://github.com/deepseek-ai/DeepSeek-OCR/](https://github.com/deepseek-ai/DeepSeek-OCR/)をcloneしておく
@@ -69,3 +69,10 @@ python3 run_dpsk_ocr_image.py
 ### 補足
 
 Ubuntuのパッケージ更新とインストールでディスクを25GBくらい持ってかれた
+
+### 関連
+
+- [DeepSeek-OCRをCPU環境でGradio Web UIとして動かす](https://qiita.com/suetaketakaya/items/378be40d71bedceaaf2e)
+- [画像でテキストをトークン圧縮するDeepSeek-OCRがいろいろすごい](https://nowokay.hatenablog.com/entry/2025/10/22/200049)
+- [DeepSeek-OCRにはランダム文字列が読めない](https://nowokay.hatenablog.com/entry/2025/10/23/173230)
+- [DeepSeek-OCRの弱点をつく](https://nowokay.hatenablog.com/entry/2025/10/24/043944)
