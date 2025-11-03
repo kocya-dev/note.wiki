@@ -1,4 +1,5 @@
-# [AI駆動開発勉強会](https://www.youtube.com/@AI_Driven_Development0202)
+## Cursor Meetup Tokyo＃2 | AIAU
+- [「あなたのAI、私のシェル」 - プロンプトインジェクションによるエージェントのハイジャック](https://youtu.be/HSMohYjj2QA?t=1967)
 
 ## AI駆動開発カンファレンス 2025秋 10/30
 
@@ -33,3 +34,5 @@
 * https://www.youtube.com/live/74bo8iiNvWw
 * https://www.youtube.com/live/BhibNCd3H4A
 * https://www.youtube.com/live/wMiukVXF8Hg
+
+## [AI駆動開発勉強会](https://www.youtube.com/@AI_Driven_Development0202)
