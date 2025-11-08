@@ -47,6 +47,7 @@ https://codebase.show/
 https://github.com/github
 
 * [Layer-X アドベントカレンダー](https://layerx.notion.site/6975c0901ea54ca9b609fafc3e8a35c3?v=268cdd370bae80cc8dfb000c55400a25)
+  * [AI Agentフレームワークを使うべきなのか？](https://zenn.dev/layerx/articles/91321c52241600#%E6%B5%B7%E5%A4%96%E3%81%AEagent%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%AE%9F%E6%83%85)
 * [今年俺を一番幸せにしたDX最高な奴ら10選](https://zenn.dev/chiji/articles/a8eaa9ed1d042c)
 
 ---
