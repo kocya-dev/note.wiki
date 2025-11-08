@@ -1,5 +1,5 @@
 ### GitHub Copilot Meetup Japan #1 (11/7)
-- [GitHub Copilot Meetup Japan #1](https://youtu.be/A6MaGaWmm4o?t=4844)
+- [GitHub Copilot Meetup Japan #1 - App Modanization](https://youtu.be/A6MaGaWmm4o?t=4844)
 
 ## Cursor Meetup Tokyo＃2 | AIAU
 - [「あなたのAI、私のシェル」 - プロンプトインジェクションによるエージェントのハイジャック](https://youtu.be/HSMohYjj2QA?t=1967)
