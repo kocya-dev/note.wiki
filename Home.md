@@ -46,6 +46,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* [今年俺を一番幸せにしたDX最高な奴ら10選](https://zenn.dev/chiji/articles/a8eaa9ed1d042c)
 * [[cognitoでクエリパラメータ引継ぎ]]
 * [AI時代のアジャイルジャーニーとさらなる変革](https://t.co/FVvfYAu8Uw)
 * VSCode GitHub Copilot allow/deny list -> Setting:  chat.tools.edits.autoApprove
