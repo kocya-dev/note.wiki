@@ -46,6 +46,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* [Claude Codeが並列にSubAgentを起動した時に自宅ネットワークが死ぬ問題を解消した](https://blog.shibayu36.org/entry/2025/11/11/110301)
 * [【年間で$3,120の削減】 Datadog から CloudWatch への移行で実現したコスパ良の外形監視](https://blog.engineer.adways.net/entry/2025/11/05/120000)
 * [Layer-X アドベントカレンダー](https://layerx.notion.site/6975c0901ea54ca9b609fafc3e8a35c3?v=268cdd370bae80cc8dfb000c55400a25)
   * [AI Agentフレームワークを使うべきなのか？](https://zenn.dev/layerx/articles/91321c52241600#%E6%B5%B7%E5%A4%96%E3%81%AEagent%E9%96%8B%E7%99%BA%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%AE%9F%E6%83%85)
