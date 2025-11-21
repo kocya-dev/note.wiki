@@ -52,6 +52,10 @@
 
 * [[アップデート] AWS FIS のシナリオライブラリに「単一AZのアプリケーション速度低下」と「マルチAZ間のトラフィック中断・遅延」のシナリオが追加されました](https://dev.classmethod.jp/articles/fis-test-scenarios-partial-failures/)
 
+## Netowork
+
+* [[アップデート] リージョンレベルでの可用性があるリージョナルNAT Gatewayが利用可能になりました](https://dev.classmethod.jp/articles/aws-nat-gateway-regional-availability/)
+
 ## CLI
 
 * [AWS CLIの 新機能 aws login コマンドを試してみた](https://dev.classmethod.jp/articles/aws-cli-aws-login/)
