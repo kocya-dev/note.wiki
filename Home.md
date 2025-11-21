@@ -46,6 +46,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* [[アーキテクチャ]] アーキテクチャカンファレンス2025
+* [[aws-notes]] NAT Gateway, Cloudfront定額プラン, CLI login
 * [Claude Codeが並列にSubAgentを起動した時に自宅ネットワークが死ぬ問題を解消した](https://blog.shibayu36.org/entry/2025/11/11/110301)
 * [【年間で$3,120の削減】 Datadog から CloudWatch への移行で実現したコスパ良の外形監視](https://blog.engineer.adways.net/entry/2025/11/05/120000)
 * [Layer-X アドベントカレンダー](https://layerx.notion.site/6975c0901ea54ca9b609fafc3e8a35c3?v=268cdd370bae80cc8dfb000c55400a25)
