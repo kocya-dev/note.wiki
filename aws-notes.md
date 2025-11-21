@@ -45,3 +45,13 @@
 ## Cloudfront
 
 * [キャッシュ制御の観点で見る CloudFront](https://tech.nri-net.com/entry/cloudfront_in_terms_of_cache_control?utm_content=300478482&utm_medium=social&utm_source=twitter&hss_channel=tw-1427218261691703306)
+* [Amazon CloudFrontの既存プランから定額プランに切り替えるときの注意点](https://dev.classmethod.jp/articles/attentions-change-amazon-cloudfront-flat-plan/)
+* [[アップデート] Amazon CloudFront に定額プランが登場しました](https://dev.classmethod.jp/articles/aws-flat-rate-pricing-plans/)
+
+## FIS
+
+* [[アップデート] AWS FIS のシナリオライブラリに「単一AZのアプリケーション速度低下」と「マルチAZ間のトラフィック中断・遅延」のシナリオが追加されました](https://dev.classmethod.jp/articles/fis-test-scenarios-partial-failures/)
+
+## CLI
+
+* [AWS CLIの 新機能 aws login コマンドを試してみた](https://dev.classmethod.jp/articles/aws-cli-aws-login/)
