@@ -42,6 +42,11 @@
 * Black Belt
   * [Amazon S3 コスト最適化編](https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2023_Amazon-S3-CostOptimization_0602_v1.pdf)
 
+## ECS
+
+* [【爆速】ECS Fargateタスクを踏み台にしてRDSへ安全に接続](https://zenn.dev/zuzuzu/articles/aws_ecs_exec_db_access)
+* [ecstaを使ってAmazon ECSコンテナ開発効率を上げよう!](https://zenn.dev/quiver/articles/56b05ba75e6295)
+
 ## Cloudfront
 
 * [キャッシュ制御の観点で見る CloudFront](https://tech.nri-net.com/entry/cloudfront_in_terms_of_cache_control?utm_content=300478482&utm_medium=social&utm_source=twitter&hss_channel=tw-1427218261691703306)
