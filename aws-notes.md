@@ -44,8 +44,9 @@
 
 ## ECS
 
-* [【爆速】ECS Fargateタスクを踏み台にしてRDSへ安全に接続](https://zenn.dev/zuzuzu/articles/aws_ecs_exec_db_access)
-* [ecstaを使ってAmazon ECSコンテナ開発効率を上げよう!](https://zenn.dev/quiver/articles/56b05ba75e6295)
+- [【爆速】ECS Fargateタスクを踏み台にしてRDSへ安全に接続](https://zenn.dev/zuzuzu/articles/aws_ecs_exec_db_access)
+- [ecstaを使ってAmazon ECSコンテナ開発効率を上げよう!](https://zenn.dev/quiver/articles/56b05ba75e6295)
+- [ECSの新機能Expressモードで、認証つきStreamlitアプリを簡単にAWSデプロイしよう！](https://qiita.com/minorun365/items/7ad6c37eb8996e79d631)
 
 ## Cloudfront
 
