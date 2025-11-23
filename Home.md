@@ -46,7 +46,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
-* 2025-11-21
+* 2025-11-21～23
+  * [ITベンダーの皆様、御社SaaSの導入を社内で止めていたのは、私です](https://note.com/posi7293/n/n369d55fe370e)
   * [Technology Radar Vol 33](https://www.thoughtworks.com/radar)
   * [仕様駆動開発の理想と現実、そして向き合い方](https://speakerdeck.com/gotalab555/shi-yang-qu-dong-kai-fa-noli-xiang-toxian-shi-sositexiang-kihe-ifang)
   * [[アーキテクチャ]] アーキテクチャカンファレンス2025
