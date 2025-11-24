@@ -47,6 +47,7 @@ https://codebase.show/
 https://github.com/github
 
 * 2025-11-21～23
+  * [その意思決定、まだ続けるんですか？ ~痛みを超えて未来を作る、AI時代の撤退とピボットの技術~](https://speakerdeck.com/applism118/sonoyi-si-jue-ding-madasok-kerundesuka-tong-miwochao-etewei-lai-wozuo-ru-aishi-dai-noche-tui-topibotutonoji-shu?slide=40)
   * [ITベンダーの皆様、御社SaaSの導入を社内で止めていたのは、私です](https://note.com/posi7293/n/n369d55fe370e)
   * [Technology Radar Vol 33](https://www.thoughtworks.com/radar)
   * [仕様駆動開発の理想と現実、そして向き合い方](https://speakerdeck.com/gotalab555/shi-yang-qu-dong-kai-fa-noli-xiang-toxian-shi-sositexiang-kihe-ifang)
