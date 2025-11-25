@@ -46,6 +46,9 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+* 2025-11-25
+  * [AIによる手動QAの自動化：自動テストコーディングのAI化でテスト実行工数を52%削減](https://tech-blog.tabelog.com/entry/ai-for-qa-automation-test)
+  * [営業にアジャイルをどう理解してもらったのか？ ダイキン工業の内製化チームの試み](https://agilejourney.uzabase.com/entry/2025/11/25/103000)
 * 2025-11-21～23
   * [ほとんどの状況において、MCPサーバーは必要ないよ、という記事。](https://x.com/iwashi86/status/1992450542870659395)
     * https://news.ycombinator.com/item?id=45947444
