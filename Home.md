@@ -48,6 +48,7 @@ https://github.com/github
 
 - 2025-11-30
   - [生成AI時代のチーム設計 ― 役割と協働の再構築](https://slide.meguro.ryuzee.com/slides/129)
+  - [生成AIで上がらなかった開発組織の生産性？！ - AI駆動開発の実現に向けて取り組むべきこと](https://note.com/yuichiro826/n/n285026b11564)
 * 2025-11-25
   * [AIによる手動QAの自動化：自動テストコーディングのAI化でテスト実行工数を52%削減](https://tech-blog.tabelog.com/entry/ai-for-qa-automation-test)
   * [営業にアジャイルをどう理解してもらったのか？ ダイキン工業の内製化チームの試み](https://agilejourney.uzabase.com/entry/2025/11/25/103000)
