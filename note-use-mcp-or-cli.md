@@ -1,5 +1,7 @@
 #　What if you don't need MCP at all? について
 
+MCPはほとんど必要ないよ、という議論について。
+
 https://x.com/iwashi86/status/1992450542870659395
 https://news.ycombinator.com/item?id=45947444
 
