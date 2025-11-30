@@ -38,8 +38,9 @@ https://codebase.show/
 
 ### memo 
 
-- devin reviewはrepository指定(indexが利用されるはず)、playbook指定もあり
-- aurora serverless v2 zero scale: cluster constructor props { serverlessV2MinCapacity=0(number), serverlessV2AutoPauseDuration=Duration.minutes(30) }など
+- cognito-at-edgeはcookieに認証が入る
+- MQTT on WebSocketのcognito認証は外からtokenを指定する。cookieは使えない。
+- つまり両立できない。
 
 ### news
 
