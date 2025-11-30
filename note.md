@@ -2,4 +2,5 @@
 - [[note-ai-drive-dev-memo]]
 - [[note-github-points]]
 - [[note-ai-usage-level]]
-- [[note-use-mcp-or-cli]]
+- 2025-11-30 [[note-use-mcp-or-cli]]
+- 2025-11-30 [[note-ai-dev-current-point-by-20251130]]
