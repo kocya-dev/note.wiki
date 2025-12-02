@@ -47,6 +47,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+- 2025-12-03
+  - [やったらあかんで！ AWSアンチパターン](https://zenn.dev/isawa/articles/3e9f9aeba89bde)
 - 2025-11-30
   - [生成AI時代のチーム設計 ― 役割と協働の再構築](https://slide.meguro.ryuzee.com/slides/129)
   - [生成AIで上がらなかった開発組織の生産性？！ - AI駆動開発の実現に向けて取り組むべきこと](https://note.com/yuichiro826/n/n285026b11564)
