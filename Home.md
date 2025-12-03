@@ -47,6 +47,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+- 2025-12-04
+  - [Your stack, your rules: Introducing custom agents in GitHub Copilot for observability, IaC, and security](https://github.blog/news-insights/product-news/your-stack-your-rules-introducing-custom-agents-in-github-copilot-for-observability-iac-and-security/?utm_source=twitter-blog-custom-agents&utm_medium=&utm_campaign=dec25postuniverse)
 - 2025-12-03
   - [やったらあかんで！ AWSアンチパターン](https://zenn.dev/isawa/articles/3e9f9aeba89bde)
 - 2025-11-30
