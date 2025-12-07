@@ -47,6 +47,11 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+-2025-12-7
+  - [AIエンジニアが本気で作ったLLM勉強会資料を大公開 〜そのまま使えるハンズオン用コード付き〜](https://engineering.dena.com/blog/2025/12/llm-study-1201/)
+  - [Playwright Agents でサクッとE2Eテストを作ろう！](https://tech-blog.cloud-config.jp/2025-10-10-how-to-playwright-agent)
+  - [Playwright Test Agents](https://playwright.dev/docs/test-agents)
+  - [Playwright Test Agentsを試してみた〜AIはテスト計画、コード生成、自動修復をどこまでできるのか？](https://zenn.dev/ubie_dev/articles/46ede677ba9a95)
 - 2025-12-04
   - [Your stack, your rules: Introducing custom agents in GitHub Copilot for observability, IaC, and security](https://github.blog/news-insights/product-news/your-stack-your-rules-introducing-custom-agents-in-github-copilot-for-observability-iac-and-security/?utm_source=twitter-blog-custom-agents&utm_medium=&utm_campaign=dec25postuniverse)
 - 2025-12-03
