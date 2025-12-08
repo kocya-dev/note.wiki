@@ -41,6 +41,7 @@ https://codebase.show/
 - cognito-at-edgeはcookieに認証が入る
 - MQTT on WebSocketのcognito認証は外からtokenを指定する。cookieは使えない。
 - つまり両立できない。
+- 以下に非同期AIを活用して効率を上げるか
 
 ### news
 
