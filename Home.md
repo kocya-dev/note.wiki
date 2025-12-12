@@ -42,6 +42,7 @@ https://codebase.show/
 - MQTT on WebSocketのcognito認証は外からtokenを指定する。cookieは使えない。
 - つまり両立できない。
 - 以下に非同期AIを活用して効率を上げるか
+- https://git-wrapped.com/profiles/<name>
 
 ### news
 
