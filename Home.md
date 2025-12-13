@@ -49,7 +49,9 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
--2025-12-7
+- 2025-12-13
+  - [「Node.js」に最大深刻度Highの脆弱性 ～v25.x、v24.x、v22.x、v20.x系統に影響](https://forest.watch.impress.co.jp/docs/news/2070414.html)
+- 2025-12-7
   - [AIエンジニアが本気で作ったLLM勉強会資料を大公開 〜そのまま使えるハンズオン用コード付き〜](https://engineering.dena.com/blog/2025/12/llm-study-1201/)
   - [Playwright Agents でサクッとE2Eテストを作ろう！](https://tech-blog.cloud-config.jp/2025-10-10-how-to-playwright-agent)
   - [Playwright Test Agents](https://playwright.dev/docs/test-agents)
