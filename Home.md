@@ -55,6 +55,7 @@ https://github.com/github
   - [Lambda + Monolithはアンチパターンなのか？ マイクロサービスでなく「小さくはじめる」選択肢](https://zenn.dev/watany/articles/183d40f8e31a45)
   - [Lambdalithという選択肢を検討中](https://speakerdeck.com/ryichk/lambdalithtoiuxuan-ze-zhi-wojian-tao-zhong?slide=38)
   - [AWS Lambdaをモノリシックに使うLambdalithアプローチの紹介とそのメリット](https://serverless.co.jp/blog/5o3au2eyp/)
+  - [個人開発のEC2が乗っ取られてMoneroを掘られていた話【CVE-2025-55182】](https://note.com/nekoroko/n/n729421e1cf8d)
 - 2025-12-7
   - [AIエンジニアが本気で作ったLLM勉強会資料を大公開 〜そのまま使えるハンズオン用コード付き〜](https://engineering.dena.com/blog/2025/12/llm-study-1201/)
   - [Playwright Agents でサクッとE2Eテストを作ろう！](https://tech-blog.cloud-config.jp/2025-10-10-how-to-playwright-agent)
