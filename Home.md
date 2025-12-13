@@ -51,6 +51,7 @@ https://github.com/github
 
 - 2025-12-13
   - [「Node.js」に最大深刻度Highの脆弱性 ～v25.x、v24.x、v22.x、v20.x系統に影響](https://forest.watch.impress.co.jp/docs/news/2070414.html)
+  - [AWS設計ガイドライン](https://future-architect.github.io/arch-guidelines/documents/forAWS/aws_guidelines.html)
 - 2025-12-7
   - [AIエンジニアが本気で作ったLLM勉強会資料を大公開 〜そのまま使えるハンズオン用コード付き〜](https://engineering.dena.com/blog/2025/12/llm-study-1201/)
   - [Playwright Agents でサクッとE2Eテストを作ろう！](https://tech-blog.cloud-config.jp/2025-10-10-how-to-playwright-agent)
