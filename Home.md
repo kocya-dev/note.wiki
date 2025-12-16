@@ -49,6 +49,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+-2025-12-17
+  - [React Server Componentsに新たな脆弱性　DoSとソースコード露出の危険](https://www.itmedia.co.jp/enterprise/articles/2512/16/news032.html#utm_medium=email&utm_source=ent-mag&utm_campaign=20251217)
 - 2025-12-13
   - [「Node.js」に最大深刻度Highの脆弱性 ～v25.x、v24.x、v22.x、v20.x系統に影響](https://forest.watch.impress.co.jp/docs/news/2070414.html)
   - [AWS設計ガイドライン](https://future-architect.github.io/arch-guidelines/documents/forAWS/aws_guidelines.html)
