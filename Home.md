@@ -43,6 +43,9 @@ https://codebase.show/
 - つまり両立できない。
 - 以下に非同期AIを活用して効率を上げるか
 - https://git-wrapped.com/profiles/<name>
+- [Viteで手軽にhttps通信を適用する(dev)](https://zenn.dev/miyatom/articles/f0c8161d237d4c)
+- [viteでhttpsなlocalhostを起動する](https://dev.classmethod.jp/articles/vite-https-localhost/)
+  - devのみsamesite=none, secureにする
 
 ### news
 
