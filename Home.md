@@ -8,7 +8,7 @@
 |メンタル|[[思想]] / [[mind]] |
 |デザイン|[[UI/UX]]<br>[[チャート]]|
 |設計、実装|[[アーキテクチャ]] / [[b2b]] / [[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]] / [[react]] / [[vue]] / [[TypeScript]] / [[html/css]] / [[vitepress]]|
-|OS   |[[win]] /  [[windows]]|
+|OS   |[[windows]]|
 |サービス| [[セキュリティ]] / [[監視]] / [[Web]] / [[e-mail]]|
 |テスト|[[test]] / [[jest]] / [[vitest]] / [[e2e]] / [[負荷テスト]]|
 |ツール|[[git]] / [[GitHub tips]] / [[WSL]] / [[インストーラ]] / [[Teams]] / [[ブラウザ]] / [[CICD]] / [[静的解析]] / [[勉強会]] / [[スライド]] |
