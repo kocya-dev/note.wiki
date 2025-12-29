@@ -52,6 +52,9 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+-2025-12-29
+  - [Our new report: AI code creates 1.7x more problems](https://www.coderabbit.ai/ja/blog/state-of-ai-vs-human-code-generation-report)
+  - [【年末年始まとめ読み】2025年の「年間総合はてなブログランキング」トップ100と「はてな匿名ダイアリー」トップ50を一挙公開！](https://blog.hatenablog.com/entry/2025-ranking)
 -2025-12-17
   - [React Server Componentsに新たな脆弱性　DoSとソースコード露出の危険](https://www.itmedia.co.jp/enterprise/articles/2512/16/news032.html#utm_medium=email&utm_source=ent-mag&utm_campaign=20251217)
 - 2025-12-13
