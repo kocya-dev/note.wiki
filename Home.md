@@ -52,6 +52,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+- 2025-12-31
+  - [まるごと学べる 異常検知の実践知 python_anomaly_detection_book](https://github.com/ghmagazine/python_anomaly_detection_book)
 - 2025-12-30
   - [AI活用100本ノック DeNA](https://fullswing.dena.com/pdf/AI_100tips_slide.pdf)
 - 2025-12-29
