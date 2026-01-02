@@ -53,6 +53,7 @@ https://codebase.show/
 https://github.com/github
 
 - 2026-01-02
+  - https://www.raycast.com/windows
   - [2026 年に押さえておきたい AI トレンド 38 選](https://izanami.dev/post/3f1f4ef3-2246-4b7a-b911-26b1b8980899)
 - 2025-12-31
   - [まるごと学べる 異常検知の実践知 python_anomaly_detection_book](https://github.com/ghmagazine/python_anomaly_detection_book)
