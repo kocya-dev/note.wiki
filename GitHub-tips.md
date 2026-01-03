@@ -6,6 +6,8 @@
 
 [Actions 環境変数](https://docs.github.com/ja/actions/writing-workflows/choosing-what-your-workflow-does/store-information-in-variables#default-environment-variables)
 
+
+
 ## GitHub Actions全般
 * [Amazon ECS で作るスケーラブルなセルフホストランナー](https://www.docswell.com/s/yaegashi/KN1R1G-gamt4)
 * [プラットフォームエンジニアリングのためのセルフサービス基盤の実装](https://www.docswell.com/s/yaegashi/KN1R1G-gamt4)
@@ -70,7 +72,7 @@
 * [社内用GitHub Actionsのセキュリティガイドラインを公開します](https://engineering.mercari.com/blog/entry/20230609-github-actions-guideline/)
 * [AWSでJavaを使うには？AWS SDK for Javaの導入手順を解説！](https://tenshoku-careerchange.jp/column/797/)
 * [GitHub CLIを使ってターミナルでGitHub Actionsを操作する](https://github.blog/jp/2021-05-10-work-with-github-actions-in-your-terminal-with-github-cli/)
-
+* [GitHubProfileのページを可能な限りキラキラさせる方法](https://zenn.dev/yutakatay/articles/kirakira-github-profile)
 
 ## Lizard
 
