@@ -3,6 +3,8 @@
 * [AWS Lambda でのトラブル事例とその解決策（案）についてまとめてみました](https://zenn.dev/cureapp/articles/lambda-problems)
 * [Lambdaの基本と使用例についてまとめる](https://zenn.dev/y_yuita/articles/1953af7bf29d24)
 * [外注で初期開発したシステムを内製化するためにやったこと](https://zenn.dev/shirauix/articles/5459c5b6a2f7ee)
+* バンドルサイズ
+  - https://github.com/aws/aws-sdk-js-v3/issues/3542
 
 ### コスト
 
