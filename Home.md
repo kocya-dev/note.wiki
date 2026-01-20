@@ -52,6 +52,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+- 2026-01-21
+  - [Anthropicハッカソン優勝者のClaude Code設定集「everything-claude-code」を読み解く](https://zenn.dev/ttks/articles/a54c7520f827be)
 - 2026-01-02
   - https://www.raycast.com/windows
   - [2026 年に押さえておきたい AI トレンド 38 選](https://izanami.dev/post/3f1f4ef3-2246-4b7a-b911-26b1b8980899)
