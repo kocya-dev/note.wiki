@@ -38,6 +38,7 @@ https://codebase.show/
 
 ### memo 
 
+- https://docs.aws.amazon.com/ja_jp/greengrass/v2/developerguide/troubleshooting.html
 - cognito-at-edgeはcookieに認証が入る
 - MQTT on WebSocketのcognito認証は外からtokenを指定する。cookieは使えない。
 - つまり両立できない。
