@@ -8,6 +8,12 @@
   - bundling: https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_lambda_nodejs.NodejsFunction.html
   - https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_lambda_nodejs.BundlingOptions.html
   - `* as hoge` のimportを止める: https://aws.amazon.com/jp/blogs/news/optimizing-node-js-dependencies-in-aws-lambda/
+```
+      bundling: {
+        externalModules: ["@aws-sdk/*"],
+        format: nodejs.OutputFormat.ESM, // ESMフォーマットでコードをスッキリに
+      },
+```
 
 ### コスト
 
