@@ -53,6 +53,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+- 2026-01-24
+  - [skillを読まない事例](https://x.com/gota_bara/status/2014657674730954826)
 - 2026-01-21
   - [Anthropicハッカソン優勝者のClaude Code設定集「everything-claude-code」を読み解く](https://zenn.dev/ttks/articles/a54c7520f827be)
 - 2026-01-02
