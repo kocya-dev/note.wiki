@@ -56,6 +56,7 @@ https://github.com/github
 - 2026-01-24
   - [skillを読まない事例](https://x.com/gota_bara/status/2014657674730954826)
   - [あなたの拾ってきた野良（マーケット）Skills、セキュリティトラブルを発生させていませんか？](https://zenn.dev/nuits_jp/articles/2026-01-19-risks-of-skills-marketplace)
+  - [Devin Reviewがレビュー疲れの人を助けてくれるかも](https://zenn.dev/immedio/articles/a88d8ffe75f2b6)
 - 2026-01-21
   - [Anthropicハッカソン優勝者のClaude Code設定集「everything-claude-code」を読み解く](https://zenn.dev/ttks/articles/a54c7520f827be)
 - 2026-01-02
