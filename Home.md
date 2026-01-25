@@ -54,6 +54,7 @@ https://codebase.show/
 https://github.com/github
 
 - 2026-01-24
+  - [skill活用させる](https://x.com/kinopee_ai/status/2014858186163880327)
   - [skillを読まない事例](https://x.com/gota_bara/status/2014657674730954826)
   - [あなたの拾ってきた野良（マーケット）Skills、セキュリティトラブルを発生させていませんか？](https://zenn.dev/nuits_jp/articles/2026-01-19-risks-of-skills-marketplace)
   - [Devin Reviewがレビュー疲れの人を助けてくれるかも](https://zenn.dev/immedio/articles/a88d8ffe75f2b6)
