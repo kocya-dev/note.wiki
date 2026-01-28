@@ -1,1 +1,2 @@
 * [robots.txt の書き方、設定と送信](https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt?hl=ja)
+* [robots.txtの書き方・設定法（記述例のサンプル付き）](https://mieru-ca.com/blog/how_to_write_robots-txt/)
