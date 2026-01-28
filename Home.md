@@ -20,12 +20,6 @@ https://codebase.show/
 
 [[note]]
 
-### books
-
-* コンサルティング会社　完全サバイバルマニュアル
-* [GitLabチームハンドブック](https://jp-handbook-gitlab.tech4u.dev/handbook/)
-* [Web Developer Conference 2024](https://web-study.connpass.com/event/321711/)
-
 ### resources
 
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
@@ -54,6 +48,7 @@ https://codebase.show/
 https://github.com/github
 
 - 2026-01-29
+  - [44種類のフォーマットに対応したPandocでMarkdownをHTML形式に変換する](https://dev.classmethod.jp/articles/pandoc-markdown2html/#%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AE%25E6%258C%2587%25E5%25AE%259A)
   - [Claude Codeで「AI部下10人」を作ったら、勝手にバグ直して「違反は切腹」ルールを追加してきて、オレは適当にしゃべるだけになった](https://zenn.dev/shio_shoppaize/articles/5fee11d03a11a1)
 - 2026-01-24
   - [skill活用させる](https://x.com/kinopee_ai/status/2014858186163880327)
