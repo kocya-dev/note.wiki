@@ -53,6 +53,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 https://github.com/github
 
+- 2026-01-29
+  - [Claude Codeで「AI部下10人」を作ったら、勝手にバグ直して「違反は切腹」ルールを追加してきて、オレは適当にしゃべるだけになった](https://zenn.dev/shio_shoppaize/articles/5fee11d03a11a1)
 - 2026-01-24
   - [skill活用させる](https://x.com/kinopee_ai/status/2014858186163880327)
   - [skillを読まない事例](https://x.com/gota_bara/status/2014657674730954826)
