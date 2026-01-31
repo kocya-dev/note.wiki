@@ -48,3 +48,8 @@ https://docs.devin.ai/ja/work-with-devin/devin-mcp
 ## Settings
 
 https://docs.devin.ai/ja/onboard-devin/index-repo
+
+<img width="1522" height="617" alt="image" src="https://github.com/user-attachments/assets/047ea3ac-4735-47eb-a89f-01a238d28adb" />
+
+<img width="704" height="625" alt="image" src="https://github.com/user-attachments/assets/d9e56ea3-ca18-4208-b1d6-4ce18f4703e0" />
+
