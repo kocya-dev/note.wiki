@@ -1,6 +1,7 @@
 ## Note (2025/4/6時点)
 
 * [[Devin 無料範囲]]
+* [[Devin 集計]]
 * [[Devin Summary]]
 * [[Devinまとめ]] ※AIによる公開資料の雑なまとめ
 * [Devin 101: Automatic PR Reviews with the Devin API](https://cognition.ai/blog/devin-101-automatic-pr-reviews-with-the-devin-api#introduction)
