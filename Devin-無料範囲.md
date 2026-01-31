@@ -49,7 +49,9 @@ https://docs.devin.ai/ja/work-with-devin/devin-mcp
 
 https://docs.devin.ai/ja/onboard-devin/index-repo
 
-<img width="1522" height="617" alt="image" src="https://github.com/user-attachments/assets/047ea3ac-4735-47eb-a89f-01a238d28adb" />
+Settings > Devin'settings / Repositories > (対象のリポジトリを検索) > Index repo
 
-<img width="704" height="625" alt="image" src="https://github.com/user-attachments/assets/d9e56ea3-ca18-4208-b1d6-4ce18f4703e0" />
+<img width="829" height="443" alt="image" src="https://github.com/user-attachments/assets/cabc471f-098a-449a-aa4d-367cfa214be9" />
+
+<img width="693" height="592" alt="image" src="https://github.com/user-attachments/assets/4b29b4a9-ea52-4784-8c41-5a252d42a27a" />
 
