@@ -1,6 +1,6 @@
 - 費用
   - invoiceの額
-  - usage-users-csvの「session-created * ACUs per session」の一致確認
+  - usage-users-csvの「session-created * ACUs per session」の合計の一致確認
 - 無料
   - Searches createdの数
 - 有料
