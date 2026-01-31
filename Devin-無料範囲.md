@@ -36,9 +36,15 @@ https://docs.devin.ai/ja/work-with-devin/deepwiki
 
 ## Review
 
+https://docs.devin.ai/ja/work-with-devin/devin-review
+
 ## DeevWiki MCP, Devin MCP
 
 Org内のリポジトリを対象にする可能性があるならDevin MCPだけ扱っていればよい。
 
 https://docs.devin.ai/ja/work-with-devin/deepwiki-mcp
 https://docs.devin.ai/ja/work-with-devin/devin-mcp
+
+## Settings
+
+https://docs.devin.ai/ja/onboard-devin/index-repo
