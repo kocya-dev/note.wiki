@@ -1,0 +1,15 @@
+- 費用
+  - invoiceの額
+  - usage-users-csvの「session-created * ACUs per session」の一致確認
+- 無料
+  - Searches createdの数
+- 有料
+  - session-created
+  - 使いこなし
+    - Searches per session
+    - Sessions with search
+    - Sessions with playbook
+  - 効率
+    - PRs created
+    - PRs by status: closed/marged
+    - ACUs per PR merged
