@@ -7,3 +7,15 @@
 ### cookie
 
 - [CloudFrontのCookie送受信について整理する](https://qiita.com/sousuke_neo/items/379f51f49b53e2995a89)
+CDKならoriginRequestPolicyに以下のようなPolicyをあてて特定のものだけを転送したい。
+```
+    // API 用カスタム Origin Request Policy（特定の Cookie のみ転送）
+    const apiOriginRequestPolicy = new cloudfront.OriginRequestPolicy(this, "ApiOriginRequestPolicy", {
+      originRequestPolicyName: "sample-edge-auth-api-policy",
+      comment: "Forward only accessToken cookie to API origin",
+      cookieBehavior: cloudfront.OriginRequestCookieBehavior.allowList("accessToken"),
+      headerBehavior: cloudfront.OriginRequestHeaderBehavior.all(),
+      queryStringBehavior: cloudfront.OriginRequestQueryStringBehavior.all(),
+    });
+```
+最低限 `accessToken/API 認可トークン, idToken/ユーザー情報トークン, refreshToken/トークン更新用, cognitoUser が必要
