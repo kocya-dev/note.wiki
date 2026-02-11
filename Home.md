@@ -32,6 +32,7 @@ https://codebase.show/
 
 ### memo 
 
+- https://shou2017.com/post/2024/0531-aws-apigateway-lambda-authorizer/
 - https://docs.aws.amazon.com/ja_jp/greengrass/v2/developerguide/troubleshooting.html
 - cognito-at-edgeはcookieに認証が入る
 - MQTT on WebSocketのcognito認証は外からtokenを指定する。cookieは使えない。
