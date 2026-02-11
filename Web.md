@@ -26,5 +26,6 @@ CDKならoriginRequestPolicyに以下のようなPolicyをあてて特定のも�
   - SameSite=None の設定: フロントエンド（localhost:3000）とAPI（localhost:5000）のポートが異なる場合、異なるオリジンと見なされます。SameSite=None を設定してクロスサイト（クロスポート）での送信を許可します。
   - Secure フラグの削除（HTTP接続時）: HTTPSを使用していない場合、Secure属性が付いているとCookieは送信されません。開発時はこれを外します。
   - HttpOnly の設定: 本番環境同様のセキュリティをテストするため、JavaScriptからアクセスできないようにHttpOnlyを設定することが推奨されます。 
+- [HttpOnly属性が有効なCookieに保存したトークンをAPIGateway認証に使いたい](https://zenn.dev/lilac31/articles/ef7b9cd010afac)
 - https://dev.to/woovi/best-dx-for-cookies-on-localhost-51bp#:~:text=domain:%20specific%20what%20domain%20can,to%20pay%20as%20they%20like.
 - https://medium.com/@adarshtz313/how-to-fix-cookie-related-issues-in-local-development-for-beginners-365223cde666
