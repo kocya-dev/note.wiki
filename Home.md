@@ -42,7 +42,8 @@ https://codebase.show/
 - [Viteで手軽にhttps通信を適用する(dev)](https://zenn.dev/miyatom/articles/f0c8161d237d4c)
 - [viteでhttpsなlocalhostを起動する](https://dev.classmethod.jp/articles/vite-https-localhost/)
   - devのみsamesite=none, secureにする
-[Azure Functionsが辛すぎて泣きそうになった話](https://zenn.dev/sakojun/articles/20210529-azure-functions)
+- [Azure Functionsが辛すぎて泣きそうになった話](https://zenn.dev/sakojun/articles/20210529-azure-functions)
+
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
