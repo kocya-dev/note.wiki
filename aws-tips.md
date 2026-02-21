@@ -4,6 +4,7 @@
 * [Lambdaの基本と使用例についてまとめる](https://zenn.dev/y_yuita/articles/1953af7bf29d24)
 * [外注で初期開発したシステムを内製化するためにやったこと](https://zenn.dev/shirauix/articles/5459c5b6a2f7ee)
 * [AWS Lambda のレイヤーありとなしのパフォーマンス (Java)](https://medium.com/consulner/performance-of-aws-lambda-with-and-without-layers-9bffbb5434f3)
+* [LambdaからRDS/RDBを利用する際に意識したいポイント5選](https://dev.classmethod.jp/articles/lambda-with-rds-tips/)
 * バンドルサイズ
   - https://github.com/aws/aws-sdk-js-v3/issues/3542
   - bundling: https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_lambda_nodejs.NodejsFunction.html
