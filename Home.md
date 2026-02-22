@@ -49,6 +49,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
 - 2026-02-22
+  - [Copilot coding agent model picker for Copilot Business and Enterprise](https://github.blog/changelog/2026-02-19-model-picker-for-copilot-coding-agent-for-copilot-business-and-enterprise-users)
   - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
   - [海外で大バズりしている「Claude Codeの能力を10倍にする CLAUDE. md」](https://x.com/masahirochaen/status/2025423179578311048)
 - 2026-02-21
