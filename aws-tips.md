@@ -5,6 +5,10 @@
 * [外注で初期開発したシステムを内製化するためにやったこと](https://zenn.dev/shirauix/articles/5459c5b6a2f7ee)
 * [AWS Lambda のレイヤーありとなしのパフォーマンス (Java)](https://medium.com/consulner/performance-of-aws-lambda-with-and-without-layers-9bffbb5434f3)
 * [AWS Lambdaのコールドスタートはコンテナイメージを使うと悪化するのか](https://note.com/kind_ixia1/n/n10ee12d0856b)
+* [Analyzing Cold Starts on a NodeJS Lambda](https://medium.com/better-programming/analysing-cold-starts-on-a-nodejs-lambda-360dfb52a08f)
+  - 2022/8 バンドルサイズが小さいとlayerの差はない
+* [Size is (almost) all that matters for optimizing AWS Lambda cold starts](https://medium.com/@adtanasa/size-is-almost-all-that-matters-for-optimizing-aws-lambda-cold-starts-cad54f65cbb)
+  - 2023/9 バンドルサイズが大きいとlayerの利点が出てくる
 * [LambdaからRDS/RDBを利用する際に意識したいポイント5選](https://dev.classmethod.jp/articles/lambda-with-rds-tips/)
 * バンドルサイズ
   - https://github.com/aws/aws-sdk-js-v3/issues/3542
