@@ -48,6 +48,8 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+- 2026-02-22
+  - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
 - 2026-02-21
   - https://ai-driven-office.github.io/model-providers-comparison/
   - [model-providers-comparison](https://github.com/ai-driven-office/model-providers-comparison/tree/main)
