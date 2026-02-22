@@ -10,6 +10,9 @@
 * [Size is (almost) all that matters for optimizing AWS Lambda cold starts](https://medium.com/@adtanasa/size-is-almost-all-that-matters-for-optimizing-aws-lambda-cold-starts-cad54f65cbb)
   - 2023/9 バンドルサイズが大きいとlayerの利点が出てくる
 * [LambdaからRDS/RDBを利用する際に意識したいポイント5選](https://dev.classmethod.jp/articles/lambda-with-rds-tips/)
+  - Layerは処理時間短縮に効果が薄い (大きい場合は別)
+  - コンテナはデプロイサイズが小さい場合は効果が薄い
+  - CPUが早いinitで遅延実行部分をグローバルに持っていくくらい (1768MB以下のlambdaに限定)
 * バンドルサイズ
   - https://github.com/aws/aws-sdk-js-v3/issues/3542
   - bundling: https://docs.aws.amazon.com/cdk/api/v2/docs/aws-cdk-lib.aws_lambda_nodejs.NodejsFunction.html
