@@ -50,6 +50,7 @@ https://codebase.show/
 
 - 2026-02-22
   - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
+  - [海外で大バズりしている「Claude Codeの能力を10倍にする CLAUDE. md」](https://x.com/masahirochaen/status/2025423179578311048)
 - 2026-02-21
   - https://ai-driven-office.github.io/model-providers-comparison/
   - [model-providers-comparison](https://github.com/ai-driven-office/model-providers-comparison/tree/main)
