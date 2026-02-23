@@ -49,6 +49,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
 - 2026-02-22
+  - [AWSネットワーク関連サービスの外部接続リスク分類：意図しない外部通信を防ぐための体系整理 - Qiita](https://qiita.com/fsitlab/items/f917292498925c99fe8b)
   - [AIエージェント × knipで無駄コードを簡単に掃除](https://zenn.dev/knowledgework/articles/knip-with-ai-agent?redirected=1) / [不要なexportや依存関係を削除できるKnipの使い方](https://zenn.dev/roboin/articles/3dfc5eba5433ba)
   - [Copilot coding agent model picker for Copilot Business and Enterprise](https://github.blog/changelog/2026-02-19-model-picker-for-copilot-coding-agent-for-copilot-business-and-enterprise-users)
   - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
