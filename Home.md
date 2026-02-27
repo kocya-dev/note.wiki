@@ -49,6 +49,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
 - 2026-02-22
+  - [「 Devin Meetup Osaka」#DevinMeetupOsaka に参加＆登壇してきた](https://omuron.hateblo.jp/entry/2026/02/27/204000)
   - [How I Use Claude Code](https://boristane.com/blog/how-i-use-claude-code/)
   - [LLMでデータ分析をする危険性](https://x.com/nakanishi_ds/status/2025073371491565892)
   - [AWSネットワーク関連サービスの外部接続リスク分類：意図しない外部通信を防ぐための体系整理 - Qiita](https://qiita.com/fsitlab/items/f917292498925c99fe8b)
