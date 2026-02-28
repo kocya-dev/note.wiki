@@ -48,6 +48,8 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+- 2026-02-28
+  - [AWS LambdaのNode.js 24ランタイムを試してみた](https://dev.classmethod.jp/articles/aws-lambda-node-js-24/)
 - 2026-02-22
   - [「 Devin Meetup Osaka」#DevinMeetupOsaka に参加＆登壇してきた](https://omuron.hateblo.jp/entry/2026/02/27/204000)
   - [How I Use Claude Code](https://boristane.com/blog/how-i-use-claude-code/)
