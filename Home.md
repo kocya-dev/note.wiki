@@ -49,6 +49,7 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
 - 2026-02-28
+  - [Devin 2.2](https://x.com/cognition/status/2026343816521994339)
   - [AWS LambdaのNode.js 24ランタイムを試してみた](https://dev.classmethod.jp/articles/aws-lambda-node-js-24/)
   - [How AI Impacts Skill Formation](https://arxiv.org/pdf/2601.20245)
   - [dig](https://github.com/fumiya-kume/claude-code/tree/master/dig)
