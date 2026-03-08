@@ -48,6 +48,8 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+- 2026-03-08
+  - [南場智子「ますます“速さ”が命題に」DeNA AI Day2026全文書き起こし](https://type.jp/et/feature/30605/)
 - 2026-02-28
   - [Devin 2.2](https://x.com/cognition/status/2026343816521994339)
   - [AWS LambdaのNode.js 24ランタイムを試してみた](https://dev.classmethod.jp/articles/aws-lambda-node-js-24/)
