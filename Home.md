@@ -48,6 +48,8 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+- 2026-03-09
+  - [Claude Code / Codex ユーザーのための誰でもわかるHarness Engineeringベストプラクティス](https://nyosegawa.github.io/posts/harness-engineering-best-practices-2026/)
 - 2026-03-08
   - [南場智子「ますます“速さ”が命題に」DeNA AI Day2026全文書き起こし](https://type.jp/et/feature/30605/)
 - 2026-02-28
