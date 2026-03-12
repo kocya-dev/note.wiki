@@ -1,4 +1,6 @@
-### GitHub Copilot Meetup Japan #1 (11/7)
+## [Claude Code Meetup Japan #3 (Claude Code祭り!)](https://www.youtube.com/watch?v=csJhIQFuYJw)
+
+## GitHub Copilot Meetup Japan #1 (11/7)
 - [GitHub Copilot Meetup Japan #1 - App Modanization](https://youtu.be/A6MaGaWmm4o?t=4844)
 
 ## Cursor Meetup Tokyo＃2 | AIAU
