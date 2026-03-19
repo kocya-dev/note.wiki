@@ -6,7 +6,7 @@
 |AI|[[AI]] / [[AI駆動開発]] / [[Devin.ai]]|
 |管理|[[PM]] / [[scrum]] / [[EM]] / [[DevOps]] / [[組織]]|
 |メンタル|[[思想]] / [[mind]] |
-|デザイン|[[UI/UX]]<br>[[チャート]]|
+|デザイン|[[UI/UX]] / [[チャート]]|
 |設計、実装|[[アーキテクチャ]] / [[b2b]] / [[rules]] / [[設計手法]] / [[OpenAPI]] / [[DB]] / [[バッチ処理]]<br>[[Java]] / [[JavaScript]] / [[react]] / [[vue]] / [[TypeScript]] / [[html/css]] / [[vitepress]]|
 |OS   |[[windows]]|
 |サービス| [[セキュリティ]] / [[監視]] / [[Web]] / [[e-mail]]|
@@ -23,10 +23,6 @@ https://codebase.show/
 ### resources
 
 * [よく使う技術・サービスの公式ロゴのURLをまとめてみた！](https://qiita.com/Ry0xi/items/857687c892f783955fe1#github%E5%85%AC%E5%BC%8F)
-
-### 勉強会
-
-* [Amazon S3 へデータ転送速度が早いと噂の s5cmd を使って aws s3 cp と比べてみた](https://dev.classmethod.jp/articles/s5cmd-vs-aws-s3-cp-speed-comparison/)
 
 ### memo 
 
