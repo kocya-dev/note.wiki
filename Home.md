@@ -48,6 +48,10 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
+- 2026-03-19
+  - [Coding Agent時代のドキュメントについて考えていること](https://nyosegawa.com/posts/docs-in-agent-era/)
+  - [フロントエンドのディレクトリ構成で再帰的な features 構成を推したい](https://zenn.dev/pksha/articles/recursive-features-directory-structure?redirected=1)
+  - [Anthropic公式が33ページのスキル設計書を出したので、将軍のスキルクリエイターと答え合わせしたら先を行ってた](https://zenn.dev/shio_shoppaize/articles/shogun-skill-creator-v2)
 - 2026-03-09
   - [Claude Code / Codex ユーザーのための誰でもわかるHarness Engineeringベストプラクティス](https://nyosegawa.github.io/posts/harness-engineering-best-practices-2026/)
 - 2026-03-08
