@@ -144,6 +144,8 @@ https://codebase.show/
 
 ---
 
+- [[Archive-2025]]
+
 * [Cognitoが発行したJWTトークンをHttpOnly属性を有効にしてCookieに保存したい...！](https://zenn.dev/lilac31/articles/c0f216d29ac2b9)
 * [[cognitoでクエリパラメータ引継ぎ]]
 * [AI時代のアジャイルジャーニーとさらなる変革](https://t.co/FVvfYAu8Uw)
