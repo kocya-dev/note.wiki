@@ -48,53 +48,50 @@ https://codebase.show/
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
-- 2026-03-19
+#### 2026
+
+- 03-19
   - [Coding Agent時代のドキュメントについて考えていること](https://nyosegawa.com/posts/docs-in-agent-era/)
   - [フロントエンドのディレクトリ構成で再帰的な features 構成を推したい](https://zenn.dev/pksha/articles/recursive-features-directory-structure?redirected=1)
   - [Anthropic公式が33ページのスキル設計書を出したので、将軍のスキルクリエイターと答え合わせしたら先を行ってた](https://zenn.dev/shio_shoppaize/articles/shogun-skill-creator-v2)
-- 2026-03-09
-  - [Claude Code / Codex ユーザーのための誰でもわかるHarness Engineeringベストプラクティス](https://nyosegawa.github.io/posts/harness-engineering-best-practices-2026/)
-- 2026-03-08
-  - [南場智子「ますます“速さ”が命題に」DeNA AI Day2026全文書き起こし](https://type.jp/et/feature/30605/)
-- 2026-02-28
-  - [Devin 2.2](https://x.com/cognition/status/2026343816521994339)
+- 03-09
+  - [Claude Code / Codex ユーザーのための誰でもわかるHarness Engineeringベストプラクティス](https://nyosegawa.github.io/posts/harness-engineering-best-practices-/)
+- 03-08
+  - [南場智子「ますます“速さ”が命題に」DeNA AI Day全文書き起こし](https://type.jp/et/feature/30605/)
+- 02-28
+  - [Devin 2.2](https://x.com/cognition/status/343816521994339)
   - [AWS LambdaのNode.js 24ランタイムを試してみた](https://dev.classmethod.jp/articles/aws-lambda-node-js-24/)
   - [How AI Impacts Skill Formation](https://arxiv.org/pdf/2601.20245)
   - [dig](https://github.com/fumiya-kume/claude-code/tree/master/dig)
-- 2026-02-22
-  - [「 Devin Meetup Osaka」#DevinMeetupOsaka に参加＆登壇してきた](https://omuron.hateblo.jp/entry/2026/02/27/204000)
+- 02-22
+  - [「 Devin Meetup Osaka」#DevinMeetupOsaka に参加＆登壇してきた](https://omuron.hateblo.jp/entry//02/27/204000)
   - [How I Use Claude Code](https://boristane.com/blog/how-i-use-claude-code/)
   - [LLMでデータ分析をする危険性](https://x.com/nakanishi_ds/status/2025073371491565892)
   - [AWSネットワーク関連サービスの外部接続リスク分類：意図しない外部通信を防ぐための体系整理 - Qiita](https://qiita.com/fsitlab/items/f917292498925c99fe8b)
   - [AIエージェント × knipで無駄コードを簡単に掃除](https://zenn.dev/knowledgework/articles/knip-with-ai-agent?redirected=1) / [不要なexportや依存関係を削除できるKnipの使い方](https://zenn.dev/roboin/articles/3dfc5eba5433ba)
-  - [Copilot coding agent model picker for Copilot Business and Enterprise](https://github.blog/changelog/2026-02-19-model-picker-for-copilot-coding-agent-for-copilot-business-and-enterprise-users)
+  - [Copilot coding agent model picker for Copilot Business and Enterprise](https://github.blog/changelog/-02-19-model-picker-for-copilot-coding-agent-for-copilot-business-and-enterprise-users)
   - [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
   - [海外で大バズりしている「Claude Codeの能力を10倍にする CLAUDE. md」](https://x.com/masahirochaen/status/2025423179578311048)
-- 2026-02-21
+- 02-21
   - https://ai-driven-office.github.io/model-providers-comparison/
   - [model-providers-comparison](https://github.com/ai-driven-office/model-providers-comparison/tree/main)
-- 2026-02-15
+- 02-15
   - [エラーのスタックトレースをAIにコピペする時代、終わらせたい](https://zenn.dev/otinashi/articles/bd672e8f8189df)
   - [E2Eテスト自動化！Playwright Test Agents + MCPで実現する次世代テスト開発](https://zenn.dev/jins/articles/baadbdb2fec2ad)
-  - [ralph-claude-code: AIエージェントを"止める"技術——サーキットブレーカーパターンが暴走を防ぐ仕組み](https://blog.tumf.dev/posts/diary/2026/1/11/ralph-claude-code-circuit-breaker/)
-- 2026-01-29
+  - [ralph-claude-code: AIエージェントを"止める"技術——サーキットブレーカーパターンが暴走を防ぐ仕組み](https://blog.tumf.dev/posts/diary//1/11/ralph-claude-code-circuit-breaker/)
+- 01-29
   - [44種類のフォーマットに対応したPandocでMarkdownをHTML形式に変換する](https://dev.classmethod.jp/articles/pandoc-markdown2html/#%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25B7%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AE%25E6%258C%2587%25E5%25AE%259A)
   - [Claude Codeで「AI部下10人」を作ったら、勝手にバグ直して「違反は切腹」ルールを追加してきて、オレは適当にしゃべるだけになった](https://zenn.dev/shio_shoppaize/articles/5fee11d03a11a1)
-- 2026-01-24
+- 01-24
   - [skill活用させる](https://x.com/kinopee_ai/status/2014858186163880327)
   - [skillを読まない事例](https://x.com/gota_bara/status/2014657674730954826)
-  - [あなたの拾ってきた野良（マーケット）Skills、セキュリティトラブルを発生させていませんか？](https://zenn.dev/nuits_jp/articles/2026-01-19-risks-of-skills-marketplace)
+  - [あなたの拾ってきた野良（マーケット）Skills、セキュリティトラブルを発生させていませんか？](https://zenn.dev/nuits_jp/articles/-01-19-risks-of-skills-marketplace)
   - [Devin Reviewがレビュー疲れの人を助けてくれるかも](https://zenn.dev/immedio/articles/a88d8ffe75f2b6)
-- 2026-01-21
+- 01-21
   - [Anthropicハッカソン優勝者のClaude Code設定集「everything-claude-code」を読み解く](https://zenn.dev/ttks/articles/a54c7520f827be)
-- 2026-01-02
+- 01-02
   - https://www.raycast.com/windows
-  - [2026 年に押さえておきたい AI トレンド 38 選](https://izanami.dev/post/3f1f4ef3-2246-4b7a-b911-26b1b8980899)
-- 2025-12-31
-  - [まるごと学べる 異常検知の実践知 python_anomaly_detection_book](https://github.com/ghmagazine/python_anomaly_detection_book)
-  - [Claude Codeの全てのCHANGELOGを追ってきて](https://zenn.dev/oikon/articles/claude-code-2025#claude-code%E3%81%AE%E3%82%B5%E3%83%BC%E3%83%89%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%83%84%E3%83%BC%E3%83%AB%E3%82%92%E4%BD%BF%E3%81%86%E3%81%B9%E3%81%8D%E3%81%8B)
-  - [Claude Code中心のAIコーディング運用：実務で効いた5つの型](https://zenn.dev/mkj/articles/868e0723efa060)
-  - [Claude Codeアドベントカレンダー: 24 Tipsまとめ](https://zenn.dev/oikon/articles/cc-advent-calendar)
+  - [ 年に押さえておきたい AI トレンド 38 選](https://izanami.dev/post/3f1f4ef3-2246-4b7a-b911-26b1b8980899)
 
 ---
 
