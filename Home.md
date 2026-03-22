@@ -44,6 +44,8 @@ https://codebase.show/
 
 #### 2026
 
+- 03-22
+  - [AI機能搭載のRSSリーダーを作った](https://zenn.dev/babarot/articles/ai-rss-reader-oksskolten)
 - 03-19
   - [Coding Agent時代のドキュメントについて考えていること](https://nyosegawa.com/posts/docs-in-agent-era/)
   - [フロントエンドのディレクトリ構成で再帰的な features 構成を推したい](https://zenn.dev/pksha/articles/recursive-features-directory-structure?redirected=1)
