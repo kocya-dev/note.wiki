@@ -38,6 +38,18 @@ https://codebase.show/
   - devのみsamesite=none, secureにする
 - [Azure Functionsが辛すぎて泣きそうになった話](https://zenn.dev/sakojun/articles/20210529-azure-functions)
 
+```
+#set($origin = $input.params('Origin'))
+#set($allowedOrigins = ["https://site-a.com", "https://site-b.com"])
+#set($allowOrigin = "null")
+
+#if($allowedOrigins.contains($origin))
+    #set($allowOrigin = $origin)
+#end
+
+#set($context.responseOverride.header.Access-Control-Allow-Origin = $allowOrigin)
+```
+
 ### news
 
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
