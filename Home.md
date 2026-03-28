@@ -56,6 +56,8 @@ https://codebase.show/
 
 #### 2026
 
+- 03-28
+  - https://awesome-copilot.github.com/
 - 03-22
   - [AI機能搭載のRSSリーダーを作った](https://zenn.dev/babarot/articles/ai-rss-reader-oksskolten)
 - 03-19
