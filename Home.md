@@ -44,6 +44,10 @@ https://codebase.show/
 
 #### 2026
 
+- 03-29
+  - [ハーネスエンジニアリングで人間のコードレビューをやめる](https://zenn.dev/theaktky/articles/1c6c3b9333117c)
+  - [Claude Code / Codex ユーザーのための誰でもわかるHarness Engineeringベストプラクティス](https://nyosegawa.com/posts/harness-engineering-best-practices-2026/)
+  - [Harness design for long-running application development](https://www.anthropic.com/engineering/harness-design-long-running-apps)
 - 03-28
   - https://awesome-copilot.github.com/
 - 03-22
