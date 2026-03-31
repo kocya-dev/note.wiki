@@ -44,6 +44,8 @@ https://codebase.show/
 
 #### 2026
 
+- 03-31
+  - [Claude Codeのソースコード流出、npmソースマップに51万行が丸見えだった件](https://ai-heartland.com/news/claude-code-source-leak/)
 - 03-29
   - [ハーネスエンジニアリングで人間のコードレビューをやめる](https://zenn.dev/theaktky/articles/1c6c3b9333117c)
   - [Claude Code / Codex ユーザーのための誰でもわかるHarness Engineeringベストプラクティス](https://nyosegawa.com/posts/harness-engineering-best-practices-2026/)
