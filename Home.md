@@ -44,6 +44,8 @@ https://codebase.show/
 
 #### 2026
 
+- 04-03
+  - [「VS Code」でMarkdownの編集とプレビューの行き来を減らす「Markdown Live Editor」](https://forest.watch.impress.co.jp/docs/review/2098651.html)
 - 03-31
   - [Claude Codeのソースコード流出、npmソースマップに51万行が丸見えだった件](https://ai-heartland.com/news/claude-code-source-leak/)
 - 03-29
