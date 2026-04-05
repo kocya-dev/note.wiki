@@ -44,6 +44,9 @@ https://codebase.show/
 
 #### 2026
 
+- 04-05
+  - [ハーネスエンジニアリング、全員が違うことを言っている — 5社の解釈を並べてみた](https://zenn.dev/kenimo49/articles/harness-engineering-interpretations-2026#%E6%A8%AA%E6%96%AD%E6%AF%94%E8%BC%83%3A-%E4%BD%95%E3%81%8C%E5%90%8C%E3%81%98%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8C%E9%81%95%E3%81%86%E3%81%8B)
+  - [主キーはもう「UUIDv7」一択なのか？ 〜 ID技術の歴史的変遷と現時点の最適解 〜](https://zenn.dev/loglass/articles/c2db7e85702571?redirected=1#4.-id%E9%80%B2%E5%8C%96%E3%81%AE%E5%88%B0%E9%81%94%E7%82%B9%EF%BC%9A%E5%85%AC%E5%BC%8F%E6%A8%99%E6%BA%96%E3%80%8Cuuidv7%E3%80%8D%E3%81%A8%E7%94%A8%E9%80%94%E5%88%A5%E3%81%AE%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91)
 - 04-03
   - [「VS Code」でMarkdownの編集とプレビューの行き来を減らす「Markdown Live Editor」](https://forest.watch.impress.co.jp/docs/review/2098651.html)
 - 03-31
