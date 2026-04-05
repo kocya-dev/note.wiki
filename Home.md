@@ -49,6 +49,7 @@ https://codebase.show/
   - [ハーネスエンジニアリングを極めたら、IssueからAIエージェントが動き、人間の役割は要件定義だけになった](https://zenn.dev/aicon_kato/articles/harness-engineering-startup)
   - [完全自律のコーディングパイプラインを作った](https://zenn.dev/theaktky/articles/5f9f18c34950c1)
   - [主キーはもう「UUIDv7」一択なのか？ 〜 ID技術の歴史的変遷と現時点の最適解 〜](https://zenn.dev/loglass/articles/c2db7e85702571?redirected=1#4.-id%E9%80%B2%E5%8C%96%E3%81%AE%E5%88%B0%E9%81%94%E7%82%B9%EF%BC%9A%E5%85%AC%E5%BC%8F%E6%A8%99%E6%BA%96%E3%80%8Cuuidv7%E3%80%8D%E3%81%A8%E7%94%A8%E9%80%94%E5%88%A5%E3%81%AE%E4%BD%BF%E3%81%84%E5%88%86%E3%81%91)
+  - [GitHub Copilot hooksの最新仕様まとめ](https://zenn.dev/rampo_dev/articles/github-copilot-hooks)
 - 04-03
   - [「VS Code」でMarkdownの編集とプレビューの行き来を減らす「Markdown Live Editor」](https://forest.watch.impress.co.jp/docs/review/2098651.html)
 - 03-31
