@@ -43,7 +43,8 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
 #### 2026
-
+- 04-06
+  - https://github.blog/changelog/2026-04-01-research-plan-and-code-with-copilot-cloud-agent/
 - 04-05
   - [ハーネスエンジニアリング、全員が違うことを言っている — 5社の解釈を並べてみた](https://zenn.dev/kenimo49/articles/harness-engineering-interpretations-2026#%E6%A8%AA%E6%96%AD%E6%AF%94%E8%BC%83%3A-%E4%BD%95%E3%81%8C%E5%90%8C%E3%81%98%E3%81%A7%E3%80%81%E4%BD%95%E3%81%8C%E9%81%95%E3%81%86%E3%81%8B)
   - [ハーネスエンジニアリングを極めたら、IssueからAIエージェントが動き、人間の役割は要件定義だけになった](https://zenn.dev/aicon_kato/articles/harness-engineering-startup)
