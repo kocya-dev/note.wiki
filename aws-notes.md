@@ -6,6 +6,10 @@
 
 [lambda実行環境をECRに登録、lambda実行](https://dev.classmethod.jp/articles/aws-cdk-v2-create-ecr-repo-push-image-execute-on-lambda/)
 
+## API Gateway
+
+- [[アップデート] Amazon API Gateway の統合タイムアウトを 29 秒より長く設定出来るようになったので、申請から設定までやってみた](https://dev.classmethod.jp/articles/api-gateway-integration-timeout-limit-29-seconds/)
+
 ## RDS
 
 * [Amazon RDS for PostgreSQL 16.1 から TLS 1.3 がサポート ...](https://dev.classmethod.jp/articles/rds-postgresql-tlsv_1_3/)
@@ -39,7 +43,8 @@
 * [Lambda 関数の同時実行数を超えた呼び出しでスロットリングエラーが発生したことを確認する方法](https://dev.classmethod.jp/articles/tsnote-how-to-check-lambda-throttles-error/)
 * [[AWS Lambdaの裏側をなるだけ詳しく解説してみる](https://www.keisuke69.net/entry/2020/09/29/131203)(https://www.keisuke69.net/entry/2020/09/29/131203)  
 [[lambda cost]]  
-
+- [[新機能] 最大1年間実行可能なAWS Lambda Durable Functionsがリリースされたので、公式のサンプルコードを試してみた！ #AWSreInvent
+](https://dev.classmethod.jp/articles/aws-lambda-durable-functions-awsreinvent/)
 ## S3
 * Black Belt
   * [Amazon S3 コスト最適化編](https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Black-Belt_2023_Amazon-S3-CostOptimization_0602_v1.pdf)
