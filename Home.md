@@ -43,6 +43,9 @@ https://codebase.show/
 [Zenn Weekly Ranking](https://dml3tkm972yby.cloudfront.net/)
 
 #### 2026
+
+- 04-21
+  - [設計書・コード・テストを全部AIに書かせて半年間開発してみたよ](https://zenn.dev/nttdata_tech/articles/8a010aff542625?redirected=1#4.-%E5%B7%A5%E7%A8%8B%E5%88%A5%E3%81%AE%E9%9B%91%E8%A8%98)
 - 04-06
   - https://github.blog/changelog/2026-04-01-research-plan-and-code-with-copilot-cloud-agent/
 - 04-05
