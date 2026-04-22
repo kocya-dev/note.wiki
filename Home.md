@@ -44,6 +44,9 @@ https://codebase.show/
 
 #### 2026
 
+- 04-22
+  - [TypeScript 7.0の現在地と備え方](https://speakerdeck.com/uhyo/typescript-7-dot-0noxian-zai-di-tobei-efang)
+  - [empirical-prompt-tuningスキルを試してみた](https://hidetaka.dev/ja/writing/dev-notes/empirical-prompt-tuning-skill-review)
 - 04-21
   - [設計書・コード・テストを全部AIに書かせて半年間開発してみたよ](https://zenn.dev/nttdata_tech/articles/8a010aff542625?redirected=1#4.-%E5%B7%A5%E7%A8%8B%E5%88%A5%E3%81%AE%E9%9B%91%E8%A8%98)
 - 04-06
