@@ -45,6 +45,8 @@ https://codebase.show/
 #### 2026
 
 - 04-25
+  - [GitHub Agentic Workflowsについて詳細をまとめつつ使ってみた](https://zenn.dev/kg_motors_mibot/articles/ea4ce1c2ecde11#%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
+  - [GitHub Agentic Workflows を試してみた](https://blog.serverworks.co.jp/try-github-agentic-workflows)
   - [Vite 8にアップデートしたら10倍早いは本当だった](https://zenn.dev/cariot_dev/articles/3040b4cf8927c1)
   - [フロントエンドテストパフォーマンス改善：Vitestのボトルネックを探っていく](https://zenn.dev/socialplus/articles/bfb19c5f98ae32)
 - 04-22
