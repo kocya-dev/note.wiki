@@ -44,6 +44,9 @@ https://codebase.show/
 
 #### 2026
 
+- 04-25
+  - [Vite 8にアップデートしたら10倍早いは本当だった](https://zenn.dev/cariot_dev/articles/3040b4cf8927c1)
+  - [フロントエンドテストパフォーマンス改善：Vitestのボトルネックを探っていく](https://zenn.dev/socialplus/articles/bfb19c5f98ae32)
 - 04-22
   - [TypeScript 7.0の現在地と備え方](https://speakerdeck.com/uhyo/typescript-7-dot-0noxian-zai-di-tobei-efang)
   - [empirical-prompt-tuningスキルを試してみた](https://hidetaka.dev/ja/writing/dev-notes/empirical-prompt-tuning-skill-review)
