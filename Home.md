@@ -44,6 +44,8 @@ https://codebase.show/
 
 #### 2026
 
+- 04-29
+  - [100行のCLAUDE.mdより35行が効く理由 — 公式仕様で解く設定の最適化](https://qiita.com/nogataka/items/d6c83ea50b82e1c2602c)
 - 04-25
   - [GitHub Agentic Workflowsについて詳細をまとめつつ使ってみた](https://zenn.dev/kg_motors_mibot/articles/ea4ce1c2ecde11#%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
   - [GitHub Agentic Workflows を試してみた](https://blog.serverworks.co.jp/try-github-agentic-workflows)
