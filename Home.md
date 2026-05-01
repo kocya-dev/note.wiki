@@ -44,6 +44,8 @@ https://codebase.show/
 
 #### 2026
 
+- 05-01
+  - [ハーネスエンジニアリングを楽にする Microsoft 製の新ツール「APM」ハンズオン](https://zenn.dev/microsoft/articles/agent-package-manager-handson?redirected=1#apm.yml-%E3%81%AE%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8)
 - 04-29
   - [100行のCLAUDE.mdより35行が効く理由 — 公式仕様で解く設定の最適化](https://qiita.com/nogataka/items/d6c83ea50b82e1c2602c)
 - 04-25
