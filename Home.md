@@ -44,6 +44,9 @@ https://codebase.show/
 
 #### 2026
 
+- 05-06
+  - [【検出率100%】セキュリティ診断、Claude Codeに全部やらせる時代が来た](https://zenn.dev/sabakan1/articles/57ca07f4b277b4)
+  - [セキュリティ診断、AIに全部やらせたら月$0.5で回せるようになった話💰](https://zenn.dev/sabakan1/articles/bd286802d6a91d)
 - 05-03
   - [サプライチェーン攻撃の対策](https://scrapbox.io/kawasima/%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E6%94%BB%E6%92%83%E3%81%AE%E5%AF%BE%E7%AD%96)
 - 05-01
