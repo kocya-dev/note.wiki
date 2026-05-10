@@ -44,6 +44,8 @@ https://codebase.show/
 
 #### 2026
 
+- 05-10
+  - [[アップデート] AWS公式 AIコーディングエージェント向けのSkill集「Agent Toolkit for AWS」の提供を開始！](https://dev.classmethod.jp/articles/20260506-agent-toolkit-for-aws/)
 - 05-06
   - [【検出率100%】セキュリティ診断、Claude Codeに全部やらせる時代が来た](https://zenn.dev/sabakan1/articles/57ca07f4b277b4)
   - [セキュリティ診断、AIに全部やらせたら月$0.5で回せるようになった話💰](https://zenn.dev/sabakan1/articles/bd286802d6a91d)
