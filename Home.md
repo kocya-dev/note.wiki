@@ -26,6 +26,7 @@ https://codebase.show/
 
 ### memo 
 
+- [The Twelve Factors (提唱は2012年)](https://12factor.net/ja/)
 - https://shou2017.com/post/2024/0531-aws-apigateway-lambda-authorizer/
 - https://docs.aws.amazon.com/ja_jp/greengrass/v2/developerguide/troubleshooting.html
 - cognito-at-edgeはcookieに認証が入る
