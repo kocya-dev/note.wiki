@@ -45,6 +45,9 @@ https://codebase.show/
 
 #### 2026
 
+- 05-23
+  - [GitHub Copilot app の機能を深堀りしてみる](https://www.docswell.com/s/yuma/51QXY8-2026-05-22-GitHubCopilotMeetupTokyo)
+  - [鹿野さんに聞く！CSSの最新トレンド Ver.2026](https://speakerdeck.com/tonkotsuboy_com/lu-ye-sanniwen-ku-cssnozui-xin-torendo-ver-dot-2026)
 - 05-10
   - [[アップデート] AWS公式 AIコーディングエージェント向けのSkill集「Agent Toolkit for AWS」の提供を開始！](https://dev.classmethod.jp/articles/20260506-agent-toolkit-for-aws/)
 - 05-06
