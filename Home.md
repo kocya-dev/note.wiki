@@ -46,6 +46,8 @@ https://codebase.show/
 #### 2026
 
 - 05-23
+  - [Cookieとlocal storageの話でよく参照されてる記事にすごく疑問がある](https://zenn.dev/noonworks/scraps/5c29df99433fe8)
+  - [OWASP - HTML5_Security_Cheat_Sheet.md](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/HTML5_Security_Cheat_Sheet.md#local-storage)
   - [GitHub Copilot app の機能を深堀りしてみる](https://www.docswell.com/s/yuma/51QXY8-2026-05-22-GitHubCopilotMeetupTokyo)
   - [鹿野さんに聞く！CSSの最新トレンド Ver.2026](https://speakerdeck.com/tonkotsuboy_com/lu-ye-sanniwen-ku-cssnozui-xin-torendo-ver-dot-2026)
   - [日々の開発で使っているClaude Code Skills](https://zenn.dev/remitaid/articles/4f9dc787b6c191)
