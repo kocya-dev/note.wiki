@@ -47,6 +47,7 @@ https://codebase.show/
 
 - 05-27
   - [「JWT を localStorage に置くな」はなぜ言われるのか、Cookie 回帰までの時系列整理](https://zenn.dev/khale/articles/web-session-jwt-cookie-history)
+  - https://2026.tskaigi.org/talks
 - 05-23
   - [Cookieとlocal storageの話でよく参照されてる記事にすごく疑問がある](https://zenn.dev/noonworks/scraps/5c29df99433fe8)
   - [OWASP - HTML5_Security_Cheat_Sheet.md](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/HTML5_Security_Cheat_Sheet.md#local-storage)
