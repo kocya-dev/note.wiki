@@ -46,6 +46,7 @@ https://codebase.show/
 #### 2026
 
 - 05-27
+  - [イノベーション実現の鍵は「移転」にある](https://note.com/shu_yamaguchi/n/n08c6c946767f)
   - [「JWT を localStorage に置くな」はなぜ言われるのか、Cookie 回帰までの時系列整理](https://zenn.dev/khale/articles/web-session-jwt-cookie-history)
   - https://2026.tskaigi.org/talks
 - 05-23
