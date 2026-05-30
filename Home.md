@@ -47,6 +47,7 @@ https://codebase.show/
 
 - 05-28
   - [AWS Security Agentにレビューしてもらったら、設計書を書くことが急に楽しくなった話](https://iret.media/197744)
+  - [Amazon employees are "tokenmaxxing" due to pressure to use AI tools](https://arstechnica.com/ai/2026/05/amazon-employees-are-tokenmaxxing-due-to-pressure-to-use-ai-tools/)
 - 05-27
   - [イノベーション実現の鍵は「移転」にある](https://note.com/shu_yamaguchi/n/n08c6c946767f)
   - [「JWT を localStorage に置くな」はなぜ言われるのか、Cookie 回帰までの時系列整理](https://zenn.dev/khale/articles/web-session-jwt-cookie-history)
