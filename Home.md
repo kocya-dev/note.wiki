@@ -45,6 +45,8 @@ https://codebase.show/
 
 #### 2026
 
+- 05-29
+  - [TLS証明書の有効期間が短縮、段階的に47日へ　更新漏れが障害リスクに](https://xtech.nikkei.com/atcl/nxt/column/18/00989/052600209/)
 - 05-28
   - [AWS Security Agentにレビューしてもらったら、設計書を書くことが急に楽しくなった話](https://iret.media/197744)
   - [Amazon employees are "tokenmaxxing" due to pressure to use AI tools](https://arstechnica.com/ai/2026/05/amazon-employees-are-tokenmaxxing-due-to-pressure-to-use-ai-tools/)
