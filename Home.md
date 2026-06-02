@@ -48,6 +48,7 @@ https://codebase.show/
 - 06-02
   - [affaan-m/ECC紹介](https://x.com/ClaudeCode_love/status/2061572249329778834)
   - https://github.com/affaan-m/ECC
+  - [新規プロダクトを高速で生み出すハーネスエンジニアリング](https://speakerdeck.com/seanchas116/xin-gui-purodakutowo-gao-su-desheng-michu-su-hanesuenziniaringu)
 - 05-29
   - [TLS証明書の有効期間が短縮、段階的に47日へ　更新漏れが障害リスクに](https://xtech.nikkei.com/atcl/nxt/column/18/00989/052600209/)
 - 05-28
