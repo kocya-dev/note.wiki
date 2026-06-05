@@ -1,6 +1,7 @@
 ### tips
 
 - テスト結果のコンテキスト規模　→　単体や差分実行させる
+  -  --silent=passed-only
 - 検索結果の受け渡し→subAgentで結果だけ受け取る
 
 ### article
