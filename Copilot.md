@@ -1,3 +1,10 @@
+### tips
+
+- テスト結果のコンテキスト規模　→　単体や差分実行させる
+- 検索結果の受け渡し→subAgentで結果だけ受け取る
+
+### article
+
 * [GitHub Copilot CLI マスタークラス](https://zenn.dev/microsoft/articles/github_copilot_cli_masterclass?redirected=1)
 * [GitHub.com での GitHub Copilot コーディング エージェントの責任ある使用](https://docs.github.com/ja/enterprise-cloud@latest/copilot/responsible-use/copilot-coding-agent)
 * [Copilot のソフトウェア開発ワークフローでの制限](https://docs.github.com/ja/enterprise-cloud@latest/copilot/concepts/agents/coding-agent/about-coding-agent#copilot-%E3%81%AE%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%83%AD%E3%83%BC%E3%81%A7%E3%81%AE%E5%88%B6%E9%99%90)
