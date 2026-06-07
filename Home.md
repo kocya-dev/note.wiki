@@ -45,6 +45,11 @@ https://codebase.show/
 
 #### 2026
 
+- 06-07
+  - [マイクロソフト、Build 2026で方針転換：WinUIを唯一のネイティブフレームワークに格上げ、Windows 11は「開発者ファースト」戦略でWebラッパーに全面反撃](https://finance.biggo.jp/news/dkJzkZ4BoicNoOgCq3Zj)
+  - [マイクロソフト、AIエージェントにWindowsアプリ開発の知識を与える「Windows Development Skills」を一般提供開始](https://www.publickey1.jp/blog/26/aiwindowswindows_development_skills.html)
+  - [MAI-Code-1-Flash is now available for GitHub Copilot](https://github.blog/changelog/2026-06-02-mai-code-1-flash-is-now-available-for-github-copilot)
+  - [Schedule and automate tasks with Copilot cloud agent](https://github.blog/changelog/2026-06-02-schedule-and-automate-tasks-with-copilot-cloud-agent)
 - 06-02
   - [affaan-m/ECC紹介](https://x.com/ClaudeCode_love/status/2061572249329778834)
   - https://github.com/affaan-m/ECC
