@@ -45,6 +45,8 @@ https://codebase.show/
 
 #### 2026
 
+- 06-08
+  - [なぜ、AIは頭が良い人が使うとより頭が良くなるのに、頭が悪い人が使うとより頭が悪くなるのか？](https://zenn.dev/pdfractal/articles/373be6a9de3e8c)
 - 06-07
   - [マイクロソフト、Build 2026で方針転換：WinUIを唯一のネイティブフレームワークに格上げ、Windows 11は「開発者ファースト」戦略でWebラッパーに全面反撃](https://finance.biggo.jp/news/dkJzkZ4BoicNoOgCq3Zj)
   - [マイクロソフト、AIエージェントにWindowsアプリ開発の知識を与える「Windows Development Skills」を一般提供開始](https://www.publickey1.jp/blog/26/aiwindowswindows_development_skills.html)
