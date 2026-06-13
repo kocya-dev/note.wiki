@@ -45,6 +45,8 @@ https://codebase.show/
 
 #### 2026
 
+- 06-13
+  - ★[価格.comをAI駆動で全面刷新する ー 30年分の技術的負債を返し、次の30年の土台をつく...](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-0fc7e978-0e39-4bba-93eb-17cd56ecd1c1)
 - 06-08
   - [なぜ、AIは頭が良い人が使うとより頭が良くなるのに、頭が悪い人が使うとより頭が悪くなるのか？](https://zenn.dev/pdfractal/articles/373be6a9de3e8c)
 - 06-07
