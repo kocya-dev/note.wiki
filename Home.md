@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 06-14
+  - [機能を作るな。楽して作るな。 （LayerX社内資料）](https://speakerdeck.com/mosa_siru/don-t-build-features-dot-don-t-take-the-easy-way-out)
 - 06-13
   - [Gemma 4 31B + S3 Vectors + AgentCore で低コストな RAG を構築してみた](https://dev.classmethod.jp/articles/gemma4-s3vectors-agentcore-rag/#s3-vectors%25E3%2581%25AE%25E6%258E%25A1%25E7%2594%25A8%25E7%2590%2586%25E7%2594%25B1)
   - ★[価格.comをAI駆動で全面刷新する ー 30年分の技術的負債を返し、次の30年の土台をつく...](https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-0fc7e978-0e39-4bba-93eb-17cd56ecd1c1)
