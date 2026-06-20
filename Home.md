@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 06-20
+  - https://stackoverflow.com/questions/56109030/proxy-authentication-with-s-client
 - 06-14
   - [機能を作るな。楽して作るな。 （LayerX社内資料）](https://speakerdeck.com/mosa_siru/don-t-build-features-dot-don-t-take-the-easy-way-out)
 - 06-13
