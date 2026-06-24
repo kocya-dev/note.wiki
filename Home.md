@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 06-25
+  - [生成AIの進化で変わる脆弱性対策　CISA新指針と「SCS評価制度」から探るパッチ適用方針](https://www.itmedia.co.jp/enterprise/articles/2606/23/news022.html#utm_medium=email&utm_source=ent-mag&utm_campaign=20260624)
 - 06-20
   - https://stackoverflow.com/questions/56109030/proxy-authentication-with-s-client
 - 06-14
