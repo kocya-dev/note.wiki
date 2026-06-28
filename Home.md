@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 06-29
+  - [AWS Security Hub のアラートを GitHub Issues に素早くフィードバックする DevSecOps](https://tech.dentsusoken.com/entry/feedback_to_github_issues_from_security_hub_alert)
 - 06-25
   - [生成AIの進化で変わる脆弱性対策　CISA新指針と「SCS評価制度」から探るパッチ適用方針](https://www.itmedia.co.jp/enterprise/articles/2606/23/news022.html#utm_medium=email&utm_source=ent-mag&utm_campaign=20260624)
 - 06-20
