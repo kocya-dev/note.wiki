@@ -41,6 +41,10 @@ https://codebase.show/
 
 #### 2026
 
+- 07-01
+  - データ保存期間、静的解析(java)、Quality対処
+  - https://github.com/spencerpauly/awesome-cursor-skills/blob/main/resources/babysitting-pr/SKILL.md
+  - [Anthropic公式プラグイン「claude-code-setup」でClaude Codeの初期設定を効率化する](https://zenn.dev/shirochan/articles/1a9c4b51f4ef7b)
 - 06-29
   - [AWS Security Hub のアラートを GitHub Issues に素早くフィードバックする DevSecOps](https://tech.dentsusoken.com/entry/feedback_to_github_issues_from_security_hub_alert)
 - 06-25
