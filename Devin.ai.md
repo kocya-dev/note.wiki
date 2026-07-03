@@ -8,8 +8,12 @@
 
 ## 費用
 
+- ask -> ?
+- wiki -> ?
+- Review -> ?
 - Review Auto fix -> user
 - Security scan -> service
+- automations -> ?
 
 ## UseCase
 
