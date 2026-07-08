@@ -42,6 +42,7 @@ https://codebase.show/
 #### 2026
 
 - 07-08
+  - [ヘッダー 1 行から始める! レイテンシ改善](https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Summit-Japan-2026_A142_1.pdf)
   - [API Gatewayのタイムアウトを3分に延ばしたのに30秒で返ってくる？エッジ最適化 vs リージョンの違いと落とし穴](https://zenn.dev/hknote/articles/766b4f99c117f0)
 - 07-01
   - データ保存期間、静的解析(java)、Quality対処
