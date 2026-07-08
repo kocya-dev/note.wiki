@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 07-08
+  - [API Gatewayのタイムアウトを3分に延ばしたのに30秒で返ってくる？エッジ最適化 vs リージョンの違いと落とし穴](https://zenn.dev/hknote/articles/766b4f99c117f0)
 - 07-01
   - データ保存期間、静的解析(java)、Quality対処
   - https://github.com/spencerpauly/awesome-cursor-skills/blob/main/resources/babysitting-pr/SKILL.md
