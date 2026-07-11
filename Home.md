@@ -44,6 +44,7 @@ https://codebase.show/
 - 07-11
   - [「AIデスキリング」が始まった…生産性向上の影で、AIは人間の思考とスキルを静かにむしばんでいる](https://www.businessinsider.jp/article/2606-ai-deskilling-impact-on-worker-skills-productivity/)
   - [AI Agent SaaS を支える自社仮想化基盤への挑戦と実運用](https://speakerdeck.com/flatt_security/ai-agent-saas-virtualization)
+  - [やさしいループエンジニアリング入門](https://www.docswell.com/s/harinezumi/K3J9JJ-2026-07-10-202543#p1)
 - 07-08
   - [ヘッダー 1 行から始める! レイテンシ改善](https://pages.awscloud.com/rs/112-TZM-766/images/AWS-Summit-Japan-2026_A142_1.pdf)
   - [API Gatewayのタイムアウトを3分に延ばしたのに30秒で返ってくる？エッジ最適化 vs リージョンの違いと落とし穴](https://zenn.dev/hknote/articles/766b4f99c117f0)
