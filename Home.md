@@ -42,6 +42,7 @@ https://codebase.show/
 #### 2026
 
 - 07-14
+  - [GitHub Actions の新ランナー ubuntu-slim でコスト削減する](https://zenn.dev/my_vision/articles/actions-ubuntu-slim)
   - [GitHub Actions の parallel でデプロイは8分→3分、CI はコスト3割減になった](https://zenn.dev/hatsu/articles/github-actions-steps-parallel)
 - 07-11
   - [「AIデスキリング」が始まった…生産性向上の影で、AIは人間の思考とスキルを静かにむしばんでいる](https://www.businessinsider.jp/article/2606-ai-deskilling-impact-on-worker-skills-productivity/)
