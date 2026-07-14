@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 07-14
+  - [GitHub Actions の parallel でデプロイは8分→3分、CI はコスト3割減になった](https://zenn.dev/hatsu/articles/github-actions-steps-parallel)
 - 07-11
   - [「AIデスキリング」が始まった…生産性向上の影で、AIは人間の思考とスキルを静かにむしばんでいる](https://www.businessinsider.jp/article/2606-ai-deskilling-impact-on-worker-skills-productivity/)
   - [AI Agent SaaS を支える自社仮想化基盤への挑戦と実運用](https://speakerdeck.com/flatt_security/ai-agent-saas-virtualization)
