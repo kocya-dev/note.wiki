@@ -42,7 +42,7 @@ https://codebase.show/
 #### 2026
 
 - 07-22
-  - [壊して学ぶAWS CDK: そのcdk deployで消えるもの、残るもの](https://speakerdeck.com/k_adachi_01/huai-sitexue-buaws-cdk-sonocdk-deploydexiao-erumono-can-rumono)
+  - AWS CDK [壊して学ぶAWS CDK: そのcdk deployで消えるもの、残るもの](https://speakerdeck.com/k_adachi_01/huai-sitexue-buaws-cdk-sonocdk-deploydexiao-erumono-can-rumono)  
 cdk rafactorコマンド
 - 07-14
   - [GitHub Actions の新ランナー ubuntu-slim でコスト削減する](https://zenn.dev/my_vision/articles/actions-ubuntu-slim)
