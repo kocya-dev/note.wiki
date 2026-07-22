@@ -41,6 +41,9 @@ https://codebase.show/
 
 #### 2026
 
+- 07-23
+  - [CDKでも「Expressモード」がサポートされたので、デプロイ時間を計測してみた](https://dev.classmethod.jp/articles/dk-express-mode-deploy-time/)
+  - [AWS CloudFormation Express モードを使用してインフラストラクチャのデプロイを最大 4 倍高速化](https://aws.amazon.com/jp/blogs/news/accelerate-your-infrastructure-deployments-by-up-to-4x-with-aws-cloudformation-express-mode/)
 - 07-22
   - AWS CDK [壊して学ぶAWS CDK: そのcdk deployで消えるもの、残るもの](https://speakerdeck.com/k_adachi_01/huai-sitexue-buaws-cdk-sonocdk-deploydexiao-erumono-can-rumono)  
 cdk rafactorコマンド
