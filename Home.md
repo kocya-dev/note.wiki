@@ -41,6 +41,9 @@ https://codebase.show/
 
 #### 2026
 
+- 08-06
+  - https://x.com/iwashi86/status/2085274687093801156
+  - [keyv 等 複数著名パッケージへのソフトウェアサプライチェーン攻撃の概要と対応指針](https://blog.flatt.tech/entry/keyv_compromise)
 - 07-23
   - [CDKでも「Expressモード」がサポートされたので、デプロイ時間を計測してみた](https://dev.classmethod.jp/articles/dk-express-mode-deploy-time/)
   - [AWS CloudFormation Express モードを使用してインフラストラクチャのデプロイを最大 4 倍高速化](https://aws.amazon.com/jp/blogs/news/accelerate-your-infrastructure-deployments-by-up-to-4x-with-aws-cloudformation-express-mode/)
