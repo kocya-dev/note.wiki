@@ -1,0 +1,1 @@
+* https://spotbugs.readthedocs.io/ja/latest/bugDescriptions.html
