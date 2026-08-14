@@ -1,6 +1,8 @@
 ### GitHub
 
 * [[GitHub] code scanning（CodeQL）を使用したコード分析を試してみた](https://dev.classmethod.jp/articles/github-code-scanning/)
+* https://docs.github.com/ja/code-security/reference/code-scanning/codeql/codeql-queries/javascript-typescript-built-in-queries
+* https://docs.github.com/ja/code-security/reference/code-scanning/codeql/codeql-queries/java-kotlin-built-in-queries
 
 ### VSCode
 
