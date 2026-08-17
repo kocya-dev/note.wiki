@@ -42,7 +42,10 @@ https://codebase.show/
 #### 2026
 
 - 08-18
+  - [in-process GraphQL のすすめ #ginzajs](https://t.co/ciUuibQ69G)
   - [【GitHub Actions】明日からマネできる CI 高速化テクニック 3 選](https://tech.timee.co.jp/entry/2026/06/12/120143)
+  - [マージキューの管理](https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue)
+  - [テストが増えすぎてもう限界だったので、PRで全テストを回すのをやめた話](https://tech.timee.co.jp/entry/2026/08/07/164910)
 - 08-10
   - [【2026年版】MIXI 新卒向け技術研修を公開しました。](https://zenn.dev/mixi/articles/fd62f8ddc178f6#%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E7%A0%94%E4%BF%AE%EF%BC%884%E6%97%A5%E9%96%93%EF%BC%89)
 - 08-06
