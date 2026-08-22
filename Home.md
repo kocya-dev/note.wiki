@@ -43,6 +43,7 @@ https://codebase.show/
 
 - 08-22
   - [RDS Proxyを導入して、数ヶ月で撤去した話](https://zenn.dev/dress_code/articles/da536c39873876?redirected=1)
+  - [PR を自動 Approve](https://zenn.dev/snowcait/articles/3e1bd21296bc18)
 - 08-18
   - [in-process GraphQL のすすめ #ginzajs](https://t.co/ciUuibQ69G)
   - [【GitHub Actions】明日からマネできる CI 高速化テクニック 3 選](https://tech.timee.co.jp/entry/2026/06/12/120143)
