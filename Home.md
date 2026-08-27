@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 08-27
+  - [Dependabot Pull Request の auto approve と auto merge](https://qiita.com/frozenbonito/items/6fb2fd438a7742eb7b5a)
 - 08-22
   - [RDS Proxyを導入して、数ヶ月で撤去した話](https://zenn.dev/dress_code/articles/da536c39873876?redirected=1)
   - [PR を自動 Approve](https://zenn.dev/snowcait/articles/3e1bd21296bc18)
