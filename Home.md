@@ -41,6 +41,10 @@ https://codebase.show/
 
 #### 2026
 
+- 08-29
+  - [Claude Codeの設計詰めスキル『grilling』の紹介](https://zenn.dev/sato_frontend/articles/1a85841505b9bb)
+  - [96: AIヴァンパイアとの健全な開発 (t_wada)](https://oss4.fun/episode/96/)
+  - [AIエージェントはソフトウェアを量産するのか？|ソフトウェアファクトリーを考えるwithこぎそさん](https://open.spotify.com/episode/7fh8yOJItJnPL65aYYU0Fs)
 - 08-27
   - [Dependabot Pull Request の auto approve と auto merge](https://qiita.com/frozenbonito/items/6fb2fd438a7742eb7b5a)
 - 08-22
