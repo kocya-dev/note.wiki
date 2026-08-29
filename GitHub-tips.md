@@ -105,3 +105,15 @@ https://github.com/marketplace/actions/lizard-runner
 ## Tags
 
 * [[GitHub]Workflowでバージョン番号管理とrelease作成に大変便利なGitHub Tagsの使い方を出力図例込でまとめてみた](https://dev.classmethod.jp/articles/howto-use-github-tag/)
+
+## PR Stack
+
+<img width="906" height="834" alt="image" src="https://github.com/user-attachments/assets/cb56f3bf-a572-434c-83ee-7574c5571911" />
+
+<img width="878" height="965" alt="image" src="https://github.com/user-attachments/assets/cd7b9d16-bc75-4c16-af8a-5355cf214dbf" />
+
+↓
+
+<img width="888" height="590" alt="image" src="https://github.com/user-attachments/assets/cb15ad30-11b6-46b3-82ad-7cb6d947970a" />
+
+<img width="897" height="515" alt="image" src="https://github.com/user-attachments/assets/6830a981-04e2-4da7-bfed-ed49b8a4ee06" />
