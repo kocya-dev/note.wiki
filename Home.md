@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 08-30
+  - [TypeScript ライブラリとして動作する組版エンジン minitype を公開しました](https://zenn.dev/inaniwaudon/articles/62f1def4bad627)
 - 08-29
   - [データマネジメント研修（デジタル庁）](https://speakerdeck.com/haseryo/datamanagementkenshu-digital-agency-japan)
   - [hookで自作する Claude Code の「実況ボード」](https://speakerdeck.com/shinyasaita/hook-de-jisaku-suru-claude-code-no-jikkyou-bodo?slide=53)
