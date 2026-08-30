@@ -42,6 +42,7 @@ https://codebase.show/
 #### 2026
 
 - 08-29
+  - [データマネジメント研修（デジタル庁）](https://speakerdeck.com/haseryo/datamanagementkenshu-digital-agency-japan)
   - [hookで自作する Claude Code の「実況ボード」](https://speakerdeck.com/shinyasaita/hook-de-jisaku-suru-claude-code-no-jikkyou-bodo?slide=53)
   - [Claude Codeの設計詰めスキル『grilling』の紹介](https://zenn.dev/sato_frontend/articles/1a85841505b9bb)
   - [96: AIヴァンパイアとの健全な開発 (t_wada)](https://oss4.fun/episode/96/)
