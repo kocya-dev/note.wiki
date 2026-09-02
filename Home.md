@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 09-02
+  - [GitHub Copilot Code review が Pull Request の Approve まで出来る機能が結構良さそう](https://x.com/shibayan/status/2094984976764997793)
 - 08-30
   - [TypeScript ライブラリとして動作する組版エンジン minitype を公開しました](https://zenn.dev/inaniwaudon/articles/62f1def4bad627)
 - 08-29
