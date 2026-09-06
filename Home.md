@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 09-06
+  - [Graph Engineeringで作るSRE Agent ~ ⼿動対応者からAIの監督者へ ~](https://speakerdeck.com/yudaisugiyama/graph-engineering-de-tsukuru-sre-agent-taiousha-kara-ai-no-kantokusha-he)
 - 09-02
   - [GitHub Copilot Code review が Pull Request の Approve まで出来る機能が結構良さそう](https://x.com/shibayan/status/2094984976764997793)
 - 08-30
