@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 09-13
+  - https://x.com/kinopee_ai/status/2071664232689779011
 - 09-06
   - [Graph Engineeringで作るSRE Agent ~ ⼿動対応者からAIの監督者へ ~](https://speakerdeck.com/yudaisugiyama/graph-engineering-de-tsukuru-sre-agent-taiousha-kara-ai-no-kantokusha-he)
 - 09-02
