@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 09-17
+  - [Inside OpenAI’s agentic software factory](https://newsletter.pragmaticengineer.com/p/openai-software-factory)
 - 09-13
   - https://x.com/kinopee_ai/status/2071664232689779011
 - 09-06
