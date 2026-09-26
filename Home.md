@@ -41,6 +41,8 @@ https://codebase.show/
 
 #### 2026
 
+- 09-26
+  - [プレイングマネジャーの時代](https://www.works-i.com/research/report/pmgrjobassign2020.html)
 - 09-17
   - [Inside OpenAI’s agentic software factory](https://newsletter.pragmaticengineer.com/p/openai-software-factory)
 - 09-13
