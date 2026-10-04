@@ -1,0 +1,3 @@
+- [Azureのコスト爆発を防ぐBicepパターン集](https://zenn.dev/yotan/articles/bicep-cost-guard-patterns)
+- [ゼロから始める Azure Bicep - dev/prod 環境別ストレージアカウント構築ガイド](https://zenn.dev/shibainu1/articles/7fc8e5b20e1fe4)
+- [Bicepを本番投入する前にやるべき安全策](https://zenn.dev/yotan/articles/bicep-safe-deployment)
