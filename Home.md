@@ -3,7 +3,7 @@
 |カテゴリ|ページ|
 |---|---|
 |AWS|[[aws notes]] / [[aws cdk]] / [[aws tips]] / [[aws community]]|
-|Azure|[[Microsoft Learn]] / [[Bicep]]|
+|Azure|[[Azure notes]] / [[Microsoft Learn]] / [[Bicep]]|
 |AI|[[AI]] / [[AI駆動開発]] / [[Devin.ai]]|
 |管理|[[PM]] / [[scrum]] / [[EM]] / [[DevOps]] / [[組織]]|
 |メンタル|[[思想]] / [[mind]] |
