@@ -1,0 +1,5 @@
+- [AWS プロフェッショナルのための Azure](https://learn.microsoft.com/ja-jp/azure/architecture/aws-professional/)
+- [AWS アカウントと Azure アカウントを比較する](https://learn.microsoft.com/ja-jp/azure/architecture/aws-professional/accounts?source=recommendations)
+- [AWS と Azure の ID 管理ソリューションを比較する](https://learn.microsoft.com/ja-jp/azure/architecture/aws-professional/security-identity?source=recommendations)
+- [AWS と Azure のネットワーク オプションの比較](https://learn.microsoft.com/ja-jp/azure/architecture/aws-professional/networking?source=recommendations)
+- [Azure と AWS のコンピューティング サービス](https://learn.microsoft.com/ja-jp/azure/architecture/aws-professional/compute?source=recommendations)
