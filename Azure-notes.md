@@ -1,0 +1,1 @@
+- [料金計算ツール](https://azure.microsoft.com/ja-jp/pricing/calculator/)
