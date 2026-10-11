@@ -42,6 +42,8 @@ https://codebase.show/
 
 #### 2026
 
+- 10-11
+  - [巨大 SQL を実行したら DB 負荷が高まったエンジニアの備忘録](https://zenn.dev/ryoya_cre8tor/articles/0cdc8623498f11)
 - 09-26
   - [プレイングマネジャーの時代](https://www.works-i.com/research/report/pmgrjobassign2020.html)
 - 09-17
