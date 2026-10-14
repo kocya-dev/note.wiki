@@ -42,6 +42,8 @@ https://codebase.show/
 
 #### 2026
 
+- 10-15
+  - [HTML-in-Canvasで作る未来のWeb UI表現](https://speakerdeck.com/clockmaker/html-in-canvas)
 - 10-11
   - [巨大 SQL を実行したら DB 負荷が高まったエンジニアの備忘録](https://zenn.dev/ryoya_cre8tor/articles/0cdc8623498f11)
 - 09-26
