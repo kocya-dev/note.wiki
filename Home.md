@@ -42,6 +42,8 @@ https://codebase.show/
 
 #### 2026
 
+- 10-17
+  - [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/)
 - 10-15
   - [HTML-in-Canvasで作る未来のWeb UI表現](https://speakerdeck.com/clockmaker/html-in-canvas)
 - 10-11
