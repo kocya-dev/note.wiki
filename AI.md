@@ -1,5 +1,7 @@
 [[プロンプト]]
 
+https://github.com/yihui-dev/awesome-opus5-5-videos
+
 [[DeepSeek-OCR]]
 
 ### ref
