@@ -42,6 +42,8 @@ https://codebase.show/
 
 #### 2026
 
+- 10-27
+  - [JSがこんなに減る！HTML・CSS最新技術 2026](https://ics-ikeda.github.io/261024_vuefes_2026/)
 - 10-17
   - [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/)
 - 10-15
