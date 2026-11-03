@@ -42,6 +42,9 @@ https://codebase.show/
 
 #### 2026
 
+- 11-03
+  - [GitHub Actions で checkout@v7 のようなバージョン指定を書くのはやめよう！ 時代は actions.lock！](https://zenn.dev/progate/articles/24b1140180300c)
+  - [ISUCON2026 で優勝しました（当日編）](https://zenn.dev/luvtechno/articles/isucon2026-competition-day)
 - 10-27
   - [JSがこんなに減る！HTML・CSS最新技術 2026](https://ics-ikeda.github.io/261024_vuefes_2026/)
 - 10-17
