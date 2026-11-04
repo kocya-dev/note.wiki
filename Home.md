@@ -42,6 +42,8 @@ https://codebase.show/
 
 #### 2026
 
+- 11-04
+  - [E2Eテスト大全（あなたの知らない、E2Eテスト周辺の理論）](https://blog.kuniwak.com/entry/e2ebok)
 - 11-03
   - [freeeにおけるSoftware Factory](https://speakerdeck.com/freee/freee-niokeru-software-factory)
   - [GitHub Actions で checkout@v7 のようなバージョン指定を書くのはやめよう！ 時代は actions.lock！](https://zenn.dev/progate/articles/24b1140180300c)
