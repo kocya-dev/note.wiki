@@ -42,6 +42,11 @@ https://codebase.show/
 
 #### 2026
 
+- 11-15
+  - [AWS Emulator × cdkd で実現する効率的な CDK 開発](https://zenn.dev/go_to_k/articles/cdkd-local-aws-emulator)
+  - [CDKで構築したリソースのプレビュー環境をGithub Actionで構築してみる](https://zenn.dev/okun/articles/a2af47623882ff)
+  - [AWS Emulator を CI に入れてええか判断する。S3・SQS・DynamoDB は通ったが IAM と Lambda は境界あり](https://zenn.dev/nabeyan_dev/articles/fsfn-aws-emulator-github-actions)
+  - [Devinアプリのデプロイメント](https://docs.devin.ai/ja/product-guides/deployment-capabilities)
 - 11-04
   - [E2Eテスト大全（あなたの知らない、E2Eテスト周辺の理論）](https://blog.kuniwak.com/entry/e2ebok)
 - 11-03
