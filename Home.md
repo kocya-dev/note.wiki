@@ -42,6 +42,10 @@ https://codebase.show/
 
 #### 2026
 
+- 11-19
+  - [RAGの改善を速く回すための評価基盤](https://speakerdeck.com/yosukeyoshida/slides)
+  - [専門家に使ってもらうAIプロダクトをつくる - 病院の医事課向けDPCコーディング支援システム...](https://speakerdeck.com/hagino3000/building-ai-product-for-expert)
+  - [個社」ではなく「業界」の課題を解く AI 対話開発 ー 価値を広げる設計と、価値を守るエンジ...](https://speakerdeck.com/hagino3000/building-ai-product-for-expert)
 - 11-15
   - [AWS Emulator × cdkd で実現する効率的な CDK 開発](https://zenn.dev/go_to_k/articles/cdkd-local-aws-emulator)
   - [CDKで構築したリソースのプレビュー環境をGithub Actionで構築してみる](https://zenn.dev/okun/articles/a2af47623882ff)
