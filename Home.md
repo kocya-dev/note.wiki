@@ -42,6 +42,9 @@ https://codebase.show/
 
 #### 2026
 
+- 11-23
+  - [[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました](https://aws.amazon.com/jp/blogs/news/aidm-introducing-reverse-spec-flow/)  
+https://github.com/aws-samples/sample-reverse-spec-flow
 - 11-19
   - [RAGの改善を速く回すための評価基盤](https://speakerdeck.com/yosukeyoshida/slides)
   - [専門家に使ってもらうAIプロダクトをつくる - 病院の医事課向けDPCコーディング支援システム...](https://speakerdeck.com/hagino3000/building-ai-product-for-expert)
