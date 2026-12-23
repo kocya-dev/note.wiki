@@ -42,6 +42,8 @@ https://codebase.show/
 
 #### 2026
 
+- 12-24
+  - [Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ](https://tech-blog.optim.co.jp/entry/2026/12/23/100000)
 - 11-23
   - [[AI-Driven Modernization] 既存コードからAIエージェント向けの仕様書を起こす「Reverse Spec Flow」を公開しました](https://aws.amazon.com/jp/blogs/news/aidm-introducing-reverse-spec-flow/)  
 https://github.com/aws-samples/sample-reverse-spec-flow
